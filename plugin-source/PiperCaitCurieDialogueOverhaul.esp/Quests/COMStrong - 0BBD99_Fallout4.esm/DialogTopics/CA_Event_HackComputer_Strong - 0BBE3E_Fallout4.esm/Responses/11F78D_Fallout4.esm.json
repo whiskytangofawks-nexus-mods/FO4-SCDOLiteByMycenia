@@ -1,0 +1,31 @@
+{
+  "FormKey": "11F78D:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "1214D8:Fallout4.esm",
+  "DialogGroup": "11F78B:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Computers worthless. Waste of time."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x00B59FB06870CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

@@ -1,0 +1,45 @@
+{
+  "FormKey": "15FD8C:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 9,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "01B38D:Fallout4.esm",
+  "DialogGroup": "15FD84:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You good to keep going? I don't sleep or eat or anything like that. But if ya need to, you do it."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x505C8D801E05D001"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInFaction",
+        "Unknown2": 25001,
+        "ParameterOneRecord": "023C01:Fallout4.esm",
+        "ParameterOneNumber": 146433
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

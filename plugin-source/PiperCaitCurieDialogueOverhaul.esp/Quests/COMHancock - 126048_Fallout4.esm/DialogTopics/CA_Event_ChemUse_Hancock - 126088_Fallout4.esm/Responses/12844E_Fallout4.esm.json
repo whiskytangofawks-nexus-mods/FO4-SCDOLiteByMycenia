@@ -1,0 +1,32 @@
+{
+  "FormKey": "12844E:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "12844D:Fallout4.esm",
+  "DialogGroup": "12844D:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "That a good one?"
+      },
+      "ScriptNotes": "Player has used drugs.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xC037BC7E91C4CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

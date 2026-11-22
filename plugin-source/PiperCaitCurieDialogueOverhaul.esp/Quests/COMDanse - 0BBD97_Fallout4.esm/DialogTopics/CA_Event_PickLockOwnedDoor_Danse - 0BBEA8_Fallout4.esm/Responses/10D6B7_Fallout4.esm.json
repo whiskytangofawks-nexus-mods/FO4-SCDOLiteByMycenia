@@ -1,0 +1,32 @@
+{
+  "FormKey": "10D6B7:Fallout4.esm",
+  "VersionControl": 10076,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "245C70:Fallout4.esm",
+  "DialogGroup": "245C70:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I don't think we should be doing this."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x50AB2D2D8D5ACF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

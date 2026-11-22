@@ -1,0 +1,29 @@
+{
+  "FormKey": "01EBFF:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10096,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "01EBFE:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "1A664D:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0C866F:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Now how the hell did someone like me luck out and find someone like you."
+      },
+      "ScriptNotes": "You're talking to the person you love.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x902CAB87BA9CD501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

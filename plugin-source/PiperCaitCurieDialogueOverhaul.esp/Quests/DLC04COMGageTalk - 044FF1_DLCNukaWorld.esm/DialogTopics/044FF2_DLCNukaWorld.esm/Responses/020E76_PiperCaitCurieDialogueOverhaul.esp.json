@@ -1,0 +1,29 @@
+{
+  "FormKey": "020E76:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10097,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "04501C:DLCNukaWorld.esm",
+  "DialogGroup": "04501A:DLCNukaWorld.esm",
+  "Responses": [
+    {
+      "Emotion": "0C8670:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I'm really second-guessing whether you've got what it takes or not..."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x3090ED45A19DD501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

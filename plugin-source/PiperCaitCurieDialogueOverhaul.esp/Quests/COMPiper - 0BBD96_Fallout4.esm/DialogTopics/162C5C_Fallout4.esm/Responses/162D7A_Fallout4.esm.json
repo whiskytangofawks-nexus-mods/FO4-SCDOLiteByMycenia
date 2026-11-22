@@ -1,0 +1,32 @@
+{
+  "FormKey": "162D7A:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 6,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "162D79:Fallout4.esm",
+  "DialogGroup": "162D78:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Still in one piece."
+      },
+      "ScriptNotes": "Just wrapped up combat.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x4086557AB1E1CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

@@ -1,0 +1,46 @@
+{
+  "FormKey": "15777F:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "15777E:Fallout4.esm",
+  "DialogGroup": "15777E:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Breaking and entering around here is a fast way to end up in a shallow grave."
+      },
+      "ScriptNotes": "Watching the player pick a lock of an owned object.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x500AD9D636BBCF01"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Target",
+        "Function": "GetIsObjectType",
+        "Unknown2": 24990,
+        "ParameterOneRecord": "000004:Fallout4.esm",
+        "ParameterOneNumber": 4
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

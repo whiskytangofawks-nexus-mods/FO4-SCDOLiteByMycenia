@@ -1,0 +1,32 @@
+{
+  "FormKey": "0F7867:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "0F7866:Fallout4.esm",
+  "DialogGroup": "0F7861:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I never really much cared for the Minutemen. The idea sounds great, but you give small men big power and sometimes you'll pay for it."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x505B1825DDF4D401"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

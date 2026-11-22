@@ -1,0 +1,32 @@
+{
+  "FormKey": "10BD33:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "10BD32:Fallout4.esm",
+  "DialogGroup": "10BD3F:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Please, let me see and scan as many indigenous life forms as possible. It is, of course, for science."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x005DBE19D858CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

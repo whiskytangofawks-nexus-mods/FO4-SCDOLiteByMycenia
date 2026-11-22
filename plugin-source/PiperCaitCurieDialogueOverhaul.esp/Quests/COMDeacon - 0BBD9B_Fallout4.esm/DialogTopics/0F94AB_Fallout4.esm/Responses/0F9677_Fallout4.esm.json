@@ -1,0 +1,32 @@
+{
+  "FormKey": "0F9677:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "0F9676:Fallout4.esm",
+  "DialogGroup": "0F9674:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I should have a battle cry."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x9039698DDC37CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

@@ -1,0 +1,31 @@
+{
+  "FormKey": "135AF6:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "135AF5:Fallout4.esm",
+  "DialogGroup": "135AF2:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Human should not take junk, less space for guns."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xD04F29119B89CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

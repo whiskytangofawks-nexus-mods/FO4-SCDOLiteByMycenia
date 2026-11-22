@@ -1,0 +1,32 @@
+{
+  "FormKey": "10BBD0:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "10BBCF:Fallout4.esm",
+  "DialogGroup": "10BBCD:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You are aware, of course, of the many dangers of excessive chem use, yes?"
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x50A8CF2BB355CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

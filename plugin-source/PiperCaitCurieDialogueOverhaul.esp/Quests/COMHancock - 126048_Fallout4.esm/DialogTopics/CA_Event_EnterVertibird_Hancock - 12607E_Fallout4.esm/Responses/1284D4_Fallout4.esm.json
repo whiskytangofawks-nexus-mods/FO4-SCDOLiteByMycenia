@@ -1,0 +1,32 @@
+{
+  "FormKey": "1284D4:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "1284D3:Fallout4.esm",
+  "DialogGroup": "1284D1:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Let's get this caravan moving."
+      },
+      "ScriptNotes": "Player and Hancock have just entered a Vertibird.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xC087D3D909BCCF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

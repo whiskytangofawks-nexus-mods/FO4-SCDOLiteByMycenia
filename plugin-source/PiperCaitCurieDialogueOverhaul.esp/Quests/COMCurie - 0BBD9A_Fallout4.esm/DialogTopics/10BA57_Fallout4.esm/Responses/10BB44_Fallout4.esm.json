@@ -1,0 +1,33 @@
+{
+  "FormKey": "10BB44:Fallout4.esm",
+  "VersionControl": 10074,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "0x2000"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "10BB43:Fallout4.esm",
+  "DialogGroup": "10BB42:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Your actions could result in injury."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xB0EC9A90F557CF01"
+    }
+  ],
+  "AudioOutputOverride": "10F216:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

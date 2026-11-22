@@ -1,0 +1,32 @@
+{
+  "FormKey": "1284B2:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "1284B1:Fallout4.esm",
+  "DialogGroup": "1284B0:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Now that looks good on you."
+      },
+      "ScriptNotes": "The player has just climbed into a massive robotic suit of armor.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x108960BA09BCCF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

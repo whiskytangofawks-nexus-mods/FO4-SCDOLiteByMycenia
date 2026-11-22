@@ -1,0 +1,31 @@
+{
+  "FormKey": "1D4EC7:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "1D4EC6:Fallout4.esm",
+  "DialogGroup": "1D4EC4:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA852:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I still can't understand how doing that heals your wounds."
+      },
+      "ScriptNotes": "Brief pause after \"doing\". then billboard \"that\". Uncertain, a little disgusted.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xF0D381DCD972D001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

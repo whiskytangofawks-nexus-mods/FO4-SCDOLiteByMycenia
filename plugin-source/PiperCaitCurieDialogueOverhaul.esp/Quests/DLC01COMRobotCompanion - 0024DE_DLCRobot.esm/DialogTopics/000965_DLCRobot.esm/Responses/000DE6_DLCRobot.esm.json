@@ -1,0 +1,31 @@
+{
+  "FormKey": "000DE6:DLCRobot.esm",
+  "VersionControl": 10278,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "000DE5:DLCRobot.esm",
+  "DialogGroup": "000DE4:DLCRobot.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You might want to drop some of those things you're carrying."
+      },
+      "ScriptNotes": "Android voice",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xF07449CDDA0DD101"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

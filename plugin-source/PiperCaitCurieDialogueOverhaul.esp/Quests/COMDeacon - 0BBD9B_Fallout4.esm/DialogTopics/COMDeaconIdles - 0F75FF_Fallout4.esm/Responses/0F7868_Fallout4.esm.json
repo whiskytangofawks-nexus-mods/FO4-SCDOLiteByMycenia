@@ -1,0 +1,32 @@
+{
+  "FormKey": "0F7868:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "0F7867:Fallout4.esm",
+  "DialogGroup": "0F7861:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Keep your eye out for Rail Signs. Besides the goodie bags tourists and agents have left valuable intel."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x50DB55C49B34CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

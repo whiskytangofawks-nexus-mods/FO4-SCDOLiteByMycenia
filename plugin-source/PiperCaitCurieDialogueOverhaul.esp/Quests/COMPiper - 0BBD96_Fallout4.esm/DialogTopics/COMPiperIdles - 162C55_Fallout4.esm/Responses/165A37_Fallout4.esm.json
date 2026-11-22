@@ -1,0 +1,46 @@
+{
+  "FormKey": "165A37:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 5,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "165A2B:Fallout4.esm",
+  "DialogGroup": "162E04:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Let me know if there's anything I can do to lighten the load... or, you know, if you need anything proofread."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x9044A16788AACF01"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionGlobal",
+      "CompareOperator": "GreaterThanOrEqualTo",
+      "ComparisonValue": "04B1C6:Fallout4.esm",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetValue",
+        "Unknown2": 24952,
+        "ParameterOneRecord": "0A1B81:Fallout4.esm",
+        "ParameterOneNumber": 662401
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

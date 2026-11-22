@@ -1,0 +1,35 @@
+{
+  "FormKey": "00365D:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10072,
+  "Flags": {
+    "Flags": [
+      "0x1",
+      "Random"
+    ]
+  },
+  "PreviousDialog": "002E68:PiperCaitCurieDialogueOverhaul.esp",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "It's like you read my mind."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x90A693BFEB8AD501"
+    }
+  ],
+  "Prompt": {
+    "TargetLanguage": "English",
+    "Value": "More Options"
+  },
+  "StartScene": "1A692A:Fallout4.esm",
+  "INTV": "0x01000000",
+  "StartScenePhase": "More Options",
+  "SubtitlePriority": "Low"
+}

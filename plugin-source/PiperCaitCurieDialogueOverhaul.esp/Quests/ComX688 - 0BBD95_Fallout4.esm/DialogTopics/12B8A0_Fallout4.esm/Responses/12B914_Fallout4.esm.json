@@ -1,0 +1,32 @@
+{
+  "FormKey": "12B914:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "12B913:Fallout4.esm",
+  "DialogGroup": "12B912:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Threat eliminated."
+      },
+      "ScriptNotes": "Cold, efficient",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xD05FCAEE997ECF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

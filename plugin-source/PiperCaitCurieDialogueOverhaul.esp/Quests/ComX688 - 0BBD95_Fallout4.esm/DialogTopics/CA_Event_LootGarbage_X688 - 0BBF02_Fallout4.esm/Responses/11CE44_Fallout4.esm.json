@@ -1,0 +1,32 @@
+{
+  "FormKey": "11CE44:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "11CE43:Fallout4.esm",
+  "DialogGroup": "11CE41:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Good luck trying to wash that smell off."
+      },
+      "ScriptNotes": "Disapproving",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x1086A641386ECF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

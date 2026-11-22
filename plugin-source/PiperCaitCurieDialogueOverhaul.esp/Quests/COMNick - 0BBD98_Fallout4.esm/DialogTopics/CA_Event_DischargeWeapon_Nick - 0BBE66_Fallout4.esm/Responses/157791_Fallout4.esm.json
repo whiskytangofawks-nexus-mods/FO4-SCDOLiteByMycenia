@@ -1,0 +1,32 @@
+{
+  "FormKey": "157791:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "157790:Fallout4.esm",
+  "DialogGroup": "157790:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Hey. There's a time and a place for that and neither's here."
+      },
+      "ScriptNotes": "Player is firing randomly in the air.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x30B4C892CAC0D301"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

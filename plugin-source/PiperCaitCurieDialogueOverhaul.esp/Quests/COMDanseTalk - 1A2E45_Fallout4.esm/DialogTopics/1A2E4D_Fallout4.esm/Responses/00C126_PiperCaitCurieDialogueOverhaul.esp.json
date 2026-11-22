@@ -1,0 +1,35 @@
+{
+  "FormKey": "00C126:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10077,
+  "Flags": {
+    "Flags": [
+      "0x1",
+      "Random"
+    ]
+  },
+  "PreviousDialog": "00C125:PiperCaitCurieDialogueOverhaul.esp",
+  "Responses": [
+    {
+      "Emotion": "154F0E:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Inquiring about anything in particular?"
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x903A8D8B898ED501"
+    }
+  ],
+  "Prompt": {
+    "TargetLanguage": "English",
+    "Value": "More Options"
+  },
+  "StartScene": "1A2FB5:Fallout4.esm",
+  "INTV": "0x01000000",
+  "StartScenePhase": "More Options",
+  "SubtitlePriority": "Low"
+}

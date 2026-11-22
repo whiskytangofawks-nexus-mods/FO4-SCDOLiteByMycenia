@@ -1,0 +1,29 @@
+{
+  "FormKey": "020E70:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10097,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "020E6E:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "045013:DLCNukaWorld.esm",
+  "Responses": [
+    {
+      "Emotion": "0C866F:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I read something one time... This here'd be what you'd call an \"inappropriate workplace relationship.\" Always breaking rules..."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x908BEB8DA09DD501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

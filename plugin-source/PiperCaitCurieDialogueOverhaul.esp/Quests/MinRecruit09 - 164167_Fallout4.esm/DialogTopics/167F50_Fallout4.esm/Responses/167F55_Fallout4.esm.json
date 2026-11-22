@@ -1,0 +1,67 @@
+{
+  "FormKey": "167F55:Fallout4.esm",
+  "VersionControl": 10284,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "ForceAllChildrenPlayerActivateOnly"
+    ]
+  },
+  "PreviousDialog": "Null",
+  "Responses": [
+    {
+      "Emotion": "0C8671:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Ah, hello. I'm hoping you can help us."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x003BF2FCCF47D001"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsAliasRef",
+        "Unknown2": 25436,
+        "ParameterOneRecord": "000006:Fallout4.esm",
+        "ParameterOneNumber": 6
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStageDone",
+        "Unknown2": 25436,
+        "ParameterOneRecord": "164167:Fallout4.esm",
+        "ParameterOneNumber": 1458535,
+        "ParameterTwoRecord": "000064:Fallout4.esm",
+        "ParameterTwoNumber": 100
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStageDone",
+        "Unknown2": 25436,
+        "ParameterOneRecord": "164167:Fallout4.esm",
+        "ParameterOneNumber": 1458535,
+        "ParameterTwoRecord": "00005A:Fallout4.esm",
+        "ParameterTwoNumber": 90
+      }
+    }
+  ],
+  "StartScene": "167FBE:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

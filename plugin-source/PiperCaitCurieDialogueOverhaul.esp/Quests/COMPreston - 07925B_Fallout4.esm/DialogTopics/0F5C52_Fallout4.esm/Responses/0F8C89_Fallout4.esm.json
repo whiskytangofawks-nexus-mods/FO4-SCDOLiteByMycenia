@@ -1,0 +1,28 @@
+{
+  "FormKey": "0F8C89:Fallout4.esm",
+  "VersionControl": 10090,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "0F7E6F:Fallout4.esm",
+  "SharedDialog": "0F7E70:Fallout4.esm",
+  "DialogGroup": "0F7E69:Fallout4.esm",
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "CompareOperator": "GreaterThan",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "CombatTarget",
+        "Function": "GetCombatGroupMemberCount"
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

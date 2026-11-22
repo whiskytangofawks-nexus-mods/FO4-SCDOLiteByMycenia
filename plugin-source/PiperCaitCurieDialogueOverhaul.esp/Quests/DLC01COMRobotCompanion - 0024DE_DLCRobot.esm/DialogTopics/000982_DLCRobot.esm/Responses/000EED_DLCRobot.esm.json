@@ -1,0 +1,31 @@
+{
+  "FormKey": "000EED:DLCRobot.esm",
+  "VersionControl": 10278,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "000EEC:DLCRobot.esm",
+  "DialogGroup": "000EE8:DLCRobot.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Hopefully the reward will be worth all that effort."
+      },
+      "ScriptNotes": "Android voice",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x40C2AB54D60DD101"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

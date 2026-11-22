@@ -1,0 +1,16 @@
+{
+  "FormKey": "07921B:Fallout4.esm",
+  "VersionControl": 9925,
+  "EditorID": "COMCaitIdle",
+  "Version2": 3,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "COMCaitIdle"
+  },
+  "Priority": 60.0,
+  "Quest": "07921A:Fallout4.esm",
+  "Category": "Misc",
+  "Subtype": "Idle",
+  "SubtypeName": "IDLE",
+  "Unknown": 424
+}

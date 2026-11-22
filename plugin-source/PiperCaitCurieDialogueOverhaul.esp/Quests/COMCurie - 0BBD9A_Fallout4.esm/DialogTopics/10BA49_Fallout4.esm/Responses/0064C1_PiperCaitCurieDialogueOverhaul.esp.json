@@ -1,0 +1,47 @@
+{
+  "FormKey": "0064C1:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10073,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x2000"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "10BBE6:Fallout4.esm",
+  "DialogGroup": "10BBDC:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Oh, shopping!"
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xE0E45EA3998BD501"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "CompareOperator": "GreaterThanOrEqualTo",
+      "ComparisonValue": 500.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStage",
+        "Unknown2": 4359,
+        "ParameterOneRecord": "16454E:Fallout4.esm",
+        "ParameterOneNumber": 1459534
+      }
+    }
+  ],
+  "AudioOutputOverride": "10F216:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

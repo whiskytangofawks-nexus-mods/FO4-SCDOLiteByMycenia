@@ -1,0 +1,44 @@
+{
+  "FormKey": "10C559:Fallout4.esm",
+  "VersionControl": 10626,
+  "Version2": 6,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "10C558:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "So, not only is Diamond City's mayor dead... turns out he was a synth all along. And they say Goodneighbor's crazy..."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xD0DE36820927D401"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetDeadCount",
+        "Unknown2": 24665,
+        "ParameterOneRecord": "002F08:Fallout4.esm",
+        "ParameterOneNumber": 12040
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

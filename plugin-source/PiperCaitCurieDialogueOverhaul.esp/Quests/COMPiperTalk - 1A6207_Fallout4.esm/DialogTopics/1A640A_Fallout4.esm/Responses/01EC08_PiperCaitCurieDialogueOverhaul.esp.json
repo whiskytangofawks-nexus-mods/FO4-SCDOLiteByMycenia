@@ -1,0 +1,29 @@
+{
+  "FormKey": "01EC08:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10096,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "1A6478:Fallout4.esm",
+  "DialogGroup": "1A6471:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84A:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Ugh. I don't even want to look at you."
+      },
+      "ScriptNotes": "You're talking to someone you can't stand.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x00DD1D07BC9CD501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

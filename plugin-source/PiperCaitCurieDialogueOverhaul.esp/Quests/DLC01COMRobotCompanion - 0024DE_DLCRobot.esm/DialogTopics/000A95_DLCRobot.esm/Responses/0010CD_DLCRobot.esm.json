@@ -1,0 +1,31 @@
+{
+  "FormKey": "0010CD:DLCRobot.esm",
+  "VersionControl": 10278,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "0010C9:DLCRobot.esm",
+  "DialogGroup": "0010C4:DLCRobot.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You're quite lucky to find one of those, they're quite rare."
+      },
+      "ScriptNotes": "Android voice",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x3030BA73EE0FD101"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

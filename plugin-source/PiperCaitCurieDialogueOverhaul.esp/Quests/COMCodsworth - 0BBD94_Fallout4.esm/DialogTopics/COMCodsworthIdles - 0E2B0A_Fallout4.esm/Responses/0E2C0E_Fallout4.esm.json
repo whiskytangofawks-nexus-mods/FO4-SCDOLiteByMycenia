@@ -1,0 +1,42 @@
+{
+  "FormKey": "0E2C0E:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 5,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "0E2C0D:Fallout4.esm",
+  "DialogGroup": "23AD17:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "La-di-da-di-da..."
+      },
+      "ScriptNotes": "singing a made up melody, clearly bored",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x1070511D3542CF01"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "IsInScene",
+        "Unknown2": 24922
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

@@ -1,0 +1,80 @@
+{
+  "FormKey": "00C8E4:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10077,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x2000"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "00C8E6:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "10E2DA:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Where do these fools come from? They seem to multiply like vermin."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xC02F8D2D908ED501"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "CombatTarget",
+        "Function": "GetIsRace",
+        "Unknown2": 4354,
+        "ParameterOneRecord": "013746:Fallout4.esm",
+        "ParameterOneNumber": 79686
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "CombatTarget",
+        "Function": "GetIsRace",
+        "Unknown2": 4354,
+        "ParameterOneRecord": "01A009:Fallout4.esm",
+        "ParameterOneNumber": 106505
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "CombatTarget",
+        "Function": "GetIsRace",
+        "Unknown2": 4354,
+        "ParameterOneRecord": "06B4EC:Fallout4.esm",
+        "ParameterOneNumber": 439532
+      }
+    }
+  ],
+  "AudioOutputOverride": "10F216:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

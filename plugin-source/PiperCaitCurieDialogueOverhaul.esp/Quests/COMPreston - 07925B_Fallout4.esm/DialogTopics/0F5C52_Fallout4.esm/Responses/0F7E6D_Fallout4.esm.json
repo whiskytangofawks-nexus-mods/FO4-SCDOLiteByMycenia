@@ -1,0 +1,45 @@
+{
+  "FormKey": "0F7E6D:Fallout4.esm",
+  "VersionControl": 10090,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "0F7E6C:Fallout4.esm",
+  "DialogGroup": "0F7E69:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "This one's all mine."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xA068B95EE834CF01"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "HasKeyword",
+        "Unknown2": 24619,
+        "ParameterOneRecord": "02CB72:Fallout4.esm",
+        "ParameterOneNumber": 183154
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

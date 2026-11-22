@@ -1,0 +1,44 @@
+{
+  "FormKey": "10BEE2:Fallout4.esm",
+  "VersionControl": 10076,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "10BEE1:Fallout4.esm",
+  "DialogGroup": "10BEDD:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I'm pleased we were assigned to the same team. I think we can learn a lot from each other."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x906E4B41805ACF01"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetQuestCompleted",
+        "Unknown2": 24971,
+        "ParameterOneRecord": "0B9F9D:Fallout4.esm",
+        "ParameterOneNumber": 761757
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

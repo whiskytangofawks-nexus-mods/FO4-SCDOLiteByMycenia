@@ -1,0 +1,33 @@
+{
+  "FormKey": "01FD2C:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10097,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "04B4CB:DLCNukaWorld.esm",
+  "OverrideFileName": "00004599",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I wanted to ask you about something else."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x20D48DFFA49DD501"
+    }
+  ],
+  "Prompt": {
+    "TargetLanguage": "English",
+    "Value": "More Options"
+  },
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

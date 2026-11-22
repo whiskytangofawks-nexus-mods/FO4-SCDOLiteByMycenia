@@ -1,0 +1,15 @@
+{
+  "FormKey": "0BBDF0:Fallout4.esm",
+  "VersionControl": 9925,
+  "EditorID": "CA_Event_RadDamage_Deacon",
+  "Version2": 2,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "CA_Event_RadDamage_Deacon"
+  },
+  "Branch": "0BBDCC:Fallout4.esm",
+  "Quest": "0BBD9B:Fallout4.esm",
+  "Keyword": "0A1B60:Fallout4.esm",
+  "SubtypeName": "CUST",
+  "Unknown": 424
+}

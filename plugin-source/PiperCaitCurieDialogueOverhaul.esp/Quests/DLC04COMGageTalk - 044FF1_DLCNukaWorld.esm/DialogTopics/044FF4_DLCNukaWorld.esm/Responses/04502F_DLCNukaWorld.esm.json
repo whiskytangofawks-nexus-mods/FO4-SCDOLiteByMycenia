@@ -1,0 +1,30 @@
+{
+  "FormKey": "04502F:DLCNukaWorld.esm",
+  "VersionControl": 10097,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "04502E:DLCNukaWorld.esm",
+  "DialogGroup": "04502E:DLCNukaWorld.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Suppose we're doing all right. I ain't looking to bail out on you or nothin'."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x900E9D2D43CBD101"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

@@ -1,0 +1,46 @@
+{
+  "FormKey": "01E42C:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10096,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x2000"
+    ],
+    "ResetHours": 0.9997711
+  },
+  "PreviousDialog": "06F17A:Fallout4.esm",
+  "DialogGroup": "0C7D46:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "There you are!"
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xD0674D12A49CD501"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsVoiceType",
+        "Unknown2": 4343,
+        "ParameterOneRecord": "01F5CB:Fallout4.esm",
+        "ParameterOneNumber": 128459
+      }
+    }
+  ],
+  "AudioOutputOverride": "02DE0E:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

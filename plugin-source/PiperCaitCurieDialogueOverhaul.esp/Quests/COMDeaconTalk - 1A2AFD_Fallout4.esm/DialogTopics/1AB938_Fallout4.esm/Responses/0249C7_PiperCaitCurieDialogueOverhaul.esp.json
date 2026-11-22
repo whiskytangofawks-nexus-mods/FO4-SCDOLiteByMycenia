@@ -1,0 +1,33 @@
+{
+  "FormKey": "0249C7:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10280,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "02496F:PiperCaitCurieDialogueOverhaul.esp",
+  "OverrideFileName": "0000364b",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Tell me about the options."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x00B4DD79C4C6D501"
+    }
+  ],
+  "Prompt": {
+    "TargetLanguage": "English",
+    "Value": "More Options"
+  },
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

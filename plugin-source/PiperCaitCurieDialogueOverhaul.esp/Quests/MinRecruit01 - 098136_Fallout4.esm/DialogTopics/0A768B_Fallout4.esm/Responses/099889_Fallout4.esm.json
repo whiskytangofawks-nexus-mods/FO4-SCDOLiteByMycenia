@@ -1,0 +1,76 @@
+{
+  "FormKey": "099889:Fallout4.esm",
+  "VersionControl": 10284,
+  "Version2": 14,
+  "Flags": {
+    "Flags": [
+      "ForceAllChildrenPlayerActivateOnly"
+    ]
+  },
+  "PreviousDialog": "099888:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84C:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Did the Minutemen send you?"
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": ""
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsAliasRef",
+        "Unknown2": 24688,
+        "ParameterOneRecord": "000006:Fallout4.esm",
+        "ParameterOneNumber": 6
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStageDone",
+        "Unknown2": 24688,
+        "ParameterOneRecord": "098136:Fallout4.esm",
+        "ParameterOneNumber": 622902,
+        "ParameterTwoRecord": "000064:Fallout4.esm",
+        "ParameterTwoNumber": 100
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInFaction",
+        "Unknown2": 24688,
+        "ParameterOneRecord": "068043:Fallout4.esm",
+        "ParameterOneNumber": 426051
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetTalkedToPC",
+        "Unknown2": 24688
+      }
+    }
+  ],
+  "StartScene": "0998B5:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

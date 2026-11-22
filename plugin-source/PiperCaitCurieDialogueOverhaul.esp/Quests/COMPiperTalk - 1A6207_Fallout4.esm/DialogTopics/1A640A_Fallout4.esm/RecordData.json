@@ -1,0 +1,12 @@
+{
+  "FormKey": "1A640A:Fallout4.esm",
+  "VersionControl": 7769,
+  "Quest": "1A6207:Fallout4.esm",
+  "TopicFlags": [
+    "DoAllBeforeRepeating"
+  ],
+  "Category": "Scene",
+  "Subtype": "Custom17",
+  "SubtypeName": "SCEN",
+  "Unknown": 424
+}

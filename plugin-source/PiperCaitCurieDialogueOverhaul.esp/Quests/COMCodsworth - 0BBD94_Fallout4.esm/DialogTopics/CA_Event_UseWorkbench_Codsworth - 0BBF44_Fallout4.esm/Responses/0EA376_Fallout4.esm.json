@@ -1,0 +1,32 @@
+{
+  "FormKey": "0EA376:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "08448E:Fallout4.esm",
+  "DialogGroup": "0EB4BA:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Look at that!"
+      },
+      "ScriptNotes": "said after player builds something at a workbench, cooks food, or makes chems",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x90BE6BBDAA43CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

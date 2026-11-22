@@ -1,0 +1,31 @@
+{
+  "FormKey": "11F7A0:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "11F79F:Fallout4.esm",
+  "DialogGroup": "11F79B:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "If Strong supposed to fly, Strong should have own wings."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x5047847B6870CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

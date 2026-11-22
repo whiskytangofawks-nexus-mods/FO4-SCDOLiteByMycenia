@@ -1,0 +1,33 @@
+{
+  "FormKey": "0E5578:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4",
+      "ChildInfosDontInheritResetData"
+    ]
+  },
+  "PreviousDialog": "0EB83A:Fallout4.esm",
+  "DialogGroup": "0EB83A:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Did you mean to drop that?"
+      },
+      "ScriptNotes": "said after player drops useful item",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xC00FD34EE642CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

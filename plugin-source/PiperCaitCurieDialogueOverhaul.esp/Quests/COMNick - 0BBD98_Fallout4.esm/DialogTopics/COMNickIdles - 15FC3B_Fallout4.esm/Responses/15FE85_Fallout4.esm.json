@@ -1,0 +1,60 @@
+{
+  "FormKey": "15FE85:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 8,
+  "Flags": {
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "15FE84:Fallout4.esm",
+  "DialogGroup": "15FE7F:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Another beautiful day in the most dangerous place in the world."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x300BB269CCA1CF01"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInWorldspace",
+        "Unknown2": 25004,
+        "ParameterOneRecord": "00003C:Fallout4.esm",
+        "ParameterOneNumber": 60
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "IsTimeSpanAnyDay",
+        "Unknown2": 25004
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "IsPleasant",
+        "Unknown2": 25004
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

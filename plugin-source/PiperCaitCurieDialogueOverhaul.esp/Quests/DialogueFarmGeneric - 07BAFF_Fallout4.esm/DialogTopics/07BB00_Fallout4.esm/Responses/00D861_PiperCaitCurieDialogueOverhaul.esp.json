@@ -1,0 +1,61 @@
+{
+  "FormKey": "00D861:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10078,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 0.9997711
+  },
+  "PreviousDialog": "00D862:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "00B19B:PiperCaitCurieDialogueOverhaul.esp",
+  "OverrideFileName": "000f8f0c",
+  "Responses": [
+    {
+      "Emotion": "0C866F:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Good to see you."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xE0A8DD3C468FD501"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsVoiceType",
+        "Unknown2": 4348,
+        "ParameterOneRecord": "023322:Fallout4.esm",
+        "ParameterOneNumber": 144162
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsVoiceType",
+        "Unknown2": 4348,
+        "ParameterOneRecord": "023321:Fallout4.esm",
+        "ParameterOneNumber": 144161
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

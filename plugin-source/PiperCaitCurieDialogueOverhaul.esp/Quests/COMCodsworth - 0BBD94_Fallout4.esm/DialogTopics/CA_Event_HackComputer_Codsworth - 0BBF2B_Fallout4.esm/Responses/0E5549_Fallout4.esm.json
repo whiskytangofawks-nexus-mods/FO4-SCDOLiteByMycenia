@@ -1,0 +1,33 @@
+{
+  "FormKey": "0E5549:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4",
+      "ChildInfosDontInheritResetData"
+    ]
+  },
+  "PreviousDialog": "0E5548:Fallout4.esm",
+  "DialogGroup": "0EB4BC:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I do believe you've told that terminal what for!"
+      },
+      "ScriptNotes": "said after player hacks a computer",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x8039431CE742CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

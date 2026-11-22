@@ -1,0 +1,55 @@
+{
+  "FormKey": "162DA8:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 5,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "162DA7:Fallout4.esm",
+  "DialogGroup": "162DA6:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Wow. There's a whole bunch of ya, aren't there? For now."
+      },
+      "ScriptNotes": "Entering combat. Bemused.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xB0A5D2A871A1D301"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 24956,
+        "ParameterOneRecord": "00395F:Fallout4.esm",
+        "ParameterOneNumber": 14687
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "CompareOperator": "GreaterThan",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "CombatTarget",
+        "Function": "GetCombatGroupMemberCount",
+        "Unknown2": 24956
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

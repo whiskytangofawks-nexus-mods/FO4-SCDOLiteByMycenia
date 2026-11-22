@@ -1,0 +1,30 @@
+{
+  "FormKey": "0A36A4:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "0A2AE8:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Always thought those terminals were a waste of time."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": ""
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

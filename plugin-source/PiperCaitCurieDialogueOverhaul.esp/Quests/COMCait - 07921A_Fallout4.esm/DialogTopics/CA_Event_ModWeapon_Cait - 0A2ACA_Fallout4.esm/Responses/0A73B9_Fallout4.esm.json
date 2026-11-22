@@ -1,0 +1,30 @@
+{
+  "FormKey": "0A73B9:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "0A2B05:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Wow, pretty clever. Should be more lethal now."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": ""
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

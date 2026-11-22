@@ -1,0 +1,34 @@
+{
+  "FormKey": "0F4556:Fallout4.esm",
+  "VersionControl": 10074,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x2000"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "0F4555:Fallout4.esm",
+  "DialogGroup": "0F4550:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Well that was easy."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x20417F609E31CF01"
+    }
+  ],
+  "AudioOutputOverride": "10F216:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

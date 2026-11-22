@@ -1,0 +1,29 @@
+{
+  "FormKey": "01EC1F:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10096,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "01EC1E:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "1A0A90:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0C8670:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I dunno why I've wasted me time with the likes of you."
+      },
+      "ScriptNotes": "Talking to someone you loathe.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xF02572CAC09CD501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

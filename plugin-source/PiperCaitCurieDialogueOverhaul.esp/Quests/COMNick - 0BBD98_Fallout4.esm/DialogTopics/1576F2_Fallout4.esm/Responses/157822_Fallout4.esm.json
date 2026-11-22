@@ -1,0 +1,32 @@
+{
+  "FormKey": "157822:Fallout4.esm",
+  "VersionControl": 10082,
+  "Version2": 6,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "157821:Fallout4.esm",
+  "DialogGroup": "157817:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84E:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Just when I thought we were getting along."
+      },
+      "ScriptNotes": "Player and Nick just survived combat. Joking.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xE0592EF50EC2CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

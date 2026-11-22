@@ -1,0 +1,47 @@
+{
+  "FormKey": "12CE63:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "1260F5:Fallout4.esm",
+  "DialogGroup": "1260ED:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0C866F:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Handled yourself pretty well, sister."
+      },
+      "ScriptNotes": "Defeated an enemy in combat. Addressing the player.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x40C57CFB99E9CF01"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetIsSex",
+        "Unknown2": 25262,
+        "ParameterOneRecord": "000001:Fallout4.esm",
+        "ParameterOneNumber": 1
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

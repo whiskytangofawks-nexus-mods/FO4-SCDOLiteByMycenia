@@ -1,0 +1,42 @@
+{
+  "FormKey": "0E2C0D:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 6,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "08421D:Fallout4.esm",
+  "DialogGroup": "23AD17:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "*whistling*"
+      },
+      "ScriptNotes": "whistling in a bored, listless manner",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xA07867DB83DAD501"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "IsInScene",
+        "Unknown2": 24922
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

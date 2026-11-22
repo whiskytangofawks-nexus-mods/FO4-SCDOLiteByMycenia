@@ -1,0 +1,35 @@
+{
+  "FormKey": "0054E1:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10073,
+  "Flags": {
+    "Flags": [
+      "0x1",
+      "Random"
+    ]
+  },
+  "PreviousDialog": "0054E0:PiperCaitCurieDialogueOverhaul.esp",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Yeah, sure... whatever."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xA099D566408BD501"
+    }
+  ],
+  "Prompt": {
+    "TargetLanguage": "English",
+    "Value": "More Options"
+  },
+  "StartScene": "1A0AC6:Fallout4.esm",
+  "INTV": "0x01000000",
+  "StartScenePhase": "More Options",
+  "SubtitlePriority": "Low"
+}

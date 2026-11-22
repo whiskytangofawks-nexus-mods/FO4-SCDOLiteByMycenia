@@ -1,0 +1,32 @@
+{
+  "FormKey": "11CE4B:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "11CE50:Fallout4.esm",
+  "DialogGroup": "11CE4D:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Did you mean to drop that? Don't know why you would..."
+      },
+      "ScriptNotes": "Perplexed",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x80F0B7A52E6ECF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

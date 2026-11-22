@@ -1,0 +1,50 @@
+{
+  "FormKey": "007499:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10074,
+  "Flags": {
+    "Flags": [
+      "0x1",
+      "Random"
+    ],
+    "ResetHours": 0.9997711
+  },
+  "PreviousDialog": "0064BE:PiperCaitCurieDialogueOverhaul.esp",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You need assistance."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x1076084C218CD501"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "CompareOperator": "GreaterThanOrEqualTo",
+      "ComparisonValue": 500.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStage",
+        "Unknown2": 4373,
+        "ParameterOneRecord": "16454E:Fallout4.esm",
+        "ParameterOneNumber": 1459534
+      }
+    }
+  ],
+  "Prompt": {
+    "TargetLanguage": "English",
+    "Value": "More Options"
+  },
+  "StartScene": "1A9729:Fallout4.esm",
+  "INTV": "0x01000000",
+  "StartScenePhase": "More Options",
+  "SubtitlePriority": "Low"
+}

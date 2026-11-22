@@ -1,0 +1,31 @@
+{
+  "FormKey": "079221:Fallout4.esm",
+  "VersionControl": 10074,
+  "Version2": 12,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "00554B:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "23A167:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Only thing better than gettin' pissed is pickin' a fight. Am I right?"
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": ""
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

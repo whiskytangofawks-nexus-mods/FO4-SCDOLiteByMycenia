@@ -1,0 +1,29 @@
+{
+  "FormKey": "01EC0E:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10096,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "01EC0D:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "1A0A6D:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "112004:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "If you're feelin' tired, we could always find a bed."
+      },
+      "ScriptNotes": "You're speaking to someone you're desperately in love with.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x806B2E81BE9CD501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

@@ -1,0 +1,15 @@
+{
+  "FormKey": "0A2AC3:Fallout4.esm",
+  "VersionControl": 9925,
+  "EditorID": "CA_Event_ChemAddiction_Cait",
+  "Version2": 2,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "CA_Event_ChemAddiction_Cait"
+  },
+  "Branch": "0792C8:Fallout4.esm",
+  "Quest": "07921A:Fallout4.esm",
+  "Keyword": "0A1B53:Fallout4.esm",
+  "SubtypeName": "CUST",
+  "Unknown": 424
+}

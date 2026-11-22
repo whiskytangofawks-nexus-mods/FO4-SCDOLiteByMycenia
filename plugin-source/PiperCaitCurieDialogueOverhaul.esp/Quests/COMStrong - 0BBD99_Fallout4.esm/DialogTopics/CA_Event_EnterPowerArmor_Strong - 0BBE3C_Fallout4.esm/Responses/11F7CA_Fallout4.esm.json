@@ -1,0 +1,31 @@
+{
+  "FormKey": "11F7CA:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "11F7C9:Fallout4.esm",
+  "DialogGroup": "11F7C9:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Human look like robot."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xA08517D66470CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

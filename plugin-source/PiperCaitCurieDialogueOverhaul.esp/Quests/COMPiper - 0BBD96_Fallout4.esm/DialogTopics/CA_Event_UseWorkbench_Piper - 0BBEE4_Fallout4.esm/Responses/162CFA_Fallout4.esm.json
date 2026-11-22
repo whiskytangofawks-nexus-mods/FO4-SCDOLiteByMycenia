@@ -1,0 +1,32 @@
+{
+  "FormKey": "162CFA:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "162CF9:Fallout4.esm",
+  "DialogGroup": "162CF9:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "154F0E:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Handy, aren't ya?"
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xB0EEB8F5496ED001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

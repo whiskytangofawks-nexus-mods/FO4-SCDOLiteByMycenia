@@ -1,0 +1,31 @@
+{
+  "FormKey": "006E7D:DLCRobot.esm",
+  "VersionControl": 10278,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "006E7C:DLCRobot.esm",
+  "DialogGroup": "006E76:DLCRobot.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Let's take them out!"
+      },
+      "ScriptNotes": "Android voice",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xB018D4528F12D101"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

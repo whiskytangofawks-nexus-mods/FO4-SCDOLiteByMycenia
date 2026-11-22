@@ -1,0 +1,31 @@
+{
+  "FormKey": "1D4AC0:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "1D4ABF:Fallout4.esm",
+  "DialogGroup": "1D4ABF:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84A:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "This is sick."
+      },
+      "ScriptNotes": "The player is eating a corpse. You think it's repugnant.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x80C1BBBC0073D001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

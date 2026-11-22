@@ -1,0 +1,32 @@
+{
+  "FormKey": "1284AB:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "1284AA:Fallout4.esm",
+  "DialogGroup": "1284A8:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Hey, Emperor. Love the outfit."
+      },
+      "ScriptNotes": "Player is walking around without clothes on.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x30F7133D5EE9CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

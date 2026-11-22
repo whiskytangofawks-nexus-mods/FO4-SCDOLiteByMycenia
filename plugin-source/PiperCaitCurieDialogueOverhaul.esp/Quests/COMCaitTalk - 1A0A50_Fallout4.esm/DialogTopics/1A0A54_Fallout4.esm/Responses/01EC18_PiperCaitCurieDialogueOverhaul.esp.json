@@ -1,0 +1,29 @@
+{
+  "FormKey": "01EC18:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10096,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "1A0A8A:Fallout4.esm",
+  "DialogGroup": "1A0A85:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0C8670:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "If you're tryin' to piss me off, it's workin'."
+      },
+      "ScriptNotes": "Talking to someone you're not pleased with.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xD058E1EEBF9CD501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

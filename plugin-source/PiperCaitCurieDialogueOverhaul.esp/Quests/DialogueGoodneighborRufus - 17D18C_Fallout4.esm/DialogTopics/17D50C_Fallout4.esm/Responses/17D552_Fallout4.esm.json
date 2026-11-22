@@ -1,0 +1,32 @@
+{
+  "FormKey": "17D552:Fallout4.esm",
+  "VersionControl": 10284,
+  "Version2": 5,
+  "Flags": {
+    "Flags": [
+      "0x1",
+      "ForceAllChildrenPlayerActivateOnly"
+    ]
+  },
+  "PreviousDialog": "17D553:Fallout4.esm",
+  "DialogGroup": "18772D:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0C866F:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Hey there. You're new 'round Goodneighbor if I'm not mistaken. What do ya think?"
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xE0FC9CA3F24AD001"
+    }
+  ],
+  "StartScene": "17D57B:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

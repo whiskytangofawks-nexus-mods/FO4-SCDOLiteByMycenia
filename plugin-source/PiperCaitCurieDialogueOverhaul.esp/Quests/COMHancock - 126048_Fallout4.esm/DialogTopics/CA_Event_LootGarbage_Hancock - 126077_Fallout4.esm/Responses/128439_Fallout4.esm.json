@@ -1,0 +1,32 @@
+{
+  "FormKey": "128439:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "128438:Fallout4.esm",
+  "DialogGroup": "128437:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You do what you gotta."
+      },
+      "ScriptNotes": "Player is digging through garbage.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xB07843970ABCCF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

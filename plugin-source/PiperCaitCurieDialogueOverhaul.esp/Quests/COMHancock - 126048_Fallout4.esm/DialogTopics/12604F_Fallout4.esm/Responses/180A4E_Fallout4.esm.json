@@ -1,0 +1,32 @@
+{
+  "FormKey": "180A4E:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "1260F6:Fallout4.esm",
+  "DialogGroup": "1260ED:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA849:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "What? That it?"
+      },
+      "ScriptNotes": "Defeated an enemy in combat.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xE061F1039AE9CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

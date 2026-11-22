@@ -1,0 +1,32 @@
+{
+  "FormKey": "12842C:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "12842B:Fallout4.esm",
+  "DialogGroup": "12842B:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "154F0E:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You feel as bad as you look?"
+      },
+      "ScriptNotes": "Player has gotten addicted to chems.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x30C9CBF408BCCF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

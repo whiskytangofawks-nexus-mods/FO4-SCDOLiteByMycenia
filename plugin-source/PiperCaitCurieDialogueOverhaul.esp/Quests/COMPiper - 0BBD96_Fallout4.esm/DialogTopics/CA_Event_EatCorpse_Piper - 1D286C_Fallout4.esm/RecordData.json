@@ -1,0 +1,15 @@
+{
+  "FormKey": "1D286C:Fallout4.esm",
+  "VersionControl": 9925,
+  "EditorID": "CA_Event_EatCorpse_Piper",
+  "Version2": 2,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "CA_Event_EatCorpse_Piper"
+  },
+  "Branch": "0BBEB7:Fallout4.esm",
+  "Quest": "0BBD96:Fallout4.esm",
+  "Keyword": "1D2878:Fallout4.esm",
+  "SubtypeName": "CUST",
+  "Unknown": 424
+}

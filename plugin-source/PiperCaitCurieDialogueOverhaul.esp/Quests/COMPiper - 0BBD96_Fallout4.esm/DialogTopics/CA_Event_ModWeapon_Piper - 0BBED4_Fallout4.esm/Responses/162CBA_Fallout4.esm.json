@@ -1,0 +1,32 @@
+{
+  "FormKey": "162CBA:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "162CB9:Fallout4.esm",
+  "DialogGroup": "162CB9:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Mean lookin' machine, you got there."
+      },
+      "ScriptNotes": "Player just modified a weapon.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x50502B8B2E96D301"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

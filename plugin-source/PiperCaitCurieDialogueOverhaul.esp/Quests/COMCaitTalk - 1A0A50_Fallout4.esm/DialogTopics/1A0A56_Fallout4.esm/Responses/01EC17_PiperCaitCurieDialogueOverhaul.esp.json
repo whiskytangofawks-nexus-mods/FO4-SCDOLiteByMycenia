@@ -1,0 +1,29 @@
+{
+  "FormKey": "01EC17:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10096,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "01EC16:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "1A0A67:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Bein' out here with you makes me glad I left the Combat Zone."
+      },
+      "ScriptNotes": "Talking to your best friend.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x3001E3C6BF9CD501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

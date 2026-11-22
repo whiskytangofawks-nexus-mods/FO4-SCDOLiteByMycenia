@@ -1,0 +1,56 @@
+{
+  "FormKey": "006CA3:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10074,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x2000"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "006CBD:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "10BD3F:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I think this being human agrees with me quite well."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x50CBDAEEB78BD501"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "CompareOperator": "GreaterThanOrEqualTo",
+      "ComparisonValue": 500.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStage",
+        "Unknown2": 4359,
+        "ParameterOneRecord": "16454E:Fallout4.esm",
+        "ParameterOneNumber": 1459534
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "IsInInterior",
+        "Unknown2": 4359
+      }
+    }
+  ],
+  "AudioOutputOverride": "10F216:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

@@ -1,0 +1,35 @@
+{
+  "FormKey": "003660:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10072,
+  "Flags": {
+    "Flags": [
+      "0x1",
+      "Random"
+    ]
+  },
+  "PreviousDialog": "00365F:PiperCaitCurieDialogueOverhaul.esp",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Can't keep you out."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xB01DD748EC8AD501"
+    }
+  ],
+  "Prompt": {
+    "TargetLanguage": "English",
+    "Value": "More Options"
+  },
+  "StartScene": "1A692A:Fallout4.esm",
+  "INTV": "0x01000000",
+  "StartScenePhase": "More Options",
+  "SubtitlePriority": "Low"
+}

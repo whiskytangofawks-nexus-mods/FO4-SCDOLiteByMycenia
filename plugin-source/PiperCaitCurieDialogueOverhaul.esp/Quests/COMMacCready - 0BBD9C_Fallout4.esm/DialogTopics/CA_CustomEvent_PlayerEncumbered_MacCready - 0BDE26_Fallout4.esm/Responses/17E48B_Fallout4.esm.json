@@ -1,0 +1,42 @@
+{
+  "FormKey": "17E48B:Fallout4.esm",
+  "VersionControl": 10278,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "17E484:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84C:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Unless you want to crawl across the Commonwealth, you should dump some stuff you're carrying."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xA0AE1A78F24AD001"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 25058,
+        "ParameterOneRecord": "002CF0:Fallout4.esm",
+        "ParameterOneNumber": 11504
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

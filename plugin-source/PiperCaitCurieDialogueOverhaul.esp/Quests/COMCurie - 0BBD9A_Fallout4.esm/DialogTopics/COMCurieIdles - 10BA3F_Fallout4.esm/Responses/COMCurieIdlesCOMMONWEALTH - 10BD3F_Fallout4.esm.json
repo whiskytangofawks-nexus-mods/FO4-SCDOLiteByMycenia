@@ -1,0 +1,24 @@
+{
+  "FormKey": "10BD3F:Fallout4.esm",
+  "MajorRecordFlagsRaw": 64,
+  "VersionControl": 10073,
+  "EditorID": "COMCurieIdlesCOMMONWEALTH",
+  "Version2": 1,
+  "Fallout4MajorRecordFlags": [
+    "0x40"
+  ],
+  "Flags": {
+    "Flags": [
+      "Random",
+      "ChildInfosDontInheritResetData",
+      "ForceAllChildrenRandom"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "0851BA:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "0",
+  "MajorFlags": [
+    "InfoGroup"
+  ]
+}

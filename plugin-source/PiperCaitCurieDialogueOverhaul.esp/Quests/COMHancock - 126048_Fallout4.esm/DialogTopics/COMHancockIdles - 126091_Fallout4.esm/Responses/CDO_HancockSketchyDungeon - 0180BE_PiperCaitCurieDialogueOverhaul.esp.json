@@ -1,0 +1,23 @@
+{
+  "FormKey": "0180BE:PiperCaitCurieDialogueOverhaul.esp",
+  "MajorRecordFlagsRaw": 64,
+  "VersionControl": 10089,
+  "EditorID": "CDO_HancockSketchyDungeon",
+  "Fallout4MajorRecordFlags": [
+    "0x40"
+  ],
+  "Flags": {
+    "Flags": [
+      "Random",
+      "ChildInfosDontInheritResetData",
+      "ForceAllChildrenRandom"
+    ],
+    "ResetHours": 0.9997711
+  },
+  "PreviousDialog": "126267:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "0",
+  "MajorFlags": [
+    "InfoGroup"
+  ]
+}

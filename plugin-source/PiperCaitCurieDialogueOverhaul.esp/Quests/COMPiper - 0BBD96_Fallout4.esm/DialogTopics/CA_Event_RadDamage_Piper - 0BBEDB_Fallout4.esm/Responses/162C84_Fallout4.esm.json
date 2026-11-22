@@ -1,0 +1,32 @@
+{
+  "FormKey": "162C84:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "162C83:Fallout4.esm",
+  "DialogGroup": "162C83:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You wanna get out of here? I don't think we'd make pretty ghouls."
+      },
+      "ScriptNotes": "Taking radiation damage.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xF0D3C08BBCE9D301"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

@@ -1,0 +1,29 @@
+{
+  "FormKey": "01F4A0:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10096,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "01F49F:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "1A2EB6:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0C866C:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You're one of the finest soldiers I've ever had the privilege of serving with."
+      },
+      "ScriptNotes": "Talking to your best friend.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x5020F4ADEC9CD501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

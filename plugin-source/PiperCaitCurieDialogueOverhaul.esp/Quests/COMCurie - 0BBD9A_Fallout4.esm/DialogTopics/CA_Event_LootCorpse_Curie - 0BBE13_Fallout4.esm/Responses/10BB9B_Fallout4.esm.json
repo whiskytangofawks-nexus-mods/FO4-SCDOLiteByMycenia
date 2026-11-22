@@ -1,0 +1,67 @@
+{
+  "FormKey": "10BB9B:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "10BB9A:Fallout4.esm",
+  "DialogGroup": "10BB9A:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You should wash your hands after that. It can be unsanitary to handle the deceased."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x60E21B649955CF01"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Target",
+        "Function": "HasKeyword",
+        "Unknown2": 44331,
+        "ParameterOneRecord": "02CB73:Fallout4.esm",
+        "ParameterOneNumber": 183155
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Target",
+        "Function": "HasKeyword",
+        "Unknown2": 44331,
+        "ParameterOneRecord": "10C3CE:Fallout4.esm",
+        "ParameterOneNumber": 1098702
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Target",
+        "Function": "HasKeyword",
+        "Unknown2": 44331,
+        "ParameterOneRecord": "0B2BF3:Fallout4.esm",
+        "ParameterOneNumber": 732147
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

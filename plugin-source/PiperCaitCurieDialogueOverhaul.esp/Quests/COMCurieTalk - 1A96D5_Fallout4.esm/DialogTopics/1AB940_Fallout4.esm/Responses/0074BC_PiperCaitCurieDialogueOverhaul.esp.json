@@ -1,0 +1,47 @@
+{
+  "FormKey": "0074BC:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10074,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "0074BB:PiperCaitCurieDialogueOverhaul.esp",
+  "OverrideFileName": "0000365b",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Just curious what you're thinking."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xA0E8CB4B298CD501"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "CompareOperator": "LessThan",
+      "ComparisonValue": 500.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStage",
+        "Unknown2": 4373,
+        "ParameterOneRecord": "16454E:Fallout4.esm",
+        "ParameterOneNumber": 1459534
+      }
+    }
+  ],
+  "Prompt": {
+    "TargetLanguage": "English",
+    "Value": "Your Thoughts?"
+  },
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

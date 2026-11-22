@@ -1,0 +1,32 @@
+{
+  "FormKey": "162CD5:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "162CD4:Fallout4.esm",
+  "DialogGroup": "162CD3:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA849:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Sweet dreams!"
+      },
+      "ScriptNotes": "In the heat of battle.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x207A352C4E34D001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

@@ -1,0 +1,45 @@
+{
+  "FormKey": "001754:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10071,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x2000"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "001753:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "162DA6:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Blue."
+      },
+      "ScriptNotes": "Entering combat.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x1055FF77D189D501"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4350,
+        "ParameterOneRecord": "00395F:Fallout4.esm",
+        "ParameterOneNumber": 14687
+      }
+    }
+  ],
+  "AudioOutputOverride": "10F216:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

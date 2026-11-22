@@ -1,0 +1,31 @@
+{
+  "FormKey": "11ADDF:Fallout4.esm",
+  "VersionControl": 10078,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "11ADDE:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Planning on putting down a few deathclaws with that?"
+      },
+      "ScriptNotes": "said with a smile",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x808A150F1C6BCF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

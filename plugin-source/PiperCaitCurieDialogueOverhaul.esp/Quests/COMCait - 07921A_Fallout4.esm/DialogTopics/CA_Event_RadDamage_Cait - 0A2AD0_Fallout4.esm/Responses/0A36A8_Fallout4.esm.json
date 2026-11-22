@@ -1,0 +1,30 @@
+{
+  "FormKey": "0A36A8:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "0A2AF0:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Watch it, we're takin' rads."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": ""
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

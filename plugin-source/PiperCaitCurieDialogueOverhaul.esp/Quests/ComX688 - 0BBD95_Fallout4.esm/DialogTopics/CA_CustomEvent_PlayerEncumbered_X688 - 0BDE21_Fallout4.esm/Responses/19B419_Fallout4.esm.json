@@ -1,0 +1,30 @@
+{
+  "FormKey": "19B419:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "19B418:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA849:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You're not going to be light on your feet with all that that gear you're carrying."
+      },
+      "ScriptNotes": "Disapproving",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x0036385FA24FD001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

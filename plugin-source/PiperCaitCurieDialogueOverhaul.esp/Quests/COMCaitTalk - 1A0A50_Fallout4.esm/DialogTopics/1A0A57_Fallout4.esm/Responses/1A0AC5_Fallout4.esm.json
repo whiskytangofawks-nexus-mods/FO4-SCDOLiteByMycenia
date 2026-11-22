@@ -1,0 +1,30 @@
+{
+  "FormKey": "1A0AC5:Fallout4.esm",
+  "VersionControl": 10096,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "1A0AC4:Fallout4.esm",
+  "DialogGroup": "1A0AC0:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA847:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "There's no way I could ask for a better partner or a better friend."
+      },
+      "ScriptNotes": "Talking to your best friend.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x101913DF9E50D001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

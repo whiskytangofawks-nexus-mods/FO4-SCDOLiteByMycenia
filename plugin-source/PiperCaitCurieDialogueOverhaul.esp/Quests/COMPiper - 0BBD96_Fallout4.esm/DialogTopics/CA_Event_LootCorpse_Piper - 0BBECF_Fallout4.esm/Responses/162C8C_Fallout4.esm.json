@@ -1,0 +1,32 @@
+{
+  "FormKey": "162C8C:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 5,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "162C8B:Fallout4.esm",
+  "DialogGroup": "162C8B:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Free for the taking."
+      },
+      "ScriptNotes": "Player is looting a corpse.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x6083A6096049D001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

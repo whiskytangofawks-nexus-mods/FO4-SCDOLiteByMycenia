@@ -1,0 +1,30 @@
+{
+  "FormKey": "1D2876:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "1D2875:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0C8674:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I've seen some nasty things in me day, but I think you just topped them all."
+      },
+      "ScriptNotes": "player is eating a corpse, you think that's gross... no matter how many times you've seen him do that",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xF0B07F14B273D001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

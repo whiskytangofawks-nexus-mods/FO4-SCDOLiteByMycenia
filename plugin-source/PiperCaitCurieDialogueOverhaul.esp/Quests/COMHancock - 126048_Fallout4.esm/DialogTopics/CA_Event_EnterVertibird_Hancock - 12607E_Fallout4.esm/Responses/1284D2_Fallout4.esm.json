@@ -1,0 +1,32 @@
+{
+  "FormKey": "1284D2:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "1284D1:Fallout4.esm",
+  "DialogGroup": "1284D1:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Now this is a rush."
+      },
+      "ScriptNotes": "Honestly excited. Player and Hancock have just entered a Vertibird.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x30CC1CD709BCCF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

@@ -1,0 +1,15 @@
+{
+  "FormKey": "0A2AD3:Fallout4.esm",
+  "VersionControl": 9925,
+  "EditorID": "CA_Event_EnterPowerArmor_Cait",
+  "Version2": 2,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "CA_Event_EnterPowerArmor_Cait"
+  },
+  "Branch": "0792C8:Fallout4.esm",
+  "Quest": "07921A:Fallout4.esm",
+  "Keyword": "0A1B63:Fallout4.esm",
+  "SubtypeName": "CUST",
+  "Unknown": 424
+}

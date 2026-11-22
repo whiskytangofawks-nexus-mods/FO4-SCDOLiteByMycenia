@@ -1,0 +1,29 @@
+{
+  "FormKey": "020E77:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10097,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "020E76:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "04501A:DLCNukaWorld.esm",
+  "Responses": [
+    {
+      "Emotion": "0C8670:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You sure you're cut out to be a Raider, let alone lead a bunch of 'em?"
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x90FEC55DA19DD501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

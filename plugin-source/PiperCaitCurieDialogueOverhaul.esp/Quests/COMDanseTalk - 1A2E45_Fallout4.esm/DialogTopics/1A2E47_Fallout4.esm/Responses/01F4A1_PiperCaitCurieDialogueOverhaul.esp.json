@@ -1,0 +1,29 @@
+{
+  "FormKey": "01F4A1:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10096,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "1A2E97:Fallout4.esm",
+  "DialogGroup": "1A2E92:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0C866F:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "With you standing by me, I feel like I can take on the world."
+      },
+      "ScriptNotes": "You're speaking to someone you're desperately in love with.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x90C3B2DEEC9CD501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

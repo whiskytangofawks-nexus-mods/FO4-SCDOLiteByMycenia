@@ -1,0 +1,32 @@
+{
+  "FormKey": "128494:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "128493:Fallout4.esm",
+  "DialogGroup": "128491:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Just throw it wherever."
+      },
+      "ScriptNotes": "Player dropped a useful item.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xC02B4AA609BCCF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

@@ -1,0 +1,31 @@
+{
+  "FormKey": "000E04:DLCRobot.esm",
+  "VersionControl": 10278,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "000E03:DLCRobot.esm",
+  "DialogGroup": "000E02:DLCRobot.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Running around without clothes doesn't seem to be the smartest thing to do in an environment like this."
+      },
+      "ScriptNotes": "Android voice",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x50400C9ADE0DD101"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

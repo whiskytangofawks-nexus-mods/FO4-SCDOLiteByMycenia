@@ -1,0 +1,32 @@
+{
+  "FormKey": "157781:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "157780:Fallout4.esm",
+  "DialogGroup": "15777E:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Anyone asks, just, uh, say you lost your keys."
+      },
+      "ScriptNotes": "Watching the player pick a lock of an owned object.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x60BEEF5BD2C0D301"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

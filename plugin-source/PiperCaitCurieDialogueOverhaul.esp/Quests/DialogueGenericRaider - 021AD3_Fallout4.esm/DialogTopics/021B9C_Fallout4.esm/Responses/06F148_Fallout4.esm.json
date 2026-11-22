@@ -1,0 +1,33 @@
+{
+  "FormKey": "06F148:Fallout4.esm",
+  "VersionControl": 10093,
+  "Version2": 7,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x2000"
+    ],
+    "ResetHours": 0.9997711
+  },
+  "PreviousDialog": "06F147:Fallout4.esm",
+  "DialogGroup": "0C6F2A:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I'm gonna tear your fuckin' throat out!"
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": ""
+    }
+  ],
+  "AudioOutputOverride": "02DE0E:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

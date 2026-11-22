@@ -1,0 +1,42 @@
+{
+  "FormKey": "162C8D:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "162C8C:Fallout4.esm",
+  "DialogGroup": "162C8B:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I can carry something if you need me to."
+      },
+      "ScriptNotes": "Player is looting a corpse.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x80847C626049D001"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "IsOverEncumbered",
+        "Unknown2": 24949
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

@@ -1,0 +1,929 @@
+{
+  "FormKey": "0BBD97:Fallout4.esm",
+  "VersionControl": 9925,
+  "EditorID": "COMDanse",
+  "Version2": 3,
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "affinityscenehandlerscript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "CA_T1_Infatuation",
+            "Object": "04B1C4:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "CA_T2_Admiration",
+            "Object": "04B1C5:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "CA_T3_Neutral",
+            "Object": "04B1C6:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "CA_T4_Disdain",
+            "Object": "04B1C7:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "CA_T5_Hatred",
+            "Object": "04B1C8:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "CA_TCustom1_Confidant",
+            "Object": "0F75E2:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "CA_TCustom2_Friend",
+            "Object": "0F75E1:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "CompanionAlias",
+            "Object": "0BBD97:Fallout4.esm",
+            "Alias": 0
+          }
+        ]
+      }
+    ],
+    "Script": {
+      "Name": "Fragments:Quests:QF_COMDanse_000BBD97",
+      "Properties": [
+        {
+          "MutagenObjectType": "ScriptObjectProperty",
+          "Name": "Alias_Danse",
+          "Object": "0BBD97:Fallout4.esm",
+          "Alias": 0
+        },
+        {
+          "MutagenObjectType": "ScriptObjectProperty",
+          "Name": "CA_T4_Disdain",
+          "Object": "04B1C7:Fallout4.esm"
+        },
+        {
+          "MutagenObjectType": "ScriptObjectProperty",
+          "Name": "CA_T5_Hatred",
+          "Object": "04B1C8:Fallout4.esm"
+        },
+        {
+          "MutagenObjectType": "ScriptObjectProperty",
+          "Name": "CA_WantsToTalk",
+          "Object": "0FA86B:Fallout4.esm"
+        },
+        {
+          "MutagenObjectType": "ScriptObjectProperty",
+          "Name": "CA_WantsToTalkMurder",
+          "Object": "21BDFF:Fallout4.esm"
+        },
+        {
+          "MutagenObjectType": "ScriptObjectProperty",
+          "Name": "FollowerEndgameForceGreetOn",
+          "Object": "218F37:Fallout4.esm"
+        },
+        {
+          "MutagenObjectType": "ScriptObjectProperty",
+          "Name": "HasBeenCompanionFaction",
+          "Object": "0A1B85:Fallout4.esm"
+        }
+      ]
+    },
+    "Fragments": [
+      {
+        "Stage": 80,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_COMDanse_000BBD97",
+        "FragmentName": "Fragment_Stage_0080_Item_00"
+      },
+      {
+        "Stage": 90,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_COMDanse_000BBD97",
+        "FragmentName": "Fragment_Stage_0090_Item_00"
+      },
+      {
+        "Stage": 91,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_COMDanse_000BBD97",
+        "FragmentName": "Fragment_Stage_0091_Item_00"
+      },
+      {
+        "Stage": 110,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_COMDanse_000BBD97",
+        "FragmentName": "Fragment_Stage_0110_Item_00"
+      },
+      {
+        "Stage": 120,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_COMDanse_000BBD97",
+        "FragmentName": "Fragment_Stage_0120_Item_00"
+      },
+      {
+        "Stage": 130,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_COMDanse_000BBD97",
+        "FragmentName": "Fragment_Stage_0130_Item_00"
+      },
+      {
+        "Stage": 150,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_COMDanse_000BBD97",
+        "FragmentName": "Fragment_Stage_0150_Item_00"
+      },
+      {
+        "Stage": 160,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_COMDanse_000BBD97",
+        "FragmentName": "Fragment_Stage_0160_Item_00"
+      },
+      {
+        "Stage": 210,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_COMDanse_000BBD97",
+        "FragmentName": "Fragment_Stage_0210_Item_00"
+      },
+      {
+        "Stage": 220,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_COMDanse_000BBD97",
+        "FragmentName": "Fragment_Stage_0220_Item_00"
+      },
+      {
+        "Stage": 240,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_COMDanse_000BBD97",
+        "FragmentName": "Fragment_Stage_0240_Item_00"
+      },
+      {
+        "Stage": 250,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_COMDanse_000BBD97",
+        "FragmentName": "Fragment_Stage_0250_Item_00"
+      },
+      {
+        "Stage": 320,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_COMDanse_000BBD97",
+        "FragmentName": "Fragment_Stage_0320_Item_00"
+      },
+      {
+        "Stage": 330,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_COMDanse_000BBD97",
+        "FragmentName": "Fragment_Stage_0330_Item_00"
+      },
+      {
+        "Stage": 350,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_COMDanse_000BBD97",
+        "FragmentName": "Fragment_Stage_0350_Item_00"
+      },
+      {
+        "Stage": 360,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_COMDanse_000BBD97",
+        "FragmentName": "Fragment_Stage_0360_Item_00"
+      },
+      {
+        "Stage": 406,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_COMDanse_000BBD97",
+        "FragmentName": "Fragment_Stage_0406_Item_00"
+      },
+      {
+        "Stage": 407,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_COMDanse_000BBD97",
+        "FragmentName": "Fragment_Stage_0407_Item_00"
+      },
+      {
+        "Stage": 410,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_COMDanse_000BBD97",
+        "FragmentName": "Fragment_Stage_0410_Item_00"
+      },
+      {
+        "Stage": 420,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_COMDanse_000BBD97",
+        "FragmentName": "Fragment_Stage_0420_Item_00"
+      },
+      {
+        "Stage": 440,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_COMDanse_000BBD97",
+        "FragmentName": "Fragment_Stage_0440_Item_00"
+      },
+      {
+        "Stage": 450,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_COMDanse_000BBD97",
+        "FragmentName": "Fragment_Stage_0450_Item_00"
+      },
+      {
+        "Stage": 470,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_COMDanse_000BBD97",
+        "FragmentName": "Fragment_Stage_0470_Item_00"
+      },
+      {
+        "Stage": 480,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_COMDanse_000BBD97",
+        "FragmentName": "Fragment_Stage_0480_Item_00"
+      },
+      {
+        "Stage": 496,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_COMDanse_000BBD97",
+        "FragmentName": "Fragment_Stage_0496_Item_00"
+      },
+      {
+        "Stage": 497,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_COMDanse_000BBD97",
+        "FragmentName": "Fragment_Stage_0497_Item_00"
+      },
+      {
+        "Stage": 510,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_COMDanse_000BBD97",
+        "FragmentName": "Fragment_Stage_0510_Item_00"
+      },
+      {
+        "Stage": 515,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_COMDanse_000BBD97",
+        "FragmentName": "Fragment_Stage_0515_Item_00"
+      },
+      {
+        "Stage": 520,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_COMDanse_000BBD97",
+        "FragmentName": "Fragment_Stage_0520_Item_00"
+      },
+      {
+        "Stage": 522,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_COMDanse_000BBD97",
+        "FragmentName": "Fragment_Stage_0522_Item_00"
+      },
+      {
+        "Stage": 525,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_COMDanse_000BBD97",
+        "FragmentName": "Fragment_Stage_0525_Item_00"
+      },
+      {
+        "Stage": 540,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_COMDanse_000BBD97",
+        "FragmentName": "Fragment_Stage_0540_Item_00"
+      },
+      {
+        "Stage": 550,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_COMDanse_000BBD97",
+        "FragmentName": "Fragment_Stage_0550_Item_00"
+      },
+      {
+        "Stage": 600,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_COMDanse_000BBD97",
+        "FragmentName": "Fragment_Stage_0600_Item_00"
+      },
+      {
+        "Stage": 610,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_COMDanse_000BBD97",
+        "FragmentName": "Fragment_Stage_0610_Item_00"
+      },
+      {
+        "Stage": 620,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_COMDanse_000BBD97",
+        "FragmentName": "Fragment_Stage_0620_Item_00"
+      },
+      {
+        "Stage": 1000,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_COMDanse_000BBD97",
+        "FragmentName": "Fragment_Stage_1000_Item_00"
+      }
+    ]
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Paladin Danse Companion Dialogue"
+  },
+  "Data": {
+    "Flags": [
+      "StartGameEnabled",
+      "AllowRepeatedStages",
+      "StartsEnabled",
+      "RunOnce"
+    ],
+    "Priority": 60,
+    "Unused": 92
+  },
+  "Filter": "Followers\\Companions\\COM\\",
+  "DialogConditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsAliasRef"
+      }
+    }
+  ],
+  "UnusedConditions": [],
+  "Stages": [
+    {
+      "Index": 80,
+      "Unknown": 28,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Pickup Companion"
+        }
+      ]
+    },
+    {
+      "Index": 90,
+      "Unknown": 28,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Dismiss Companion"
+        }
+      ]
+    },
+    {
+      "Index": 91,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Dismiss Danse Forever"
+        }
+      ]
+    },
+    {
+      "Index": 100,
+      "Unknown": 27,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Hatred"
+        }
+      ]
+    },
+    {
+      "Index": 110,
+      "Unknown": 27,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Hatred Forcegreeted"
+        }
+      ]
+    },
+    {
+      "Index": 120,
+      "Unknown": 27,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Hatred Scene Done"
+        }
+      ]
+    },
+    {
+      "Index": 130,
+      "Unknown": 28,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Hatred Scene Bail Out"
+        }
+      ]
+    },
+    {
+      "Index": 140,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Hatred (from Disdain) Repeat"
+        }
+      ]
+    },
+    {
+      "Index": 150,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Hatred (from Disdain) Repeat Forcegreeted"
+        }
+      ]
+    },
+    {
+      "Index": 160,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Hatred (from Disdain) Repeat Done"
+        }
+      ]
+    },
+    {
+      "Index": 200,
+      "Unknown": 27,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Disdain"
+        }
+      ]
+    },
+    {
+      "Index": 210,
+      "Unknown": 27,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Disdain Forcegreeted"
+        }
+      ]
+    },
+    {
+      "Index": 220,
+      "Unknown": 27,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Disdain Scene Done"
+        }
+      ]
+    },
+    {
+      "Index": 230,
+      "Unknown": 28,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Disdain (From Neutral) Repeater Scene"
+        }
+      ]
+    },
+    {
+      "Index": 240,
+      "Unknown": 28,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Disdain (From Neutral) Repeater Forcegreeted"
+        }
+      ]
+    },
+    {
+      "Index": 250,
+      "Unknown": 28,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Disdain (From Neutral) Repeater Scene Done"
+        }
+      ]
+    },
+    {
+      "Index": 300,
+      "Unknown": 27,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Neutral"
+        }
+      ]
+    },
+    {
+      "Index": 310,
+      "Unknown": 28,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Neutral (From Admiration) Repeater Scene"
+        }
+      ]
+    },
+    {
+      "Index": 320,
+      "Unknown": 28,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Neutral (From Admiration) Repeater Forcegreeted"
+        }
+      ]
+    },
+    {
+      "Index": 330,
+      "Unknown": 28,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Neutral (From Admiration) Repeater Scene Done"
+        }
+      ]
+    },
+    {
+      "Index": 340,
+      "Unknown": 28,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Neutral (From Disdain) Repeater Scene"
+        }
+      ]
+    },
+    {
+      "Index": 350,
+      "Unknown": 28,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Neutral (From Disdain) Repeater Forcegreeted"
+        }
+      ]
+    },
+    {
+      "Index": 360,
+      "Unknown": 28,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Neutral (From Disdain) Repeater Scene Done"
+        }
+      ]
+    },
+    {
+      "Index": 400,
+      "Unknown": 27,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Admiration"
+        }
+      ]
+    },
+    {
+      "Index": 405,
+      "Unknown": 28,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Friendship Scene"
+        }
+      ]
+    },
+    {
+      "Index": 406,
+      "Unknown": 28,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Friendship Scene Forcegreeted"
+        }
+      ]
+    },
+    {
+      "Index": 407,
+      "Unknown": 28,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Friendship Scene Done"
+        }
+      ]
+    },
+    {
+      "Index": 410,
+      "Unknown": 27,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Admiration Forcegreeted"
+        }
+      ]
+    },
+    {
+      "Index": 420,
+      "Unknown": 27,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Admiration Scene Done"
+        }
+      ]
+    },
+    {
+      "Index": 430,
+      "Unknown": 28,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Admiration (From Infatuation) Repeater Scene"
+        }
+      ]
+    },
+    {
+      "Index": 440,
+      "Unknown": 28,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Admiration (From Infatuation) Repeater Forcegreeted"
+        }
+      ]
+    },
+    {
+      "Index": 450,
+      "Unknown": 28,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Admiration (From Infatuation) Repeater Scene Done"
+        }
+      ]
+    },
+    {
+      "Index": 460,
+      "Unknown": 28,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Admiration (From Neutral) Repeater Scene"
+        }
+      ]
+    },
+    {
+      "Index": 470,
+      "Unknown": 28,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Admiration (From Neutral) Repeater Forcegreeted"
+        }
+      ]
+    },
+    {
+      "Index": 480,
+      "Unknown": 28,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Admiration (From Neutral) Repeater Done"
+        }
+      ]
+    },
+    {
+      "Index": 495,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Confidant"
+        }
+      ]
+    },
+    {
+      "Index": 496,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Confidant Scene Forcegreeted"
+        }
+      ]
+    },
+    {
+      "Index": 497,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Confidant Scene Done"
+        }
+      ]
+    },
+    {
+      "Index": 500,
+      "Unknown": 27,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Infatuation"
+        }
+      ]
+    },
+    {
+      "Index": 510,
+      "Unknown": 27,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Infatuation Forcegreeted"
+        }
+      ]
+    },
+    {
+      "Index": 515,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Infatuation Scene Done - Romance Declined Temp"
+        }
+      ]
+    },
+    {
+      "Index": 520,
+      "Unknown": 27,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Infatuation Scene Done - Romance Failed"
+        }
+      ]
+    },
+    {
+      "Index": 522,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Infatuation Scene Done - Romance Declined Perm"
+        }
+      ]
+    },
+    {
+      "Index": 525,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Infatuation Scene Done - Romance Success"
+        }
+      ]
+    },
+    {
+      "Index": 530,
+      "Unknown": 28,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Infatuation (From Admiration) Repeater Scene"
+        }
+      ]
+    },
+    {
+      "Index": 540,
+      "Unknown": 28,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Infatuation (From Admiration) Repeater Forcegreeted"
+        }
+      ]
+    },
+    {
+      "Index": 550,
+      "Unknown": 28,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Infatuation (From Admiration) Repeater Scene Done"
+        }
+      ]
+    },
+    {
+      "Index": 560,
+      "Unknown": 28,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Infatuation (From Admiration) Repeater - player says no"
+        }
+      ]
+    },
+    {
+      "Index": 600,
+      "Unknown": 15,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Murder Warning"
+        }
+      ]
+    },
+    {
+      "Index": 610,
+      "Unknown": 15,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Murder Warning Forcegreeted"
+        }
+      ]
+    },
+    {
+      "Index": 620,
+      "Unknown": 15,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Murder Warning Done"
+        }
+      ]
+    },
+    {
+      "Index": 630,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Murder Quit"
+        }
+      ]
+    },
+    {
+      "Index": 1000,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "MQ302 - endgame conversation started"
+        }
+      ]
+    },
+    {
+      "Index": 1010,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "MQ302 - endgame conversation done"
+        }
+      ]
+    }
+  ],
+  "Aliases": [
+    {
+      "MutagenObjectType": "QuestReferenceAlias",
+      "Name": "Danse",
+      "Flags": [
+        "QuestObject",
+        "AllowDead",
+        "AllowDisabled",
+        "AllowDestroyed"
+      ],
+      "UniqueActor": "027683:Fallout4.esm",
+      "VoiceTypes": "Null"
+    },
+    {
+      "MutagenObjectType": "QuestReferenceAlias",
+      "ID": 1,
+      "Name": "Companion",
+      "Flags": [
+        "Optional",
+        "ExternalAliasLinked",
+        "OptionalAllScenes"
+      ],
+      "External": {
+        "Quest": "0289E4:Fallout4.esm",
+        "AliasID": 0
+      },
+      "VoiceTypes": "Null"
+    },
+    {
+      "MutagenObjectType": "QuestReferenceAlias",
+      "ID": 2,
+      "Name": "Dogmeat",
+      "Flags": [
+        "Optional",
+        "ExternalAliasLinked",
+        "OptionalAllScenes"
+      ],
+      "External": {
+        "Quest": "0289E4:Fallout4.esm",
+        "AliasID": 5
+      },
+      "VoiceTypes": "Null"
+    }
+  ],
+  "QuestGroup": "0FE272:Fallout4.esm",
+  "Unknown": 424
+}

@@ -1,0 +1,30 @@
+{
+  "FormKey": "045031:DLCNukaWorld.esm",
+  "VersionControl": 10097,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "045030:DLCNukaWorld.esm",
+  "DialogGroup": "04502E:DLCNukaWorld.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Things are all right, I guess. Could use a little more action in my opinion, but you're the boss."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x4030E77F43CBD101"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

@@ -1,0 +1,89 @@
+{
+  "FormKey": "00FEA1:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10079,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 0.9997711
+  },
+  "PreviousDialog": "00FEA2:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "00B19B:PiperCaitCurieDialogueOverhaul.esp",
+  "OverrideFileName": "00005725",
+  "Responses": [
+    {
+      "Emotion": "0C866C:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Look, I'm just doing my job."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x4067A6DF4790D501"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsVoiceType",
+        "Unknown2": 4347,
+        "ParameterOneRecord": "023324:Fallout4.esm",
+        "ParameterOneNumber": 144164
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsVoiceType",
+        "Unknown2": 4347,
+        "ParameterOneRecord": "013ADD:Fallout4.esm",
+        "ParameterOneNumber": 80605
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsVoiceType",
+        "Unknown2": 4347,
+        "ParameterOneRecord": "013AD2:Fallout4.esm",
+        "ParameterOneNumber": 80594
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsVoiceType",
+        "Unknown2": 4347,
+        "ParameterOneRecord": "00002E:Fallout4.esm",
+        "ParameterOneNumber": 46
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

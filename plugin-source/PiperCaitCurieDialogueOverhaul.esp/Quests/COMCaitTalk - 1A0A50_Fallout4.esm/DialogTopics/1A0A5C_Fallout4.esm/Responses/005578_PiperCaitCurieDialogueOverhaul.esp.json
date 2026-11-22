@@ -1,0 +1,33 @@
+{
+  "FormKey": "005578:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10073,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "005577:PiperCaitCurieDialogueOverhaul.esp",
+  "OverrideFileName": "00004599",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I wanted to ask you about something else."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x109241F26C8BD501"
+    }
+  ],
+  "Prompt": {
+    "TargetLanguage": "English",
+    "Value": "More Options"
+  },
+  "StartScenePhase": "Romance",
+  "SubtitlePriority": "Low"
+}

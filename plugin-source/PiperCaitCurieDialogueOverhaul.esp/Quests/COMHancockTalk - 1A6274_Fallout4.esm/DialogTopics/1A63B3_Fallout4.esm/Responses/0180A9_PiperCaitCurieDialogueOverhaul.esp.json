@@ -1,0 +1,36 @@
+{
+  "FormKey": "0180A9:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10090,
+  "Flags": {
+    "Flags": [
+      "0x1",
+      "Random"
+    ],
+    "ResetHours": 11.999817
+  },
+  "PreviousDialog": "0180A4:PiperCaitCurieDialogueOverhaul.esp",
+  "Responses": [
+    {
+      "Emotion": "154F0E:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "What's the plan, killer?"
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x40904EBC7997D501"
+    }
+  ],
+  "Prompt": {
+    "TargetLanguage": "English",
+    "Value": "More Options"
+  },
+  "StartScene": "1A692C:Fallout4.esm",
+  "INTV": "0x01000000",
+  "StartScenePhase": "More Options",
+  "SubtitlePriority": "Low"
+}

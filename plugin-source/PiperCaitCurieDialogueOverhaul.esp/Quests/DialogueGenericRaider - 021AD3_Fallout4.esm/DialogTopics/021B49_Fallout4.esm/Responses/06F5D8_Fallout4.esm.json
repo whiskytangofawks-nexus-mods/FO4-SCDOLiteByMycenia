@@ -1,0 +1,33 @@
+{
+  "FormKey": "06F5D8:Fallout4.esm",
+  "VersionControl": 10096,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x2000"
+    ],
+    "ResetHours": 0.9997711
+  },
+  "PreviousDialog": "06F15C:Fallout4.esm",
+  "DialogGroup": "0C7D3D:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Show your face. Come on. I dare ya..."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": ""
+    }
+  ],
+  "AudioOutputOverride": "02DE0E:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

@@ -1,0 +1,32 @@
+{
+  "FormKey": "15779D:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "15779C:Fallout4.esm",
+  "DialogGroup": "15779A:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I wouldn't swallow any of this if I were you."
+      },
+      "ScriptNotes": "Nick goes swimming.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x403516CB48EECF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

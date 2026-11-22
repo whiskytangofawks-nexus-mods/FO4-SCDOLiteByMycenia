@@ -1,0 +1,15 @@
+{
+  "FormKey": "10BED1:Fallout4.esm",
+  "VersionControl": 9925,
+  "EditorID": "COMDanseIdles",
+  "Version2": 2,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "COMDanseIdles"
+  },
+  "Quest": "0BBD97:Fallout4.esm",
+  "Category": "Misc",
+  "Subtype": "Idle",
+  "SubtypeName": "IDLE",
+  "Unknown": 424
+}

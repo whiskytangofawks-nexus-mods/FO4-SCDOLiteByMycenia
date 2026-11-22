@@ -1,0 +1,32 @@
+{
+  "FormKey": "126152:Fallout4.esm",
+  "VersionControl": 10090,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "126151:Fallout4.esm",
+  "DialogGroup": "126151:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "118A4D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Sorry, pal."
+      },
+      "ScriptNotes": "Engaging in combat with a Feral Ghoul.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x409C750417BCCF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

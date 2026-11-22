@@ -1,0 +1,29 @@
+{
+  "FormKey": "01F49A:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10096,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "01F499:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "1A2F81:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I have to be honest, my patience with you is running thin."
+      },
+      "ScriptNotes": "Talking to someone you're not pleased with.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xA0F2E1D5EB9CD501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

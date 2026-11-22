@@ -1,0 +1,46 @@
+{
+  "FormKey": "19B2C6:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "11CE5E:Fallout4.esm",
+  "DialogGroup": "11CE60:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "With all due respect, ma'am, if you get wasted, don't expect me to carry you around."
+      },
+      "ScriptNotes": "Disapproving",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xE0C0B814984FD001"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetIsSex",
+        "Unknown2": 24931,
+        "ParameterOneRecord": "000001:Fallout4.esm",
+        "ParameterOneNumber": 1
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

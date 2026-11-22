@@ -1,0 +1,33 @@
+{
+  "FormKey": "0180E0:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10089,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x2000"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "0180DF:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "1260ED:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You sure got a way with weaponry."
+      },
+      "ScriptNotes": "Defeated an enemy in combat.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x80C346DC8497D501"
+    }
+  ],
+  "AudioOutputOverride": "10F216:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

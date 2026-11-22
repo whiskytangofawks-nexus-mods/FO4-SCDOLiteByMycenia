@@ -1,0 +1,29 @@
+{
+  "FormKey": "020E79:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10097,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "020E78:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "04501A:DLCNukaWorld.esm",
+  "Responses": [
+    {
+      "Emotion": "0C8670:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You need to think about getting your shit together."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xF01CF285A19DD501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

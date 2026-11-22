@@ -1,0 +1,32 @@
+{
+  "FormKey": "11E528:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "19B2D9:Fallout4.esm",
+  "DialogGroup": "11E525:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Is that... is your hair falling out? That's not good."
+      },
+      "ScriptNotes": "Perplexed, then concerned",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x70441600E16ECF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

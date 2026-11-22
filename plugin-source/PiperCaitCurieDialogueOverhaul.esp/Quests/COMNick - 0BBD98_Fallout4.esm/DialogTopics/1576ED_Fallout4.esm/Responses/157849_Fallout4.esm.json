@@ -1,0 +1,77 @@
+{
+  "FormKey": "157849:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 5,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "157848:Fallout4.esm",
+  "DialogGroup": "157847:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA849:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Here they come."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x801A5F1363A0CF01"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 24992,
+        "ParameterOneRecord": "00395F:Fallout4.esm",
+        "ParameterOneNumber": 14687
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "CompareOperator": "GreaterThan",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "CombatTarget",
+        "Function": "GetCombatGroupMemberCount",
+        "Unknown2": 24992
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "CombatTarget",
+        "Function": "GetIsRace",
+        "Unknown2": 24992,
+        "ParameterOneRecord": "0B28D3:Fallout4.esm",
+        "ParameterOneNumber": 731347
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "CombatTarget",
+        "Function": "GetIsRace",
+        "Unknown2": 24992,
+        "ParameterOneRecord": "0B1F08:Fallout4.esm",
+        "ParameterOneNumber": 728840
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

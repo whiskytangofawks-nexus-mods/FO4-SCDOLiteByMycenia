@@ -1,0 +1,32 @@
+{
+  "FormKey": "11CE32:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "11CE31:Fallout4.esm",
+  "DialogGroup": "11CE2F:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You sure that's worth it? You can get addicted pretty easily."
+      },
+      "ScriptNotes": "Doubtful, disapproving",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xA06A67C76D91CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

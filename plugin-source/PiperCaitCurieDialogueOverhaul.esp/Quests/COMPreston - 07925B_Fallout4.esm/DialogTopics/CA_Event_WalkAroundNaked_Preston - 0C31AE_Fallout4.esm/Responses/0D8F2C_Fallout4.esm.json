@@ -1,0 +1,33 @@
+{
+  "FormKey": "0D8F2C:Fallout4.esm",
+  "VersionControl": 10090,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ],
+    "ResetHours": 0.9997711
+  },
+  "PreviousDialog": "0D2AC3:Fallout4.esm",
+  "DialogGroup": "0D2AC2:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You're not going to like the sunburn you're going to get."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x202C956BFD3ECF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

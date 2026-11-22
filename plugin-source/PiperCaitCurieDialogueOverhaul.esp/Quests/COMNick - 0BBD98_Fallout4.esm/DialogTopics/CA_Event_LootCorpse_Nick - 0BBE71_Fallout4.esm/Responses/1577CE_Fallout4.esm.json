@@ -1,0 +1,42 @@
+{
+  "FormKey": "1577CE:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "1577CD:Fallout4.esm",
+  "DialogGroup": "1577CB:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0C866F:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Hey. Toss anything you can't haul my way."
+      },
+      "ScriptNotes": "Player is looting a dead body.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x50BA3811CFC0D301"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "IsOverEncumbered",
+        "Unknown2": 24990
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

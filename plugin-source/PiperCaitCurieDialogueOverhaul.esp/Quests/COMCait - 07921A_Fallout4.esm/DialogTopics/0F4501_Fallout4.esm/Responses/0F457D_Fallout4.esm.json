@@ -1,0 +1,32 @@
+{
+  "FormKey": "0F457D:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "0F457C:Fallout4.esm",
+  "DialogGroup": "0F4576:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I'm gonna rip your limbs off!"
+      },
+      "ScriptNotes": "MARK FOR RE-RECORD",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x0004C681CDAAD001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

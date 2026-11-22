@@ -1,0 +1,31 @@
+{
+  "FormKey": "006ED7:DLCRobot.esm",
+  "VersionControl": 10278,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "006ED6:DLCRobot.esm",
+  "DialogGroup": "006ECE:DLCRobot.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Hostility mode suspended."
+      },
+      "ScriptNotes": "Robot voice",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xC0F19A5E8812D101"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

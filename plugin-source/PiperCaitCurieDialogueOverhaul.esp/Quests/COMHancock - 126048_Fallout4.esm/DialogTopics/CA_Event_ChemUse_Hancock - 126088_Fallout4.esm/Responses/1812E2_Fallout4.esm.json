@@ -1,0 +1,32 @@
+{
+  "FormKey": "1812E2:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "128450:Fallout4.esm",
+  "DialogGroup": "12844D:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0C866F:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Never trip alone."
+      },
+      "ScriptNotes": "Player has used drugs.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xC0AFAB5A124BD001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

@@ -1,0 +1,45 @@
+{
+  "FormKey": "084458:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "0E5541:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84C:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Mum... you don't look so good."
+      },
+      "ScriptNotes": "said after player is exhibiting signs of radiation poisoning",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x60A329339619D001"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetIsSex",
+        "Unknown2": 24915,
+        "ParameterOneRecord": "000001:Fallout4.esm",
+        "ParameterOneNumber": 1
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

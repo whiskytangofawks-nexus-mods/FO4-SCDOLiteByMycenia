@@ -1,0 +1,79 @@
+{
+  "FormKey": "01B38D:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 6,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "15FD8A:Fallout4.esm",
+  "DialogGroup": "15FD84:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Hey, you mind keeping an eye out for a sec? Gotta run a diagnostic..."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xD0F190A393EFCF01"
+    },
+    {
+      "Emotion": "0FA84F:Fallout4.esm",
+      "ResponseNumber": 2,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "...whew. Thanks. What'd I miss?"
+      },
+      "ScriptNotes": "Wait two seconds before beginning this line.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x40FB8292CFEFCF01"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetQuestRunning",
+        "Unknown2": 43431,
+        "ParameterOneRecord": "001B3F:DLCCoast.esm",
+        "ParameterOneNumber": 33561407
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "IsInDialogueWithPlayer",
+        "Unknown2": 43431
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionGlobal",
+      "CompareOperator": "GreaterThanOrEqualTo",
+      "ComparisonValue": "04B1C7:Fallout4.esm",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetValue",
+        "Unknown2": 43431,
+        "ParameterOneRecord": "0A1B81:Fallout4.esm",
+        "ParameterOneNumber": 662401
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

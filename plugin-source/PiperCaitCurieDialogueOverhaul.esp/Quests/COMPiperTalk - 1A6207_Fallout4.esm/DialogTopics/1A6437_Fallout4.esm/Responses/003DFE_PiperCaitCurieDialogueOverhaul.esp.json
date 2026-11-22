@@ -1,0 +1,77 @@
+{
+  "FormKey": "003DFE:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10097,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "00364B:PiperCaitCurieDialogueOverhaul.esp",
+  "Responses": [
+    {
+      "Emotion": "154F0E:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "What else do you have? (More Options)"
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x20A7A97DA69DD501"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetQuestRunning",
+        "Unknown2": 4371,
+        "ParameterOneRecord": "06D41F:Fallout4.esm",
+        "ParameterOneNumber": 447519
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStageDone",
+        "Unknown2": 4371,
+        "ParameterOneRecord": "06D41F:Fallout4.esm",
+        "ParameterOneNumber": 447519,
+        "ParameterTwoRecord": "0001F4:Fallout4.esm",
+        "ParameterTwoNumber": 500
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStageDone",
+        "Unknown2": 4371,
+        "ParameterOneRecord": "0456E8:Fallout4.esm",
+        "ParameterOneNumber": 284392,
+        "ParameterTwoRecord": "000064:Fallout4.esm",
+        "ParameterTwoNumber": 100
+      }
+    }
+  ],
+  "Prompt": {
+    "TargetLanguage": "English",
+    "Value": "More Options"
+  },
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

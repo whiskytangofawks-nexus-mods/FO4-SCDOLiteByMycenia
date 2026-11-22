@@ -1,0 +1,32 @@
+{
+  "FormKey": "11E52C:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "19B2CF:Fallout4.esm",
+  "DialogGroup": "11E52E:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "This is not appropriate."
+      },
+      "ScriptNotes": "Muttered under your breath, growling disapproval",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xF03FFFE69A4FD001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

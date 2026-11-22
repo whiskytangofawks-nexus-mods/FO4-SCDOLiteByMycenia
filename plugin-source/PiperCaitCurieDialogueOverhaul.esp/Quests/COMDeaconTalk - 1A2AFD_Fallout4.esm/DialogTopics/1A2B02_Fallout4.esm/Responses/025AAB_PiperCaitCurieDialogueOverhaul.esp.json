@@ -1,0 +1,29 @@
+{
+  "FormKey": "025AAB:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10281,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "025AAA:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "1A2B18:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I'm used to running my ops solo. But this isn't too bad."
+      },
+      "ScriptNotes": "You're talking to a good friend.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x20686F602CC7D501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

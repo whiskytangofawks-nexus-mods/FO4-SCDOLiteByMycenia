@@ -1,0 +1,32 @@
+{
+  "FormKey": "157820:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 8,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "15781F:Fallout4.esm",
+  "DialogGroup": "157817:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "154F0E:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You all right?"
+      },
+      "ScriptNotes": "Player and Nick just survived combat.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x002CFB2808EFCF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

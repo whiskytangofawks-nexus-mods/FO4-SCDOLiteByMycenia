@@ -1,0 +1,44 @@
+{
+  "FormKey": "157816:Fallout4.esm",
+  "VersionControl": 10082,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "157815:Fallout4.esm",
+  "DialogGroup": "15780C:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84A:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "What else ya got?"
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x900493B452A0CF01"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 24994,
+        "ParameterOneRecord": "00395F:Fallout4.esm",
+        "ParameterOneNumber": 14687
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

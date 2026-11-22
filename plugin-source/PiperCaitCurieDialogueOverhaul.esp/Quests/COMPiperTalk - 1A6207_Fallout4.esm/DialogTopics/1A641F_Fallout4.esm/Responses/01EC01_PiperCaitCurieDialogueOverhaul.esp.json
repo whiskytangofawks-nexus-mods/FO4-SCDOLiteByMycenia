@@ -1,0 +1,29 @@
+{
+  "FormKey": "01EC01:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10096,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "01EC00:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "1A64AD:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0C866F:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "No one I'd rather be out here with."
+      },
+      "ScriptNotes": "You're talking to your best friend. ",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xF0DAA0C9BA9CD501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

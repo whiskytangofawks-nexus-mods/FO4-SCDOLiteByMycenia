@@ -1,0 +1,32 @@
+{
+  "FormKey": "126140:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 5,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "12613F:Fallout4.esm",
+  "DialogGroup": "126137:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA849:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "We'll bury ya!"
+      },
+      "ScriptNotes": "Entering combat.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x70D1EDA59CE9CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

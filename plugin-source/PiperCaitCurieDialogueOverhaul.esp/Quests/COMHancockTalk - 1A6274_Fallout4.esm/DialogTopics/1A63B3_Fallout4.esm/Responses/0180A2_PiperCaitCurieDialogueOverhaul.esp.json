@@ -1,0 +1,35 @@
+{
+  "FormKey": "0180A2:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10089,
+  "Flags": {
+    "Flags": [
+      "0x1",
+      "Random"
+    ]
+  },
+  "PreviousDialog": "0180A0:PiperCaitCurieDialogueOverhaul.esp",
+  "Responses": [
+    {
+      "Emotion": "0C866F:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Talk to me."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x505FCD557897D501"
+    }
+  ],
+  "Prompt": {
+    "TargetLanguage": "English",
+    "Value": "More Options"
+  },
+  "StartScene": "1A692C:Fallout4.esm",
+  "INTV": "0x01000000",
+  "StartScenePhase": "More Options",
+  "SubtitlePriority": "Low"
+}

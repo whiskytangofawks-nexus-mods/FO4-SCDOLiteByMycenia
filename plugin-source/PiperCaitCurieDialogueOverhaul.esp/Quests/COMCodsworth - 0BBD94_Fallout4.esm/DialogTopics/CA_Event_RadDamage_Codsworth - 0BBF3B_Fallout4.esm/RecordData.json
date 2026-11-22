@@ -1,0 +1,15 @@
+{
+  "FormKey": "0BBF3B:Fallout4.esm",
+  "VersionControl": 9925,
+  "EditorID": "CA_Event_RadDamage_Codsworth",
+  "Version2": 2,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "CA_Event_RadDamage_Codsworth"
+  },
+  "Branch": "0BBF17:Fallout4.esm",
+  "Quest": "0BBD94:Fallout4.esm",
+  "Keyword": "0A1B60:Fallout4.esm",
+  "SubtypeName": "CUST",
+  "Unknown": 424
+}

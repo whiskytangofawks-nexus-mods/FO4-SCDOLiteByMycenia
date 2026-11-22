@@ -1,0 +1,31 @@
+{
+  "FormKey": "11ADA8:Fallout4.esm",
+  "VersionControl": 10078,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "11ADA7:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "If you're going to walk around naked all the time, we need to talk."
+      },
+      "ScriptNotes": "in a disapproving way",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x20D8D5D4256BCF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

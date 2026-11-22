@@ -1,0 +1,48 @@
+{
+  "FormKey": "0074BD:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10097,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 1.9999084
+  },
+  "PreviousDialog": "0074B9:PiperCaitCurieDialogueOverhaul.esp",
+  "OverrideFileName": "00003dff",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Show me what you got. (More Options)"
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xC00538B4A69DD501"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "CompareOperator": "GreaterThanOrEqualTo",
+      "ComparisonValue": 500.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStage",
+        "Unknown2": 4373,
+        "ParameterOneRecord": "16454E:Fallout4.esm",
+        "ParameterOneNumber": 1459534
+      }
+    }
+  ],
+  "Prompt": {
+    "TargetLanguage": "English",
+    "Value": "More Options"
+  },
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

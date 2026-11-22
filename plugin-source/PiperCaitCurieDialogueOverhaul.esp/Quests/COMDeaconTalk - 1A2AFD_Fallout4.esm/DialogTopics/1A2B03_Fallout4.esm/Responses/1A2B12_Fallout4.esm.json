@@ -1,0 +1,30 @@
+{
+  "FormKey": "1A2B12:Fallout4.esm",
+  "VersionControl": 10281,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "1A2B11:Fallout4.esm",
+  "DialogGroup": "1A2B0D:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA847:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Always happy to spend some time with my friend. Even when the grenades and bullets are flying. Which happens an awful lot."
+      },
+      "ScriptNotes": "Banter with Deacon's best friend",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x5092E8174E4DD001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

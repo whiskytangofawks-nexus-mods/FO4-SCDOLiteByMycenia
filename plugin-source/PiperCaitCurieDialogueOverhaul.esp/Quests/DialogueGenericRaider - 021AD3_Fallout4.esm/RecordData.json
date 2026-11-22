@@ -1,0 +1,35 @@
+{
+  "FormKey": "021AD3:Fallout4.esm",
+  "VersionControl": 9925,
+  "EditorID": "DialogueGenericRaider",
+  "Version2": 7,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Raider Combat Lines, Reactions, Dialogue"
+  },
+  "Data": {
+    "Flags": [
+      "StartGameEnabled",
+      "StartsEnabled",
+      "RunOnce"
+    ],
+    "Priority": 10,
+    "Unused": 92
+  },
+  "Filter": "Dialogue\\Generic\\",
+  "DialogConditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsVoiceType",
+        "ParameterOneRecord": "0219C9:Fallout4.esm",
+        "ParameterOneNumber": 137673
+      }
+    }
+  ],
+  "UnusedConditions": [],
+  "Aliases": [],
+  "Unknown": 424
+}

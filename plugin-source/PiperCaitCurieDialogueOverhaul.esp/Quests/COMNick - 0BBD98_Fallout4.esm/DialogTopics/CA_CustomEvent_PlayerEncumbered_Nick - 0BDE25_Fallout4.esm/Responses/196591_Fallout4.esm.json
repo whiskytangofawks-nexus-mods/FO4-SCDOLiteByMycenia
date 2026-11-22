@@ -1,0 +1,40 @@
+{
+  "FormKey": "196591:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "196590:Fallout4.esm",
+  "DialogGroup": "19658D:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I think it's time you ditched some gear."
+      },
+      "ScriptNotes": "Player is carrying too much stuff.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x0061351AD94ED001"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "IsOverEncumbered",
+        "Unknown2": 24991
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

@@ -1,0 +1,32 @@
+{
+  "FormKey": "162CCE:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "162CCD:Fallout4.esm",
+  "DialogGroup": "162CCB:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You chilly? It seems chilly."
+      },
+      "ScriptNotes": "Joking, as the player is walking around without clothes.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x30F1F25F7BBCCF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

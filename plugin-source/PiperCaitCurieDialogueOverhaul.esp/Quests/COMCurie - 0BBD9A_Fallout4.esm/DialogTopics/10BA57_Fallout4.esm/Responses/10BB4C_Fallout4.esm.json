@@ -1,0 +1,29 @@
+{
+  "FormKey": "10BB4C:Fallout4.esm",
+  "VersionControl": 10073,
+  "Version2": 2,
+  "Flags": {
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "10BB4B:Fallout4.esm",
+  "DialogGroup": "10BB42:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I believe I already have enough data on combat related maladies."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x809FF7C10758CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

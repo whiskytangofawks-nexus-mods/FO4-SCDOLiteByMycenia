@@ -1,0 +1,29 @@
+{
+  "FormKey": "01EC04:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10096,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "01EC03:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "1A64EB:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0C866F:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I'd always heard folks were nicer in your day. Never expected I'd see it firsthand."
+      },
+      "ScriptNotes": "Talking to a good friend.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xB0161158BB9CD501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

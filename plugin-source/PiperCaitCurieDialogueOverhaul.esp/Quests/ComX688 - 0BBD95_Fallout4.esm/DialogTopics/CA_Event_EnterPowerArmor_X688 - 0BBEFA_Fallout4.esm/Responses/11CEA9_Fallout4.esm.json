@@ -1,0 +1,32 @@
+{
+  "FormKey": "11CEA9:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "11CEAA:Fallout4.esm",
+  "DialogGroup": "11CEAA:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Anyone gets in your way, they're going to regret it."
+      },
+      "ScriptNotes": "Impressed",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x20DBDE9D2F6ECF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

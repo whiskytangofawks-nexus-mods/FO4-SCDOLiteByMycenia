@@ -1,0 +1,32 @@
+{
+  "FormKey": "1260EF:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 5,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "1260EE:Fallout4.esm",
+  "DialogGroup": "1260ED:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Well, they tried... I guess you could call that tryin'."
+      },
+      "ScriptNotes": "Defeated an enemy in combat.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xD0AA45E599E9CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

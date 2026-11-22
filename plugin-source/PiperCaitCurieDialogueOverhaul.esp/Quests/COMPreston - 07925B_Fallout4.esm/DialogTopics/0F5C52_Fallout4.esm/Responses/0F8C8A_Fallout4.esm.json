@@ -1,0 +1,26 @@
+{
+  "FormKey": "0F8C8A:Fallout4.esm",
+  "VersionControl": 10090,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "0F7E72:Fallout4.esm",
+  "SharedDialog": "0F7E73:Fallout4.esm",
+  "DialogGroup": "0F7E69:Fallout4.esm",
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 9.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetWeaponAnimType"
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

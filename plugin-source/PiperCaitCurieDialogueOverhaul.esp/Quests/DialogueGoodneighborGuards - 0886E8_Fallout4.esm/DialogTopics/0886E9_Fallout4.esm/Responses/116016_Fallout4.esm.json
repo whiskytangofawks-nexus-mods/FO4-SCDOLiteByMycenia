@@ -1,0 +1,43 @@
+{
+  "FormKey": "116016:Fallout4.esm",
+  "VersionControl": 10626,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "116015:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Fred Allen at the Hotel Rexford... he can hook you up with chems. Irma at the Memory Den... she offers a whole other class of drug."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x607608F8796ED501"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetDeadCount",
+        "Unknown2": 24666,
+        "ParameterOneRecord": "0226D9:Fallout4.esm",
+        "ParameterOneNumber": 141017
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

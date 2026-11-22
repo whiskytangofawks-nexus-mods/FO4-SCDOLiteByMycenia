@@ -1,0 +1,33 @@
+{
+  "FormKey": "0D2AFC:Fallout4.esm",
+  "VersionControl": 10090,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ],
+    "ResetHours": 0.9997711
+  },
+  "PreviousDialog": "0D2AFB:Fallout4.esm",
+  "DialogGroup": "0D2AFB:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0C8673:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You sure that's worth taking with us?"
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x707694AA533DCF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

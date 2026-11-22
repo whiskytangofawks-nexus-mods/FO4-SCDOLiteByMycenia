@@ -1,0 +1,32 @@
+{
+  "FormKey": "157723:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 6,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "157722:Fallout4.esm",
+  "DialogGroup": "157722:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You got a thing for antiques, huh?"
+      },
+      "ScriptNotes": "Encountered an item from before the war. Also referring to himself.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xF0C057CCD0C0D301"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

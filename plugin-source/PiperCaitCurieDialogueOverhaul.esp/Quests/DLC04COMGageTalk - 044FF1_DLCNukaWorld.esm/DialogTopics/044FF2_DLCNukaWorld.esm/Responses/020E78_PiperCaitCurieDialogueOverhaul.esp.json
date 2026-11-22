@@ -1,0 +1,29 @@
+{
+  "FormKey": "020E78:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10097,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "020E77:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "04501A:DLCNukaWorld.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84C:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I'm worrying that you might be a little... soft."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x10998C72A19DD501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

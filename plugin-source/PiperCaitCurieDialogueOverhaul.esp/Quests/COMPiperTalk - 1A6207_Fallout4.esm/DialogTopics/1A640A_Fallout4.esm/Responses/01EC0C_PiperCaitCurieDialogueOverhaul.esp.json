@@ -1,0 +1,29 @@
+{
+  "FormKey": "01EC0C:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10096,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "01EC0B:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "1A6471:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84A:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I've come across some real monsters, but you, you may just take the cake."
+      },
+      "ScriptNotes": "You're talking to someone you can't stand.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xD02AB984BC9CD501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

@@ -1,0 +1,15 @@
+{
+  "FormKey": "1D286D:Fallout4.esm",
+  "VersionControl": 9925,
+  "EditorID": "CA_Event_EatCorpse_Nick",
+  "Version2": 2,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "CA_Event_EatCorpse_Nick"
+  },
+  "Branch": "0BBE59:Fallout4.esm",
+  "Quest": "0BBD98:Fallout4.esm",
+  "Keyword": "1D2878:Fallout4.esm",
+  "SubtypeName": "CUST",
+  "Unknown": 424
+}

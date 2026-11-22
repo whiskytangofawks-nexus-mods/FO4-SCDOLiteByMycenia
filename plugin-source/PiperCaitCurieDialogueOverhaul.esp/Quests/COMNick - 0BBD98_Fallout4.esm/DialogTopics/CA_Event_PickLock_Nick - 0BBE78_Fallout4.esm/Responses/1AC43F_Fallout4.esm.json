@@ -1,0 +1,32 @@
+{
+  "FormKey": "1AC43F:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "1AC43E:Fallout4.esm",
+  "DialogGroup": "1577B1:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You do that a little too well."
+      },
+      "ScriptNotes": "Watching the player pick a lock. Jokingly concerned about the player's abilities.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x10B7B7E6B553D001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

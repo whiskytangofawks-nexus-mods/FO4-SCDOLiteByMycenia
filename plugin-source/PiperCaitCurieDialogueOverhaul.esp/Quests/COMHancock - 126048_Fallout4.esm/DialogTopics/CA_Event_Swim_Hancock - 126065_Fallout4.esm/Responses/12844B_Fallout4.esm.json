@@ -1,0 +1,32 @@
+{
+  "FormKey": "12844B:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "12844A:Fallout4.esm",
+  "DialogGroup": "128449:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Never was one for water. Always more of a vodka man."
+      },
+      "ScriptNotes": "Player is swimming.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x70DBE9430DBCCF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

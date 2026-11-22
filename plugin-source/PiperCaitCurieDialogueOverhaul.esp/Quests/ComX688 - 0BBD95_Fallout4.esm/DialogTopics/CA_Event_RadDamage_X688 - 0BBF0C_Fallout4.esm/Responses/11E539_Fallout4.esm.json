@@ -1,0 +1,32 @@
+{
+  "FormKey": "11E539:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "11E538:Fallout4.esm",
+  "DialogGroup": "11E538:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Radiation! We need to move!"
+      },
+      "ScriptNotes": "Alarm",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x802088C1DF6ECF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

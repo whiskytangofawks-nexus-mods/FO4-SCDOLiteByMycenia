@@ -1,0 +1,29 @@
+{
+  "FormKey": "01EC0B:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10096,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "01EC0A:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "1A6471:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84A:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Thought we might do some good together... so much for that."
+      },
+      "ScriptNotes": "You're talking to someone you can't stand.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xD02DCF61BC9CD501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

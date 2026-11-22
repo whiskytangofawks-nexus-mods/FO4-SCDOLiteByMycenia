@@ -1,0 +1,44 @@
+{
+  "FormKey": "079227:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 14,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "079226:Fallout4.esm",
+  "DialogGroup": "0C325A:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Next person that asks me to shag is getting a well-placed kick, if you get my meanin'."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x00D53CA4FDBAD501"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetValue",
+        "Unknown2": 24590,
+        "ParameterOneRecord": "148DF6:Fallout4.esm",
+        "ParameterOneNumber": 1347062
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

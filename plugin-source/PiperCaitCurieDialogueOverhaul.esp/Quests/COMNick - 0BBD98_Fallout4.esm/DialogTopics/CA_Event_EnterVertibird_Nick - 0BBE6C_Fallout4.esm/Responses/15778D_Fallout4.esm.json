@@ -1,0 +1,32 @@
+{
+  "FormKey": "15778D:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 6,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "15778C:Fallout4.esm",
+  "DialogGroup": "15778C:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "If synths were meant to fly, they would've built us with wings... which would have been nice."
+      },
+      "ScriptNotes": "Climbing into a Vertibird.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x90ADC4360509D001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

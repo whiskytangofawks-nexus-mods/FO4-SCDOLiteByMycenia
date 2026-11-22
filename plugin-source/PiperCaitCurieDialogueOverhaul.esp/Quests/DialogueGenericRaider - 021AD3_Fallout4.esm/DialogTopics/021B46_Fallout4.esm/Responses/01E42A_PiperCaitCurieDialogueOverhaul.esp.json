@@ -1,0 +1,59 @@
+{
+  "FormKey": "01E42A:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10096,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x400",
+      "0x2000"
+    ],
+    "ResetHours": 0.9997711
+  },
+  "PreviousDialog": "06F167:Fallout4.esm",
+  "DialogGroup": "0C7D4D:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Come out, come out."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x00595D96A39CD501"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "CompareOperator": "LessThan",
+      "ComparisonValue": 2.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetValue",
+        "Unknown2": 4343,
+        "ParameterOneRecord": "0002EC:Fallout4.esm",
+        "ParameterOneNumber": 748
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsVoiceType",
+        "Unknown2": 4343,
+        "ParameterOneRecord": "01F5CA:Fallout4.esm",
+        "ParameterOneNumber": 128458
+      }
+    }
+  ],
+  "AudioOutputOverride": "02DE0E:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

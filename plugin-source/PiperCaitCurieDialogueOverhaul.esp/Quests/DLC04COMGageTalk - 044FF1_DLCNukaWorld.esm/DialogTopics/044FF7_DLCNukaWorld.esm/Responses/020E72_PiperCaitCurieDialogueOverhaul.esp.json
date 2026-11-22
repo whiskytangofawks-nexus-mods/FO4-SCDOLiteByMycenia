@@ -1,0 +1,29 @@
+{
+  "FormKey": "020E72:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10097,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "020E71:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "045013:DLCNukaWorld.esm",
+  "Responses": [
+    {
+      "Emotion": "112004:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You're my kind of crazy, boss."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xF00737CAA09DD501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

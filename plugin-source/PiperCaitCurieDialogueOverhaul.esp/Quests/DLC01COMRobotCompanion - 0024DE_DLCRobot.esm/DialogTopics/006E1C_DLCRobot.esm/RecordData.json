@@ -1,0 +1,9 @@
+{
+  "FormKey": "006E1C:DLCRobot.esm",
+  "VersionControl": 8029,
+  "Quest": "0024DE:DLCRobot.esm",
+  "Category": "Detection",
+  "Subtype": "NormalToCombat",
+  "SubtypeName": "NOTC",
+  "Unknown": 424
+}

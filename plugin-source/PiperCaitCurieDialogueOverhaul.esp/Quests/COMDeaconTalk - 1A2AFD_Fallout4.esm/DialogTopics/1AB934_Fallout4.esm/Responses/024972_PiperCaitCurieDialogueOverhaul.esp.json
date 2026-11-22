@@ -1,0 +1,35 @@
+{
+  "FormKey": "024972:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10280,
+  "Flags": {
+    "Flags": [
+      "0x1",
+      "Random"
+    ]
+  },
+  "PreviousDialog": "024971:PiperCaitCurieDialogueOverhaul.esp",
+  "Responses": [
+    {
+      "Emotion": "154F0E:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "What's the word?"
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x004851D0ACC6D501"
+    }
+  ],
+  "Prompt": {
+    "TargetLanguage": "English",
+    "Value": "More Options"
+  },
+  "StartScene": "1A2B41:Fallout4.esm",
+  "INTV": "0x01000000",
+  "StartScenePhase": "Talk to Deacon",
+  "SubtitlePriority": "Low"
+}

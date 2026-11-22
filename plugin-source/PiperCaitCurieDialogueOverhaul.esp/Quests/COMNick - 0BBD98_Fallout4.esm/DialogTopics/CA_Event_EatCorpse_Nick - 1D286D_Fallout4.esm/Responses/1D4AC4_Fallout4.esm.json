@@ -1,0 +1,31 @@
+{
+  "FormKey": "1D4AC4:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "1D4AC3:Fallout4.esm",
+  "DialogGroup": "1D4ABF:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0C8673:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "What're you... ugh."
+      },
+      "ScriptNotes": "Initially puzzled by what the player's doing and then realizing they're chowing down on a corpse.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x90086671CCC0D301"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

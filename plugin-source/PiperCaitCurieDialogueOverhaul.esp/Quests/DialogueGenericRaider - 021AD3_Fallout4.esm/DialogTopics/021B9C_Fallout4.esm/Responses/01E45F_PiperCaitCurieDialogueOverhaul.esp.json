@@ -1,0 +1,46 @@
+{
+  "FormKey": "01E45F:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10096,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x2000"
+    ],
+    "ResetHours": 0.9997711
+  },
+  "PreviousDialog": "01E452:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "0C6F2A:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Oooh. This is gonna be fun."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x6029C6CDB49CD501"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsVoiceType",
+        "Unknown2": 4343,
+        "ParameterOneRecord": "01F5CA:Fallout4.esm",
+        "ParameterOneNumber": 128458
+      }
+    }
+  ],
+  "AudioOutputOverride": "02DE0E:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

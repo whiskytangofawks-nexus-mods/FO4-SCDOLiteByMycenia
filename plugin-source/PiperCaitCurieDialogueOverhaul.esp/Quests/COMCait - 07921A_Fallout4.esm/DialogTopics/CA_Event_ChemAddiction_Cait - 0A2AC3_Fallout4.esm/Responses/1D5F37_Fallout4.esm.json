@@ -1,0 +1,31 @@
+{
+  "FormKey": "1D5F37:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "1D5F36:Fallout4.esm",
+  "DialogGroup": "1D5F35:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84A:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "What the hell are you doing to yourself? Don't you remember what those chems did to me? Idiot."
+      },
+      "ScriptNotes": "a little pissed at Player - he got you off drugs, now he's taking them",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xB0B14657B573D001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

@@ -1,0 +1,32 @@
+{
+  "FormKey": "162CD7:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "162CD6:Fallout4.esm",
+  "DialogGroup": "162CD3:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA849:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Had your chance."
+      },
+      "ScriptNotes": "In the heat of battle.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x10BCD7AA0DC3CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

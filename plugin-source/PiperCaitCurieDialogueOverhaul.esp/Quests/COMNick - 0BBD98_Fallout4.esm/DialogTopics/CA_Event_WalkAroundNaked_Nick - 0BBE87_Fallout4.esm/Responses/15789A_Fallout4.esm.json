@@ -1,0 +1,32 @@
+{
+  "FormKey": "15789A:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "157899:Fallout4.esm",
+  "DialogGroup": "157898:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Quite the free spirit, aren't ya?"
+      },
+      "ScriptNotes": "Player is walking around without clothing.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xC0AAB5A638BBCF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

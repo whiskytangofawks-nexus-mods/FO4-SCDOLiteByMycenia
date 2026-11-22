@@ -1,0 +1,29 @@
+{
+  "FormKey": "01F49F:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10096,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "01F49E:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "1A2EB6:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0C866C:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I feel like we've become an unstoppable team. Together, we can conquer any obstacle that gets in our way."
+      },
+      "ScriptNotes": "Talking to your best friend.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x3005D292EC9CD501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

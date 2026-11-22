@@ -1,0 +1,32 @@
+{
+  "FormKey": "1260F6:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 5,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "12CE63:Fallout4.esm",
+  "DialogGroup": "1260ED:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA849:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Who's next?"
+      },
+      "ScriptNotes": "Defeated an enemy in combat.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x40FAF9FD99E9CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

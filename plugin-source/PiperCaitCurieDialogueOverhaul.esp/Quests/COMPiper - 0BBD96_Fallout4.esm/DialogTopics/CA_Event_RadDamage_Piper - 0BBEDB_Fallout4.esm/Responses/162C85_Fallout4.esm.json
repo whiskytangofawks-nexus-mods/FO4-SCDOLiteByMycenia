@@ -1,0 +1,32 @@
+{
+  "FormKey": "162C85:Fallout4.esm",
+  "VersionControl": 10073,
+  "Version2": 5,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "162C84:Fallout4.esm",
+  "DialogGroup": "162C83:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Ugh. You feel that too? Rads."
+      },
+      "ScriptNotes": "Taking radiation damage.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x80AFB20B1409D001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

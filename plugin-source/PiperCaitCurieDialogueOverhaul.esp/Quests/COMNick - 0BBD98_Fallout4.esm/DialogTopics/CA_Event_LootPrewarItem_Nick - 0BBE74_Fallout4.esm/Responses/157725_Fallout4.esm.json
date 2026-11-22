@@ -1,0 +1,32 @@
+{
+  "FormKey": "157725:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "157724:Fallout4.esm",
+  "DialogGroup": "157722:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Sure don't make 'em like they used to."
+      },
+      "ScriptNotes": "Encountered an item from before the war.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x30C9A27336BBCF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

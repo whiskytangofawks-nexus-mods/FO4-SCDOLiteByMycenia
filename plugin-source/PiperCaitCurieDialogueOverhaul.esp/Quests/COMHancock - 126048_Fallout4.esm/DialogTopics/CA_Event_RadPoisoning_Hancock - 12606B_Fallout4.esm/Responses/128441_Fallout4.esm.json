@@ -1,0 +1,32 @@
+{
+  "FormKey": "128441:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "128440:Fallout4.esm",
+  "DialogGroup": "12843F:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Startin' to look a little Ghoulish. It's not half bad."
+      },
+      "ScriptNotes": "Player has suffered radiation poisoning.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x4077D8B70CBCCF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

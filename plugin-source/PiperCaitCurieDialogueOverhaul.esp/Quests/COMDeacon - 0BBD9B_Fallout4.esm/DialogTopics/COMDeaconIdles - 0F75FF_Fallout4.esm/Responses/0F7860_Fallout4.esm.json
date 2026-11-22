@@ -1,0 +1,32 @@
+{
+  "FormKey": "0F7860:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 5,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "0F785E:Fallout4.esm",
+  "DialogGroup": "0F7877:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I'm a sucker for those Old World books. It must've been somethin' livin' back then."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xA03C7DBDE0F4D401"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

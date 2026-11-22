@@ -1,0 +1,30 @@
+{
+  "FormKey": "1A2B1D:Fallout4.esm",
+  "VersionControl": 10281,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "1A2B1C:Fallout4.esm",
+  "DialogGroup": "1A2B18:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You and me are just fine. Not many people are in my good book. Well, it's more like a pamphlet, really."
+      },
+      "ScriptNotes": "You're talking to a good friend.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xC09583D64E4DD001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

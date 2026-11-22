@@ -1,0 +1,65 @@
+{
+  "FormKey": "00173B:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10071,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x2000"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "001738:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "162D43:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA849:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Oh, is this an apology?"
+      },
+      "ScriptNotes": "Taunting an opponent during combat.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x104571DFC689D501"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "CombatTarget",
+        "Function": "GetIsRace",
+        "Unknown2": 24948,
+        "ParameterOneRecord": "01A009:Fallout4.esm",
+        "ParameterOneNumber": 106505
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "CombatTarget",
+        "Function": "GetIsRace",
+        "Unknown2": 24948,
+        "ParameterOneRecord": "013746:Fallout4.esm",
+        "ParameterOneNumber": 79686
+      }
+    }
+  ],
+  "AudioOutputOverride": "10F216:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

@@ -1,0 +1,32 @@
+{
+  "FormKey": "162D9D:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "162D9C:Fallout4.esm",
+  "DialogGroup": "162D9C:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "154F0E:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Any chance we could try and keep \"stray bullet\" out of my obituary?"
+      },
+      "ScriptNotes": "Player is firing wildly in the air.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xD069121726C3CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

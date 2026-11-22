@@ -1,0 +1,47 @@
+{
+  "FormKey": "0844B3:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "0EA346:Fallout4.esm",
+  "DialogGroup": "0EB4BC:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA847:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Nice one, mum!"
+      },
+      "ScriptNotes": "said after player hacks a computer",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xD0DE25989319D001"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetIsSex",
+        "Unknown2": 24913,
+        "ParameterOneRecord": "000001:Fallout4.esm",
+        "ParameterOneNumber": 1
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

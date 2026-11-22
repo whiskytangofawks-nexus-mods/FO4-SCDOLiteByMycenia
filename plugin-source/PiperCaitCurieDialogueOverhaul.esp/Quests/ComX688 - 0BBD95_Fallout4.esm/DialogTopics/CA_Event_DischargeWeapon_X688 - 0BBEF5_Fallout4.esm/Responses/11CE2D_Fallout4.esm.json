@@ -1,0 +1,32 @@
+{
+  "FormKey": "11CE2D:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "11CE2C:Fallout4.esm",
+  "DialogGroup": "11CE2A:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Now that's how you get peoples' attention."
+      },
+      "ScriptNotes": "Approving",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xA0CB3F312A6ECF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

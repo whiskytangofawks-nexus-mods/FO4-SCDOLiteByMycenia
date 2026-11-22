@@ -1,0 +1,32 @@
+{
+  "FormKey": "1260F1:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 5,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "1260F0:Fallout4.esm",
+  "DialogGroup": "1260ED:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Not your day."
+      },
+      "ScriptNotes": "Defeated an enemy in combat.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x803E2EDC99E9CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

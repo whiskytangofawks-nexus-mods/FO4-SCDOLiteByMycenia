@@ -1,0 +1,30 @@
+{
+  "FormKey": "17E76B:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "17E76A:Fallout4.esm",
+  "DialogGroup": "17E767:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Heh. You still alive under all that?"
+      },
+      "ScriptNotes": "Player is carrying way too much stuff.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x709B5F36F64AD001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

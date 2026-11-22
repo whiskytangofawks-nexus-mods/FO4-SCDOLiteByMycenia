@@ -1,0 +1,32 @@
+{
+  "FormKey": "15770F:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "15770E:Fallout4.esm",
+  "DialogGroup": "15770D:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Well, that should keep you safe."
+      },
+      "ScriptNotes": "Player just made some armor.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x90145F3FD1C0D301"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

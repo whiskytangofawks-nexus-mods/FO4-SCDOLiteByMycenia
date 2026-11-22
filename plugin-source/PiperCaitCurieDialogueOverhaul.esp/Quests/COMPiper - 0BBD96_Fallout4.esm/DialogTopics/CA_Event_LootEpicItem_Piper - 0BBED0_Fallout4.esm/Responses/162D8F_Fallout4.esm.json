@@ -1,0 +1,32 @@
+{
+  "FormKey": "162D8F:Fallout4.esm",
+  "VersionControl": 10073,
+  "Version2": 5,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "162D8E:Fallout4.esm",
+  "DialogGroup": "162D8E:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I never expected I'd get this close to one of those."
+      },
+      "ScriptNotes": "Just stumbled on a very valuable item.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x304DD2BC2D96D301"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

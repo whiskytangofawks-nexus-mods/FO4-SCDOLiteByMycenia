@@ -1,0 +1,131 @@
+{
+  "FormKey": "00E012:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10078,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 0.9997711
+  },
+  "PreviousDialog": "00E013:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "00B19B:PiperCaitCurieDialogueOverhaul.esp",
+  "OverrideFileName": "00167fc8",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I just need time to recover, you know?"
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xB0FDA2ABA18FD501"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsVoiceType",
+        "Unknown2": 4347,
+        "ParameterOneRecord": "023324:Fallout4.esm",
+        "ParameterOneNumber": 144164
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsVoiceType",
+        "Unknown2": 4347,
+        "ParameterOneRecord": "023323:Fallout4.esm",
+        "ParameterOneNumber": 144163
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsVoiceType",
+        "Unknown2": 4347,
+        "ParameterOneRecord": "013ADD:Fallout4.esm",
+        "ParameterOneNumber": 80605
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsVoiceType",
+        "Unknown2": 4347,
+        "ParameterOneRecord": "013AD2:Fallout4.esm",
+        "ParameterOneNumber": 80594
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsVoiceType",
+        "Unknown2": 4347,
+        "ParameterOneRecord": "00002E:Fallout4.esm",
+        "ParameterOneNumber": 46
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsVoiceType",
+        "Unknown2": 4347,
+        "ParameterOneRecord": "023321:Fallout4.esm",
+        "ParameterOneNumber": 144161
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsVoiceType",
+        "Unknown2": 4347,
+        "ParameterOneRecord": "0CEAA3:Fallout4.esm",
+        "ParameterOneNumber": 846499
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

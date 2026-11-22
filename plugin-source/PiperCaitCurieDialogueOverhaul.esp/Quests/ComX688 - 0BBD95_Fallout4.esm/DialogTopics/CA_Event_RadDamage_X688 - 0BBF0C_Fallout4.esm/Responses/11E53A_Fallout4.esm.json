@@ -1,0 +1,32 @@
+{
+  "FormKey": "11E53A:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "11E539:Fallout4.esm",
+  "DialogGroup": "11E538:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Listen to your counter... we've got radiation here."
+      },
+      "ScriptNotes": "Rising alarm",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xA06FE3D8DF6ECF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

@@ -1,0 +1,32 @@
+{
+  "FormKey": "12843A:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 5,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "128439:Fallout4.esm",
+  "DialogGroup": "128437:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "If anyone could find a use for that..."
+      },
+      "ScriptNotes": "Player is digging through garbage.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xD086D88C5BE9CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

@@ -1,0 +1,32 @@
+{
+  "FormKey": "128442:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "128441:Fallout4.esm",
+  "DialogGroup": "12843F:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You got any RadAway? Use it."
+      },
+      "ScriptNotes": "Player has suffered radiation poisoning.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x40A689095DE9CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

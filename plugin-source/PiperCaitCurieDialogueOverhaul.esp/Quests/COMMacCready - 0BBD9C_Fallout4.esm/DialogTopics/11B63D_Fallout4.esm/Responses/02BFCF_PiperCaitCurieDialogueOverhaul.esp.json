@@ -1,0 +1,33 @@
+{
+  "FormKey": "02BFCF:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10312,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4",
+      "0x2000"
+    ]
+  },
+  "PreviousDialog": "02BFCC:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "11B6E3:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Well, let's all give them a nice, warm welcome."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x70392CF0D8DED501"
+    }
+  ],
+  "AudioOutputOverride": "10F216:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

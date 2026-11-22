@@ -1,0 +1,33 @@
+{
+  "FormKey": "00C10C:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10077,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "1A2E71:Fallout4.esm",
+  "OverrideFileName": "0000364b",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Tell me about the options."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x507CBD6ADC8ED501"
+    }
+  ],
+  "Prompt": {
+    "TargetLanguage": "English",
+    "Value": "More Options"
+  },
+  "StartScenePhase": "More Options",
+  "SubtitlePriority": "Low"
+}

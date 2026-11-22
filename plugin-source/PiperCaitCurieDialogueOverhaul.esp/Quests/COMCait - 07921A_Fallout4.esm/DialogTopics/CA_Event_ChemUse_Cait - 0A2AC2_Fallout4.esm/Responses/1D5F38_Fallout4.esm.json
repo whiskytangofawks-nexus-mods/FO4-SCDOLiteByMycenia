@@ -1,0 +1,31 @@
+{
+  "FormKey": "1D5F38:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "Null",
+  "DialogGroup": "1D5F3B:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84A:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "If usin' chems in front of me is your idea of a joke, I'm not laughin'."
+      },
+      "ScriptNotes": "a little pissed at Player - he got you off drugs, now he's taking them",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x4028F499BE73D001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

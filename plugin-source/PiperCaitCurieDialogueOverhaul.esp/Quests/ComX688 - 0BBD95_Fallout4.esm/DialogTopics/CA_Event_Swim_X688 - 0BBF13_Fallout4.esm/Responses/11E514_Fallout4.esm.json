@@ -1,0 +1,32 @@
+{
+  "FormKey": "11E514:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "11E513:Fallout4.esm",
+  "DialogGroup": "11E512:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Let's just get this over with."
+      },
+      "ScriptNotes": "Complaining",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xC07B0634E56ECF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

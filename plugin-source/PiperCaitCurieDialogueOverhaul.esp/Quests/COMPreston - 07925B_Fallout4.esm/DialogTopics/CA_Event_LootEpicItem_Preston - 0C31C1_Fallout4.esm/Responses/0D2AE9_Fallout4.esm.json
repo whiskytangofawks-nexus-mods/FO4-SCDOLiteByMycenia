@@ -1,0 +1,33 @@
+{
+  "FormKey": "0D2AE9:Fallout4.esm",
+  "VersionControl": 10090,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ],
+    "ResetHours": 0.9997711
+  },
+  "PreviousDialog": "0D2AE8:Fallout4.esm",
+  "DialogGroup": "0D2AE6:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0C8672:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "That ought to come in handy."
+      },
+      "ScriptNotes": "impressed",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xC01CF36E533DCF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

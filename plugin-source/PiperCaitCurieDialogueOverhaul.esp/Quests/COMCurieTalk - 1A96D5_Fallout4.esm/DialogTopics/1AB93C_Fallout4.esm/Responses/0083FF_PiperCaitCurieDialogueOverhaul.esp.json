@@ -1,0 +1,49 @@
+{
+  "FormKey": "0083FF:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10074,
+  "Flags": {
+    "Flags": [
+      "0x1",
+      "Random"
+    ],
+    "ResetHours": 0.9997711
+  },
+  "PreviousDialog": "0083FE:PiperCaitCurieDialogueOverhaul.esp",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Was the ancestor of the mole rat a mole or a rat? Does anyone know?"
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xF0FFEA4E4A8CD501"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "CompareOperator": "LessThan",
+      "ComparisonValue": 500.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStage",
+        "Unknown2": 4373,
+        "ParameterOneRecord": "16454E:Fallout4.esm",
+        "ParameterOneNumber": 1459534
+      }
+    }
+  ],
+  "Prompt": {
+    "TargetLanguage": "English",
+    "Value": "Your Thoughts?"
+  },
+  "StartScene": "1A9729:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

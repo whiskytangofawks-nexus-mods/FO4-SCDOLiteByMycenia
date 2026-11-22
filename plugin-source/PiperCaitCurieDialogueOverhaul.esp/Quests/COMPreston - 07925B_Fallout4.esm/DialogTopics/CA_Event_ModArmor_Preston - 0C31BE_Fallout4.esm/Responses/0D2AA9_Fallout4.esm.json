@@ -1,0 +1,33 @@
+{
+  "FormKey": "0D2AA9:Fallout4.esm",
+  "VersionControl": 10090,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ],
+    "ResetHours": 0.9997711
+  },
+  "PreviousDialog": "0D2AA8:Fallout4.esm",
+  "DialogGroup": "0D2AA8:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "That ought to give you some more staying power. "
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x7035B569E53ECF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

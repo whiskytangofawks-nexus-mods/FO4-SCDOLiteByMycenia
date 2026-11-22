@@ -1,0 +1,29 @@
+{
+  "FormKey": "01EC1E:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10096,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "01EC1D:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "1A0A90:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84A:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "It's probably best if you just stay the hell away from me."
+      },
+      "ScriptNotes": "Talking to someone you loathe.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x7057AEAFC09CD501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

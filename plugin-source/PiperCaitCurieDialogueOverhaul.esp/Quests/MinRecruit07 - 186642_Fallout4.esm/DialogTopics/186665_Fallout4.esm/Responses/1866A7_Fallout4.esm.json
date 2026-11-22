@@ -1,0 +1,56 @@
+{
+  "FormKey": "1866A7:Fallout4.esm",
+  "VersionControl": 10284,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "ForceAllChildrenPlayerActivateOnly"
+    ]
+  },
+  "PreviousDialog": "1866A6:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "18E863:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Am I ever glad to see you. We could really use a hand."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xA08A691207C2CF01"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsAliasRef",
+        "Unknown2": 25514,
+        "ParameterOneRecord": "000006:Fallout4.esm",
+        "ParameterOneNumber": 6
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStageDone",
+        "Unknown2": 25514,
+        "ParameterOneRecord": "186642:Fallout4.esm",
+        "ParameterOneNumber": 1599042,
+        "ParameterTwoRecord": "000064:Fallout4.esm",
+        "ParameterTwoNumber": 100
+      }
+    }
+  ],
+  "StartScene": "1866B1:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

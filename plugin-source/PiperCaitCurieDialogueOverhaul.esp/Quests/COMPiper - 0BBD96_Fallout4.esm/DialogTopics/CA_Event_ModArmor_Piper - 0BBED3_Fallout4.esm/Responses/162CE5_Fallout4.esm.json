@@ -1,0 +1,32 @@
+{
+  "FormKey": "162CE5:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "162CE4:Fallout4.esm",
+  "DialogGroup": "162CE2:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "That'll sure keep you safe another day."
+      },
+      "ScriptNotes": "Player just modified armor.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xC0CD6907ADE1CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

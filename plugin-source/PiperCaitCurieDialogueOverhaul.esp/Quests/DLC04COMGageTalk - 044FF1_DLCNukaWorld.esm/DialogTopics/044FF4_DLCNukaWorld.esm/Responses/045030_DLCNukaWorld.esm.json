@@ -1,0 +1,30 @@
+{
+  "FormKey": "045030:DLCNukaWorld.esm",
+  "VersionControl": 10097,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "04502F:DLCNukaWorld.esm",
+  "DialogGroup": "04502E:DLCNukaWorld.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Ehh, I can't complain, boss. I mean, I could always complain, but I guess I ain't got any real reason to."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x8051A06F43CBD101"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

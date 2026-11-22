@@ -1,0 +1,29 @@
+{
+  "FormKey": "01EC1D:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10096,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "1A0A95:Fallout4.esm",
+  "DialogGroup": "1A0A90:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0C8670:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I almost thought you cared. I'm a goddamn fool."
+      },
+      "ScriptNotes": "Talking to someone you loathe.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xD0A40295C09CD501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

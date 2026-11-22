@@ -1,0 +1,31 @@
+{
+  "FormKey": "006ED4:DLCRobot.esm",
+  "VersionControl": 10278,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "006ED3:DLCRobot.esm",
+  "DialogGroup": "006ECE:DLCRobot.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Threat annihilated."
+      },
+      "ScriptNotes": "Robot voice",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x30D861198812D101"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

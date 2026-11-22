@@ -1,0 +1,49 @@
+{
+  "FormKey": "06F5DD:Fallout4.esm",
+  "VersionControl": 10092,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4",
+      "0x400",
+      "0x2000"
+    ],
+    "ResetHours": 0.9997711
+  },
+  "PreviousDialog": "06F163:Fallout4.esm",
+  "DialogGroup": "0C7D4D:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Hey. Who's there?"
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": ""
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "CompareOperator": "LessThan",
+      "ComparisonValue": 2.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetValue",
+        "Unknown2": 23930,
+        "ParameterOneRecord": "0002EC:Fallout4.esm",
+        "ParameterOneNumber": 748
+      }
+    }
+  ],
+  "AudioOutputOverride": "02DE0E:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

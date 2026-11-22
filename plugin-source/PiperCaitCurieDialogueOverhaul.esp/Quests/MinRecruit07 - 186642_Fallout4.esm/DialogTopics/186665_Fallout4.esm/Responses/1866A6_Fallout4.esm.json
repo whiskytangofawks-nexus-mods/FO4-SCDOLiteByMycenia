@@ -1,0 +1,77 @@
+{
+  "FormKey": "1866A6:Fallout4.esm",
+  "VersionControl": 10284,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "ForceAllChildrenPlayerActivateOnly"
+    ]
+  },
+  "PreviousDialog": "1866A5:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA852:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You're with the Minutemen, right?"
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xC0D3DB4B61C1CF01"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsAliasRef",
+        "Unknown2": 25512,
+        "ParameterOneRecord": "000006:Fallout4.esm",
+        "ParameterOneNumber": 6
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStageDone",
+        "Unknown2": 25512,
+        "ParameterOneRecord": "186642:Fallout4.esm",
+        "ParameterOneNumber": 1599042,
+        "ParameterTwoRecord": "000064:Fallout4.esm",
+        "ParameterTwoNumber": 100
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInFaction",
+        "Unknown2": 25512,
+        "ParameterOneRecord": "068043:Fallout4.esm",
+        "ParameterOneNumber": 426051
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetTalkedToPC",
+        "Unknown2": 25512
+      }
+    }
+  ],
+  "StartScene": "1866B1:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

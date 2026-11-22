@@ -1,0 +1,43 @@
+{
+  "FormKey": "000E43:DLCRobot.esm",
+  "VersionControl": 10278,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "010974:DLCRobot.esm",
+  "DialogGroup": "000E33:DLCRobot.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Using a keyboard? How quaint."
+      },
+      "ScriptNotes": "Android voice",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x70F447B2CA0DD101"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsID",
+        "Unknown2": 26515,
+        "ParameterOneRecord": "00FD5A:DLCRobot.esm",
+        "ParameterOneNumber": 16842074
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

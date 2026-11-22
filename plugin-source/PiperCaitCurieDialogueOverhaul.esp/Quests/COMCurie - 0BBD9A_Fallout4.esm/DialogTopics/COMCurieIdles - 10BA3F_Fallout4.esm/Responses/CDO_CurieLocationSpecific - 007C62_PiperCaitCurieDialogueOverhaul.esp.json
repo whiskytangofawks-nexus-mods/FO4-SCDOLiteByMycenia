@@ -1,0 +1,22 @@
+{
+  "FormKey": "007C62:PiperCaitCurieDialogueOverhaul.esp",
+  "MajorRecordFlagsRaw": 64,
+  "VersionControl": 10074,
+  "EditorID": "CDO_CurieLocationSpecific",
+  "Fallout4MajorRecordFlags": [
+    "0x40"
+  ],
+  "Flags": {
+    "Flags": [
+      "Random",
+      "ChildInfosDontInheritResetData",
+      "DoNotDoAllBeforeRepeating"
+    ]
+  },
+  "PreviousDialog": "0064C0:PiperCaitCurieDialogueOverhaul.esp",
+  "StartScenePhase": "",
+  "SubtitlePriority": "0",
+  "MajorFlags": [
+    "InfoGroup"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "FormKey": "0113A3:DLCRobot.esm",
+  "VersionControl": 10284,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "ForceAllChildrenPlayerActivateOnly"
+    ]
+  },
+  "PreviousDialog": "010E46:DLCRobot.esm",
+  "SharedDialog": "00F5BC:DLCRobot.esm",
+  "DialogGroup": "010E46:DLCRobot.esm",
+  "StartScene": "00F61B:DLCRobot.esm",
+  "ForcedAlias": 0,
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

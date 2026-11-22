@@ -1,0 +1,11 @@
+{
+  "FormKey": "00F5B9:DLCRobot.esm",
+  "VersionControl": 8231,
+  "EditorID": "DLC01COMRobotCompanionOtherGreets",
+  "Version2": 1,
+  "Quest": "00F5A7:DLCRobot.esm",
+  "Category": "Misc",
+  "Subtype": "Greeting",
+  "SubtypeName": "GREE",
+  "Unknown": 424
+}

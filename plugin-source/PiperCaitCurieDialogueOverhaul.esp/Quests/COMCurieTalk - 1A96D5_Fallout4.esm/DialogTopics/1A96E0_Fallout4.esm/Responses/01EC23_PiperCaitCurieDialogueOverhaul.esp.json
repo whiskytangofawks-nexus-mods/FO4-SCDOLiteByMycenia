@@ -1,0 +1,42 @@
+{
+  "FormKey": "01EC23:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10096,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "01EC22:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "1A9716:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "If you want to part company, I would not object."
+      },
+      "ScriptNotes": "You're talking to someone you're not a fan of.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x900E2330C29CD501"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsVoiceType",
+        "Unknown2": 4374,
+        "ParameterOneRecord": "1647BF:Fallout4.esm",
+        "ParameterOneNumber": 1460159
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

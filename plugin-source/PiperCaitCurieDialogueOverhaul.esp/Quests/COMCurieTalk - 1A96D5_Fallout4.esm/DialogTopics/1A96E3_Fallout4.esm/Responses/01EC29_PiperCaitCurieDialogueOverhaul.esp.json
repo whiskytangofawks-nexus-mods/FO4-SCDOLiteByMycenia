@@ -1,0 +1,42 @@
+{
+  "FormKey": "01EC29:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10096,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "01EC27:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "1A9723:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA847:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I find myself... humming inside. I feel so very... Happy, this is the word!"
+      },
+      "ScriptNotes": "You're talking to your best friend.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x60348243C39CD501"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsVoiceType",
+        "Unknown2": 4373,
+        "ParameterOneRecord": "1647BF:Fallout4.esm",
+        "ParameterOneNumber": 1460159
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

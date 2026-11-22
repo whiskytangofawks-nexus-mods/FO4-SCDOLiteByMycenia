@@ -1,0 +1,33 @@
+{
+  "FormKey": "001734:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10094,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4",
+      "0x2000"
+    ]
+  },
+  "PreviousDialog": "162D82:Fallout4.esm",
+  "DialogGroup": "162D78:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I gotta say, I like the way you've been handling yourself out here."
+      },
+      "ScriptNotes": "Just defeated a group of enemies with the player.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xE09C6C42C389D501"
+    }
+  ],
+  "AudioOutputOverride": "10F216:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

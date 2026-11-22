@@ -1,0 +1,32 @@
+{
+  "FormKey": "1A7618:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "1A7617:Fallout4.esm",
+  "DialogGroup": "1A7615:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Hate to put down a fellow Ghoul."
+      },
+      "ScriptNotes": "Defeated an enemy in combat. Not happy about having to kill another Ghoul.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xA0E2B6339BE9CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

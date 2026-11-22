@@ -1,0 +1,96 @@
+{
+  "FormKey": "18772B:Fallout4.esm",
+  "VersionControl": 10284,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "0x4",
+      "ForceAllChildrenPlayerActivateOnly"
+    ]
+  },
+  "PreviousDialog": "1876B6:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Hey, thanks for your help. Buddy here is even better than I was hoping for!"
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x30694721E04BD001"
+    },
+    {
+      "Emotion": "None",
+      "ResponseNumber": 2,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Here's your money."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xE032CC3BE04BD001"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Target",
+        "Function": "GetIsID",
+        "Unknown2": 25487,
+        "ParameterOneRecord": "000007:Fallout4.esm",
+        "ParameterOneNumber": 7
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsAliasRef",
+        "Unknown2": 25487
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStageDone",
+        "Unknown2": 25487,
+        "ParameterOneRecord": "17D18C:Fallout4.esm",
+        "ParameterOneNumber": 1560972,
+        "ParameterTwoRecord": "0002BC:Fallout4.esm",
+        "ParameterTwoNumber": 700
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStageDone",
+        "Unknown2": 25487,
+        "ParameterOneRecord": "17D18C:Fallout4.esm",
+        "ParameterOneNumber": 1560972,
+        "ParameterTwoRecord": "0002C6:Fallout4.esm",
+        "ParameterTwoNumber": 710
+      }
+    }
+  ],
+  "SetParentQuestStage": {
+    "OnBegin": -1,
+    "OnEnd": 710
+  },
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

@@ -1,0 +1,32 @@
+{
+  "FormKey": "128462:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "128461:Fallout4.esm",
+  "DialogGroup": "128461:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Sharp minds stay alive."
+      },
+      "ScriptNotes": "Player is reading a book.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x301B1FBF0CBCCF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

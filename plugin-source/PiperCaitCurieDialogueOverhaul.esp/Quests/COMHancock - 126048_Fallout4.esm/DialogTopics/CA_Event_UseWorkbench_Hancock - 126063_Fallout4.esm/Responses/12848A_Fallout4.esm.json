@@ -1,0 +1,32 @@
+{
+  "FormKey": "12848A:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "128489:Fallout4.esm",
+  "DialogGroup": "128489:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Never built much myself... not supposed to operate heavy machinery."
+      },
+      "ScriptNotes": "Player is working at a workbench.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xF0DAEE780DBCCF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

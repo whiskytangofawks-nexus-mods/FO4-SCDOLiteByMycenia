@@ -1,0 +1,33 @@
+{
+  "FormKey": "08472F:Fallout4.esm",
+  "VersionControl": 10093,
+  "Version2": 5,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x2000"
+    ],
+    "ResetHours": 0.9997711
+  },
+  "PreviousDialog": "08472E:Fallout4.esm",
+  "DialogGroup": "0C6F29:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "The hell...!?"
+      },
+      "ScriptNotes": "player has snuck up and is RIGHT BEHIND YOU",
+      "Edits": "",
+      "AlternateLipText": ""
+    }
+  ],
+  "AudioOutputOverride": "02DE0E:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

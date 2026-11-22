@@ -1,0 +1,122 @@
+{
+  "FormKey": "00B19B:PiperCaitCurieDialogueOverhaul.esp",
+  "MajorRecordFlagsRaw": 64,
+  "VersionControl": 10075,
+  "EditorID": "CDO_CustomFarmDialogue",
+  "Fallout4MajorRecordFlags": [
+    "0x40"
+  ],
+  "Flags": {
+    "Flags": [
+      "Random",
+      "ChildInfosDontInheritResetData",
+      "ForceAllChildrenRandom"
+    ]
+  },
+  "PreviousDialog": "159C60:Fallout4.esm",
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "CompareOperator": "GreaterThan",
+      "ComparisonValue": 60.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "LinkedReference",
+        "Unknown3": 347046,
+        "Function": "GetValue",
+        "ParameterOneRecord": "129157:Fallout4.esm",
+        "ParameterOneNumber": 1216855
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "CompareOperator": "GreaterThan",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "LinkedReference",
+        "Unknown3": 347046,
+        "Function": "GetValue",
+        "ParameterOneRecord": "00033C:Fallout4.esm",
+        "ParameterOneNumber": 828
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInFaction",
+        "ParameterOneRecord": "155251:Fallout4.esm",
+        "ParameterOneNumber": 1397329
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInFaction",
+        "ParameterOneRecord": "06B4D4:Fallout4.esm",
+        "ParameterOneNumber": 439508
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInFaction",
+        "ParameterOneRecord": "03F229:Fallout4.esm",
+        "ParameterOneNumber": 258601
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInFaction",
+        "ParameterOneRecord": "03F228:Fallout4.esm",
+        "ParameterOneNumber": 258600
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInFaction",
+        "ParameterOneRecord": "03F227:Fallout4.esm",
+        "ParameterOneNumber": 258599
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInFaction",
+        "ParameterOneRecord": "03F22A:Fallout4.esm",
+        "ParameterOneNumber": 258602
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsVoiceType",
+        "ParameterOneRecord": "013AE9:Fallout4.esm",
+        "ParameterOneNumber": 80617
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsVoiceType",
+        "ParameterOneRecord": "013AE8:Fallout4.esm",
+        "ParameterOneNumber": 80616
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "0",
+  "MajorFlags": [
+    "InfoGroup"
+  ]
+}

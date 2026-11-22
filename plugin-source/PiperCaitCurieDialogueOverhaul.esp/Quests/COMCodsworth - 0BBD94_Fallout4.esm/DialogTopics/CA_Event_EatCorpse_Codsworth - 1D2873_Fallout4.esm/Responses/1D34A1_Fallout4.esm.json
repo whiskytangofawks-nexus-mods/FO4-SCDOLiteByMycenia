@@ -1,0 +1,31 @@
+{
+  "FormKey": "1D34A1:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "1D34A0:Fallout4.esm",
+  "DialogGroup": "1D349C:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Next time, might I suggest a little seasoning perhaps? "
+      },
+      "ScriptNotes": "Player is eating a corpse. Codsworth is not disgusted by this, more of a neutral/amused stance.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x009C876D4872D001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

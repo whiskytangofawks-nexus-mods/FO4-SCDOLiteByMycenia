@@ -1,0 +1,42 @@
+{
+  "FormKey": "01EC21:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10096,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "1A971B:Fallout4.esm",
+  "DialogGroup": "1A9716:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84C:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I believe what is important to you differs greatly from the things I value."
+      },
+      "ScriptNotes": "You're talking to someone you're not a fan of.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xF0CA5091C19CD501"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsVoiceType",
+        "Unknown2": 4374,
+        "ParameterOneRecord": "1647BF:Fallout4.esm",
+        "ParameterOneNumber": 1460159
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

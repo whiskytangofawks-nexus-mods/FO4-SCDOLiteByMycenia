@@ -1,0 +1,221 @@
+{
+  "FormKey": "05F76B:Fallout4.esm",
+  "VersionControl": 9925,
+  "EditorID": "DialogueGenericDoctors",
+  "Version2": 15,
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "GenericDoctorsScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "Caps001",
+            "Object": "00000F:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "CureAddictions",
+            "Object": "1C9A6A:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "DoctorMedicineScene03_AllDone",
+            "Object": "05FD41:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "EnduranceCondition",
+            "Object": "00036D:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "HC_Manager",
+            "Object": "00080E:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "Health",
+            "Object": "0002D4:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "IdlePreppingNeedle",
+            "Object": "164331:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "LeftAttackCondition",
+            "Object": "00036E:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "LeftMobilityCondition",
+            "Object": "000370:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "PerceptionCondition",
+            "Object": "00036C:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "Rads",
+            "Object": "0002E1:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "RightAttackCondition",
+            "Object": "00036F:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "RightMobilityCondition",
+            "Object": "000371:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "ServiceCostCureAddict",
+            "Object": "0C03D3:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "ServiceCostCureRads",
+            "Object": "0C03D2:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "ServiceCostCureWoundsLarge",
+            "Object": "0C03D1:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "ServiceCostCureWoundsSmall",
+            "Object": "0C03D0:Fallout4.esm"
+          }
+        ]
+      }
+    ],
+    "Script": {
+      "Name": "Fragments:Quests:QF_DialogueGenericDoctors_0005F76B",
+      "Properties": [
+        {
+          "MutagenObjectType": "ScriptObjectProperty",
+          "Name": "pCaravanBase",
+          "Object": "0DC8FB:Fallout4.esm"
+        }
+      ]
+    },
+    "Fragments": [
+      {
+        "Stage": 100,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_DialogueGenericDoctors_0005F76B",
+        "FragmentName": "Fragment_Stage_0100_Item_00"
+      }
+    ],
+    "Aliases": [
+      {
+        "Property": {
+          "Name": "",
+          "Object": "05F76B:Fallout4.esm",
+          "Alias": 0
+        },
+        "Scripts": [
+          {
+            "Name": "JobAliasOnUnloadScript"
+          }
+        ]
+      }
+    ]
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Doctor Dialogue System"
+  },
+  "Data": {
+    "Flags": [
+      "StartGameEnabled",
+      "StartsEnabled",
+      "RunOnce"
+    ],
+    "Priority": 25,
+    "Unused": 92
+  },
+  "TextDisplayGlobals": [
+    "0C03D3:Fallout4.esm",
+    "0C03D2:Fallout4.esm",
+    "0C03D1:Fallout4.esm",
+    "0C03D0:Fallout4.esm",
+    "043C79:Fallout4.esm"
+  ],
+  "UnusedConditions": [],
+  "Stages": [
+    {
+      "Index": 10,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Doctor Sun Met"
+        }
+      ]
+    },
+    {
+      "Index": 100,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Met Doc Weathers"
+        }
+      ]
+    }
+  ],
+  "Aliases": [
+    {
+      "MutagenObjectType": "QuestReferenceAlias",
+      "Name": "Doctor",
+      "Flags": [
+        "Optional"
+      ],
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "Function": "GetGlobalValue",
+            "ParameterOneRecord": "036E00:Fallout4.esm",
+            "ParameterOneNumber": 224768
+          }
+        },
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Flags": [
+            "OR"
+          ],
+          "ComparisonValue": 1.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "Function": "GetInFaction",
+            "ParameterOneRecord": "07925A:Fallout4.esm",
+            "ParameterOneNumber": 496218
+          }
+        },
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Flags": [
+            "OR"
+          ],
+          "ComparisonValue": 1.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "Function": "GetInFaction",
+            "ParameterOneRecord": "10C047:Fallout4.esm",
+            "ParameterOneNumber": 1097799
+          }
+        }
+      ],
+      "VoiceTypes": "Null"
+    }
+  ],
+  "Unknown": 424
+}

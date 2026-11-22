@@ -1,0 +1,32 @@
+{
+  "FormKey": "1AC444:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "1AC443:Fallout4.esm",
+  "DialogGroup": "128423:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA847:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You're gonna pick up a serious glow stickin' around here."
+      },
+      "ScriptNotes": "Significant radiation in the area.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x80303D06AF53D001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

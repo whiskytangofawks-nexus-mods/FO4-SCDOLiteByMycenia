@@ -1,0 +1,31 @@
+{
+  "FormKey": "021B01:Fallout4.esm",
+  "VersionControl": 10096,
+  "Version2": 10,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 0.9997711
+  },
+  "PreviousDialog": "021B06:Fallout4.esm",
+  "DialogGroup": "0C6F27:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Die already, asshole!"
+      },
+      "ScriptNotes": "screaming while swinging a weapon",
+      "Edits": "Fall, damn you. Fall!",
+      "AlternateLipText": ""
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

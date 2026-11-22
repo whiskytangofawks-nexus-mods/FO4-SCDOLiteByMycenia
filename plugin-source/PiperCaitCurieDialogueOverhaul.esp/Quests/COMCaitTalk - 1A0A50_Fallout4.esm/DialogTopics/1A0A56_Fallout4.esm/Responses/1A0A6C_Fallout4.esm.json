@@ -1,0 +1,30 @@
+{
+  "FormKey": "1A0A6C:Fallout4.esm",
+  "VersionControl": 10096,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "1A0A6B:Fallout4.esm",
+  "DialogGroup": "1A0A67:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA847:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "We're doin' pretty good I'd say... and in this shitehole we call a world, that's really sayin' something."
+      },
+      "ScriptNotes": "Talking to your best friend.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xC0C83A1FA050D001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

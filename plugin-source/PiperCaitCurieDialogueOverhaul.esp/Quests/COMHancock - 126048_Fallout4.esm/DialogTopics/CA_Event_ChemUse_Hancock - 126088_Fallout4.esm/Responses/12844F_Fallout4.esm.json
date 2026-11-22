@@ -1,0 +1,32 @@
+{
+  "FormKey": "12844F:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "12844E:Fallout4.esm",
+  "DialogGroup": "12844D:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Take it all in."
+      },
+      "ScriptNotes": "Player has used drugs.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x9026818C91C4CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

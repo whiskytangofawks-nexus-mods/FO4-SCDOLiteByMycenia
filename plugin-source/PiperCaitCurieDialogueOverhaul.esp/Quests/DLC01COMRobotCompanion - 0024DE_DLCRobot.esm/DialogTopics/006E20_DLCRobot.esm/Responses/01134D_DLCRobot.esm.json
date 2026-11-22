@@ -1,0 +1,16 @@
+{
+  "FormKey": "01134D:DLCRobot.esm",
+  "VersionControl": 10278,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "006EDA:DLCRobot.esm",
+  "SharedDialog": "006EDB:DLCRobot.esm",
+  "DialogGroup": "006ED9:DLCRobot.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

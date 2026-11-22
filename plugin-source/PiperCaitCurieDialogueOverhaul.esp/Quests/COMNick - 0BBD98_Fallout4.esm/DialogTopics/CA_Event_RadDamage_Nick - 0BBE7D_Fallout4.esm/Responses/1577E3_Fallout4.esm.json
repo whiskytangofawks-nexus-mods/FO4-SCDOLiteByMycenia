@@ -1,0 +1,32 @@
+{
+  "FormKey": "1577E3:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "1577E2:Fallout4.esm",
+  "DialogGroup": "1577E1:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "154F0E:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Your Geiger counter doing cartwheels, too?"
+      },
+      "ScriptNotes": "Player and Nick are moving through a radiated location.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x20E0E62646EECF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

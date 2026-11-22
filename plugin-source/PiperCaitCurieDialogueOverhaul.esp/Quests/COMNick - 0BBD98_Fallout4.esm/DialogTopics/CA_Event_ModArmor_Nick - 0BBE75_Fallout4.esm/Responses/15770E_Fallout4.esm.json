@@ -1,0 +1,32 @@
+{
+  "FormKey": "15770E:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "15770D:Fallout4.esm",
+  "DialogGroup": "15770D:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Well, aren't you handy. You do trench coats?"
+      },
+      "ScriptNotes": "Player just made some armor.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xE0D20436D1C0D301"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

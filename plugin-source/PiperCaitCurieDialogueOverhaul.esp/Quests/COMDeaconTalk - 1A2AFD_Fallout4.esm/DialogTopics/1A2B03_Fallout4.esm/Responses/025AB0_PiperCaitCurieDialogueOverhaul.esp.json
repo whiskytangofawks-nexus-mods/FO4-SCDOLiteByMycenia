@@ -1,0 +1,29 @@
+{
+  "FormKey": "025AB0:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10281,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "025AAF:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "1A2B0D:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I'm new to this \"friends\" thing. There's perks right? Like, can I take out a loan? Say, 100,000 caps. I'll get it back to you. Promise."
+      },
+      "ScriptNotes": "Banter with Deacon's best friend",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xE02399192DC7D501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

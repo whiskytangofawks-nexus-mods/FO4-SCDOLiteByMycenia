@@ -1,0 +1,32 @@
+{
+  "FormKey": "157792:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "157791:Fallout4.esm",
+  "DialogGroup": "157790:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I can't tell if your aim is horrific or spectacular. Either way, knock it off."
+      },
+      "ScriptNotes": "Player is firing randomly in the air.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x50C7B710CBC0D301"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

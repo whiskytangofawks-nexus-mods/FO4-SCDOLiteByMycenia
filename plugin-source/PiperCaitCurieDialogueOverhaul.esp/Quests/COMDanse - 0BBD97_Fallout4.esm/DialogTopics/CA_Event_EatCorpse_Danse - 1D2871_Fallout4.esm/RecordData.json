@@ -1,0 +1,15 @@
+{
+  "FormKey": "1D2871:Fallout4.esm",
+  "VersionControl": 9925,
+  "EditorID": "CA_Event_EatCorpse_Danse",
+  "Version2": 2,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "CA_Event_EatCorpse_"
+  },
+  "Branch": "0BBE88:Fallout4.esm",
+  "Quest": "0BBD97:Fallout4.esm",
+  "Keyword": "1D2878:Fallout4.esm",
+  "SubtypeName": "CUST",
+  "Unknown": 424
+}

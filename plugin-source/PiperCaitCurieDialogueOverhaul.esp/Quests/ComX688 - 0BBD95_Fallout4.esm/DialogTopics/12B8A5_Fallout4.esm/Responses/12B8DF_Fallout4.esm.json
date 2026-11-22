@@ -1,0 +1,32 @@
+{
+  "FormKey": "12B8DF:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "12B8DE:Fallout4.esm",
+  "DialogGroup": "12B8DB:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You call this a fight?"
+      },
+      "ScriptNotes": "Rhetorical, taunting",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x50440F04957ECF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

@@ -1,0 +1,29 @@
+{
+  "FormKey": "01F49B:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10096,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "1A2E9D:Fallout4.esm",
+  "DialogGroup": "1A2E98:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0C866C:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I can count the number of people I can depend on with one hand, and you're definitely one of them."
+      },
+      "ScriptNotes": "Talking to a good friend.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x3079EF06EC9CD501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

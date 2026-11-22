@@ -1,0 +1,54 @@
+{
+  "FormKey": "0013C0:DLCRobot.esm",
+  "VersionControl": 10278,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "0108BD:DLCRobot.esm",
+  "DialogGroup": "0010EC:DLCRobot.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Whatever it is we're out here looking for, I'm certain we'll find it soon."
+      },
+      "ScriptNotes": "Android voice",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xC09D7BD8B510D101"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsID",
+        "Unknown2": 26519,
+        "ParameterOneRecord": "00FD5A:DLCRobot.esm",
+        "ParameterOneNumber": 16842074
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInWorldspace",
+        "Unknown2": 26519,
+        "ParameterOneRecord": "00003C:Fallout4.esm",
+        "ParameterOneNumber": 60
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

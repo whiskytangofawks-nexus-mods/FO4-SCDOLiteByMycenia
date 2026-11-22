@@ -1,0 +1,29 @@
+{
+  "FormKey": "01EC02:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10096,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "01EC01:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "1A64AD:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0C866F:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Used to feel like I was the only one who saw the Commonwealth for what it was. Then I met you."
+      },
+      "ScriptNotes": "You're talking to your best friend. ",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xC049B5E9BA9CD501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

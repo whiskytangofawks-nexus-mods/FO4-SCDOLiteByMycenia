@@ -1,0 +1,57 @@
+{
+  "FormKey": "0F8CBB:Fallout4.esm",
+  "VersionControl": 10090,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "0F8CBA:Fallout4.esm",
+  "DialogGroup": "0F8CB3:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You shouldn't have tangled with the Minutemen."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x30A0B2E82237CF01"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "Unknown2": 24621,
+        "ParameterOneRecord": "0B9B82:Fallout4.esm",
+        "ParameterOneNumber": 760706
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "CombatTarget",
+        "Function": "HasKeyword",
+        "Unknown2": 24621,
+        "ParameterOneRecord": "013794:Fallout4.esm",
+        "ParameterOneNumber": 79764
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

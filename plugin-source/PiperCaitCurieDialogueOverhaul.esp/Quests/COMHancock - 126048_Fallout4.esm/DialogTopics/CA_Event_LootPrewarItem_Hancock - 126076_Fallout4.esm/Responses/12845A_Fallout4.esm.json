@@ -1,0 +1,32 @@
+{
+  "FormKey": "12845A:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "128459:Fallout4.esm",
+  "DialogGroup": "128459:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "154F0E:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Betcha that's seem some fun in its day."
+      },
+      "ScriptNotes": "Player collected a pre-war item.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xA00CF5E993FFCF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

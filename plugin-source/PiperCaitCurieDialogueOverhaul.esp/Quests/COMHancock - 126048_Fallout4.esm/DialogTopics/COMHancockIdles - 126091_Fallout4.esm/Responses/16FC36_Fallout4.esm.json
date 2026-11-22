@@ -1,0 +1,57 @@
+{
+  "FormKey": "16FC36:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 8,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "12626F:Fallout4.esm",
+  "DialogGroup": "23D32F:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0C866F:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You know, we figure out how to turn you ghoul, we could do this long term. Somethin' to think about."
+      },
+      "ScriptNotes": "Talking to his best friend.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x80A851A709E5D401"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInFaction",
+        "Unknown2": 25269,
+        "ParameterOneRecord": "023C01:Fallout4.esm",
+        "ParameterOneNumber": 146433
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionGlobal",
+      "CompareOperator": "GreaterThanOrEqualTo",
+      "ComparisonValue": "04B1C5:Fallout4.esm",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetValue",
+        "Unknown2": 25269,
+        "ParameterOneRecord": "0A1B81:Fallout4.esm",
+        "ParameterOneNumber": 662401
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

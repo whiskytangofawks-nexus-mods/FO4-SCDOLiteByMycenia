@@ -1,0 +1,32 @@
+{
+  "FormKey": "0EA347:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 5,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "0E8633:Fallout4.esm",
+  "DialogGroup": "0EB8F0:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Taking the brain out for a stroll?"
+      },
+      "ScriptNotes": "said after player reads a skill book (which makes the player better at something)",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xF07F9654B343CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

@@ -1,0 +1,32 @@
+{
+  "FormKey": "0E2C03:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 5,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "23AD17:Fallout4.esm",
+  "DialogGroup": "23AD17:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Yes, well, isn't this all very exciting."
+      },
+      "ScriptNotes": "matter of fact, obediently \"happy\"",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x306CD2F43342CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

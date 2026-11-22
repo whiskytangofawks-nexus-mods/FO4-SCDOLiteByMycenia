@@ -1,0 +1,32 @@
+{
+  "FormKey": "128425:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 5,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "128424:Fallout4.esm",
+  "DialogGroup": "128423:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Watch your step over here. Might end up looking like me."
+      },
+      "ScriptNotes": "There is intense radiation nearby, but Hancock is cracking a joke, implying that the world isn't ready for two folks as pretty as he is.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xF06693DA5CE9CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

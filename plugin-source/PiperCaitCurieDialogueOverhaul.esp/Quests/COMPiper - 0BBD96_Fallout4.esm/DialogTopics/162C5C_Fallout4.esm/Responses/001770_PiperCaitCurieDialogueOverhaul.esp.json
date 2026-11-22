@@ -1,0 +1,45 @@
+{
+  "FormKey": "001770:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10071,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x2000"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "00176F:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "162D78:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Not that they gave us a lot of choice."
+      },
+      "ScriptNotes": "Just defeated a group of enemies with the player.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x50D31281DD89D501"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "IsInInterior",
+        "Unknown2": 4349
+      }
+    }
+  ],
+  "AudioOutputOverride": "10F216:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

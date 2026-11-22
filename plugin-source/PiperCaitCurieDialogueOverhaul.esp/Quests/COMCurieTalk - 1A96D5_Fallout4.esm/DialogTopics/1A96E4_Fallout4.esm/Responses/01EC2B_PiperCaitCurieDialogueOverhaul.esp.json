@@ -1,0 +1,42 @@
+{
+  "FormKey": "01EC2B:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10096,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "01EC2A:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "1A9710:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA847:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I can see why humans always prattle so much about love. It is quite intoxicating."
+      },
+      "ScriptNotes": "You're speaking to someone you're desperately in love with.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x10622F9AC39CD501"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsVoiceType",
+        "Unknown2": 4373,
+        "ParameterOneRecord": "1647BF:Fallout4.esm",
+        "ParameterOneNumber": 1460159
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

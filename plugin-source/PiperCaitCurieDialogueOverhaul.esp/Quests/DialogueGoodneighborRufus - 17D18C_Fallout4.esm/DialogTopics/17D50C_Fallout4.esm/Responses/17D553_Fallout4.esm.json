@@ -1,0 +1,45 @@
+{
+  "FormKey": "17D553:Fallout4.esm",
+  "VersionControl": 10284,
+  "Version2": 5,
+  "Flags": {
+    "Flags": [
+      "0x1",
+      "ForceAllChildrenPlayerActivateOnly"
+    ]
+  },
+  "PreviousDialog": "18772D:Fallout4.esm",
+  "DialogGroup": "18772D:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0C866F:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Gotta admit, Magnolia's got a hellova voice. You're new 'round Goodneighbor if I'm not mistaken. What do ya think of the place?"
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xC02C7438B84AD001"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInCell",
+        "Unknown2": 25487,
+        "ParameterOneRecord": "02263E:Fallout4.esm",
+        "ParameterOneNumber": 140862
+      }
+    }
+  ],
+  "StartScene": "17D57B:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

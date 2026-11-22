@@ -1,0 +1,30 @@
+{
+  "FormKey": "045029:DLCNukaWorld.esm",
+  "VersionControl": 10097,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "045028:DLCNukaWorld.esm",
+  "DialogGroup": "045027:DLCNukaWorld.esm",
+  "Responses": [
+    {
+      "Emotion": "0C8674:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Things are pretty fucking terrible, in case you hadn't noticed. Get your head outta your ass, boss."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xC0FAFF0244CBD101"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

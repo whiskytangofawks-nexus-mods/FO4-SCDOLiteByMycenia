@@ -1,0 +1,31 @@
+{
+  "FormKey": "11ADDA:Fallout4.esm",
+  "VersionControl": 10078,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "11ADD9:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Maybe it'd be better if we moved out of the radiation?"
+      },
+      "ScriptNotes": "sarcasm - punch the \"out\"",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x10A9CF15206BCF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

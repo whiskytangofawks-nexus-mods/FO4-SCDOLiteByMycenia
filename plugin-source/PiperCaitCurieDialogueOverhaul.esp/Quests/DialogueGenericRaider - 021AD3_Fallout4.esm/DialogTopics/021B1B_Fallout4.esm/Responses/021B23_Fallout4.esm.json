@@ -1,0 +1,31 @@
+{
+  "FormKey": "021B23:Fallout4.esm",
+  "VersionControl": 10096,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 0.9997711
+  },
+  "PreviousDialog": "021B24:Fallout4.esm",
+  "DialogGroup": "0EAED8:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Come on! Do it!"
+      },
+      "ScriptNotes": "grunting through the line -- you're mortally wounded",
+      "Edits": "",
+      "AlternateLipText": ""
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

@@ -1,0 +1,35 @@
+{
+  "FormKey": "0C325A:Fallout4.esm",
+  "MajorRecordFlagsRaw": 64,
+  "VersionControl": 10074,
+  "EditorID": "COMCaitNeutralIdles",
+  "Version2": 11,
+  "Fallout4MajorRecordFlags": [
+    "0x40"
+  ],
+  "Flags": {
+    "Flags": [
+      "Random",
+      "ChildInfosDontInheritResetData",
+      "ForceAllChildrenRandom"
+    ]
+  },
+  "PreviousDialog": "079220:Fallout4.esm",
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInFaction",
+        "ParameterOneRecord": "0A1B85:Fallout4.esm",
+        "ParameterOneNumber": 662405
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "0",
+  "MajorFlags": [
+    "InfoGroup"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "FormKey": "00FE9A:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10636,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 11.999817
+  },
+  "PreviousDialog": "00FE9B:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "00B19B:PiperCaitCurieDialogueOverhaul.esp",
+  "OverrideFileName": "000a006f",
+  "Responses": [
+    {
+      "Emotion": "0C866F:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "It's not everyday a stranger comes along and helps us out the way you did."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xC0CB53DC4590D501"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsVoiceType",
+        "Unknown2": 31275,
+        "ParameterOneRecord": "023324:Fallout4.esm",
+        "ParameterOneNumber": 144164
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

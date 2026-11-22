@@ -1,0 +1,9 @@
+{
+  "FormKey": "021B80:Fallout4.esm",
+  "VersionControl": 6393,
+  "Quest": "021AD3:Fallout4.esm",
+  "Category": "Detection",
+  "Subtype": "AlertToCombat",
+  "SubtypeName": "ALTC",
+  "Unknown": 424
+}

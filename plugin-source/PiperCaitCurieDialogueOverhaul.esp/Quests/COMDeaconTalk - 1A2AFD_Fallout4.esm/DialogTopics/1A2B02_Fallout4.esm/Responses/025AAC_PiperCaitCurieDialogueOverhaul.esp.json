@@ -1,0 +1,29 @@
+{
+  "FormKey": "025AAC:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10281,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "025AAB:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "1A2B18:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I like the way you look out for your fellow man. A lot of people would take the easy way out."
+      },
+      "ScriptNotes": "You're talking to a good friend.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x6086D67C2CC7D501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

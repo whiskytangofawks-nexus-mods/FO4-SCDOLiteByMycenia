@@ -1,0 +1,32 @@
+{
+  "FormKey": "12B917:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "12B916:Fallout4.esm",
+  "DialogGroup": "12B912:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Didn't even break a sweat."
+      },
+      "ScriptNotes": "Satisfied, confident",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x001A54CD3C7FCF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

@@ -1,0 +1,32 @@
+{
+  "FormKey": "1A71F9:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "128464:Fallout4.esm",
+  "DialogGroup": "128461:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "That one any good?"
+      },
+      "ScriptNotes": "Player is reading a book.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x105249325DE9CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

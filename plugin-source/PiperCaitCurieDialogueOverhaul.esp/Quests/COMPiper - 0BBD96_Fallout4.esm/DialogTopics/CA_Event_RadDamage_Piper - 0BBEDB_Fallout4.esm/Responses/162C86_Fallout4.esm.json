@@ -1,0 +1,32 @@
+{
+  "FormKey": "162C86:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 5,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "162C85:Fallout4.esm",
+  "DialogGroup": "162C83:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Gonna have a lot more limbs and a lot less hair if we stick around here too much longer."
+      },
+      "ScriptNotes": "Taking radiation damage.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x4048E9DF6049D001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

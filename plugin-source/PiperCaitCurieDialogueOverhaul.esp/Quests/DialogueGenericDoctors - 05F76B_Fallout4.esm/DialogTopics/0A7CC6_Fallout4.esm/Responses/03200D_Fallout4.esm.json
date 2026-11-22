@@ -1,0 +1,33 @@
+{
+  "FormKey": "03200D:Fallout4.esm",
+  "VersionControl": 10286,
+  "Version2": 10,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "ForceAllChildrenPlayerActivateOnly"
+    ]
+  },
+  "PreviousDialog": "071549:Fallout4.esm",
+  "DialogGroup": "0ECE65:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "We offer a wide variety of medical treatments."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": ""
+    }
+  ],
+  "StartScene": "05FD39:Fallout4.esm",
+  "ForcedAlias": 0,
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

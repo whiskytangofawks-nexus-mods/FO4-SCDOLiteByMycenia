@@ -1,0 +1,32 @@
+{
+  "FormKey": "1812F3:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "12842E:Fallout4.esm",
+  "DialogGroup": "12842B:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You ain't lookin so great. How about you try cuttin' back?"
+      },
+      "ScriptNotes": "Genuinely concerned. Player has gotten addicted to chems.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x50415B06134BD001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

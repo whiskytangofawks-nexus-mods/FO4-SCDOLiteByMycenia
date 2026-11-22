@@ -1,0 +1,32 @@
+{
+  "FormKey": "128464:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "128463:Fallout4.esm",
+  "DialogGroup": "128461:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Ghoul's best friend tends to be a book. No one else usually talks to us. Never a problem I've had myself."
+      },
+      "ScriptNotes": "Player is reading a book.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x500E90C70CBCCF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

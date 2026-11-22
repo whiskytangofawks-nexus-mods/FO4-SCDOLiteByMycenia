@@ -1,0 +1,57 @@
+{
+  "FormKey": "248074:Fallout4.esm",
+  "VersionControl": 10284,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "ForceAllChildrenPlayerActivateOnly"
+    ]
+  },
+  "SharedDialog": "106F58:Fallout4.esm",
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "LinkedReference",
+        "Unknown3": 347046,
+        "Function": "HasKeyword",
+        "ParameterOneRecord": "249FDA:Fallout4.esm",
+        "ParameterOneNumber": 2400218
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsAliasRef",
+        "ParameterOneRecord": "000006:Fallout4.esm",
+        "ParameterOneNumber": 6
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStageDone",
+        "ParameterOneRecord": "106F05:Fallout4.esm",
+        "ParameterOneNumber": 1076997,
+        "ParameterTwoRecord": "000064:Fallout4.esm",
+        "ParameterTwoNumber": 100
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsID",
+        "ParameterOneRecord": "06B4D3:Fallout4.esm",
+        "ParameterOneNumber": 439507
+      }
+    }
+  ],
+  "StartScene": "106F68:Fallout4.esm",
+  "StartScenePhase": "Intro",
+  "SubtitlePriority": "Low"
+}

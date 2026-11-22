@@ -1,0 +1,58 @@
+{
+  "FormKey": "0BDA83:Fallout4.esm",
+  "VersionControl": 10286,
+  "Version2": 6,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "ForceAllChildrenPlayerActivateOnly",
+      "RandomEnd"
+    ]
+  },
+  "PreviousDialog": "0BDA82:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I'm very busy. Unless you need my medical expertise - please bother someone else."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xF04E4D272CD6D401"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "Unknown2": 24468,
+        "ParameterOneRecord": "098134:Fallout4.esm",
+        "ParameterOneNumber": 622900
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsID",
+        "Unknown2": 24468,
+        "ParameterOneRecord": "045ACD:Fallout4.esm",
+        "ParameterOneNumber": 285389
+      }
+    }
+  ],
+  "StartScene": "05FD39:Fallout4.esm",
+  "ForcedAlias": 0,
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

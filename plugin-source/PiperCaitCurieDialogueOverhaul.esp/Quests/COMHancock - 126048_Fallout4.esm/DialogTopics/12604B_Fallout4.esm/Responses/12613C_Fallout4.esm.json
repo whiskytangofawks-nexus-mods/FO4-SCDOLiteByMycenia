@@ -1,0 +1,32 @@
+{
+  "FormKey": "12613C:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 5,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "12613B:Fallout4.esm",
+  "DialogGroup": "126137:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Bad move."
+      },
+      "ScriptNotes": "Entering combat.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x902445099CE9CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

@@ -1,0 +1,29 @@
+{
+  "FormKey": "01EC19:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10096,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "01EC18:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "1A0A85:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84C:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "If things don't shape up soon, I'm movin' on to greener pastures."
+      },
+      "ScriptNotes": "Talking to someone you're not pleased with.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x6072990AC09CD501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

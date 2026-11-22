@@ -1,0 +1,15 @@
+{
+  "FormKey": "0BBDBD:Fallout4.esm",
+  "VersionControl": 9925,
+  "EditorID": "CA_Event_PickLockOwnedDoor_MacCready",
+  "Version2": 2,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "CA_Event_PickLockOwnedDoor_MacCready"
+  },
+  "Branch": "0BBD9D:Fallout4.esm",
+  "Quest": "0BBD9C:Fallout4.esm",
+  "Keyword": "0A1B58:Fallout4.esm",
+  "SubtypeName": "CUST",
+  "Unknown": 424
+}

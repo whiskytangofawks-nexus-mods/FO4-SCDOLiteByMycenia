@@ -1,0 +1,32 @@
+{
+  "FormKey": "12849B:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "12849A:Fallout4.esm",
+  "DialogGroup": "128499:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Let's light 'em up."
+      },
+      "ScriptNotes": "Player has just made himself a new weapon.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xF0C198DB0ABCCF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

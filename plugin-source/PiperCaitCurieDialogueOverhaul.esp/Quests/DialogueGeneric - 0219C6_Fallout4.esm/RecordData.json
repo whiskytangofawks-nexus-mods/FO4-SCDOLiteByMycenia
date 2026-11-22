@@ -1,0 +1,34 @@
+{
+  "FormKey": "0219C6:Fallout4.esm",
+  "VersionControl": 9925,
+  "EditorID": "DialogueGeneric",
+  "Version2": 13,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Combat Lines, Reaction Lines, Etc"
+  },
+  "Data": {
+    "Flags": [
+      "StartGameEnabled",
+      "StartsEnabled"
+    ],
+    "Priority": 5,
+    "Unused": 92
+  },
+  "Filter": "Dialogue\\Generic\\",
+  "DialogConditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsVoiceType",
+        "ParameterOneRecord": "0479F8:Fallout4.esm",
+        "ParameterOneNumber": 293368
+      }
+    }
+  ],
+  "UnusedConditions": [],
+  "Aliases": [],
+  "Unknown": 424
+}

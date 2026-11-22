@@ -1,0 +1,46 @@
+{
+  "FormKey": "021AF6:Fallout4.esm",
+  "VersionControl": 10092,
+  "Version2": 13,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ],
+    "ResetHours": 0.9997711
+  },
+  "PreviousDialog": "03070B:Fallout4.esm",
+  "DialogGroup": "0C1C19:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "It's called shooting straight, rookie!"
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": ""
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "CombatTarget",
+        "Function": "WornHasKeyword",
+        "Unknown2": 23929,
+        "ParameterOneRecord": "0F78EC:Fallout4.esm",
+        "ParameterOneNumber": 1013996
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

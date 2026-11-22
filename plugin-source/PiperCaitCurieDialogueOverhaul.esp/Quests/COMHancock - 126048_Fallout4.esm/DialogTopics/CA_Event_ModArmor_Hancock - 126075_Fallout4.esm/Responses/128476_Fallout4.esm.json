@@ -1,0 +1,32 @@
+{
+  "FormKey": "128476:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "128475:Fallout4.esm",
+  "DialogGroup": "128475:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I think I'm going to let you take the lead."
+      },
+      "ScriptNotes": "Impressed. Player has just made himself a new set of armor.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x401D17BC0ABCCF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

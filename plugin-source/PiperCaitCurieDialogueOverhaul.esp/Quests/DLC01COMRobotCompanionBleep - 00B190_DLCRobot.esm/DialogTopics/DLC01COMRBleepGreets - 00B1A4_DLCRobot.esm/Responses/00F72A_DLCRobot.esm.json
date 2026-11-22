@@ -1,0 +1,30 @@
+{
+  "FormKey": "00F72A:DLCRobot.esm",
+  "VersionControl": 10284,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "ForceAllChildrenPlayerActivateOnly"
+    ]
+  },
+  "PreviousDialog": "010CEB:DLCRobot.esm",
+  "SharedDialog": "00F778:DLCRobot.esm",
+  "DialogGroup": "010E4A:DLCRobot.esm",
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsVoiceType",
+        "ParameterOneRecord": "00B211:DLCRobot.esm",
+        "ParameterOneNumber": 16822801
+      }
+    }
+  ],
+  "StartScene": "00B215:DLCRobot.esm",
+  "ForcedAlias": 0,
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

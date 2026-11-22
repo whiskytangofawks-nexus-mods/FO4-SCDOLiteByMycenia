@@ -1,0 +1,587 @@
+{
+  "FormKey": "17D18C:Fallout4.esm",
+  "VersionControl": 9925,
+  "EditorID": "DialogueGoodneighborRufus",
+  "Version2": 8,
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "CA_QuestStage_Bump",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptStructListProperty",
+            "Name": "QuestStageBumpData",
+            "Structs": [
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptIntProperty",
+                    "Name": "eventID",
+                    "Data": 1
+                  },
+                  {
+                    "MutagenObjectType": "ScriptIntProperty",
+                    "Name": "QuestStage",
+                    "Data": 700
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "Script": {
+      "Name": "Fragments:Quests:QF_DialogueGoodneighborStanl_0017D18C",
+      "Properties": [
+        {
+          "MutagenObjectType": "ScriptObjectProperty",
+          "Name": "Caps001",
+          "Object": "00000F:Fallout4.esm"
+        },
+        {
+          "MutagenObjectType": "ScriptObjectProperty",
+          "Name": "DialogueDrinkingBuddy",
+          "Object": "1761C7:Fallout4.esm"
+        },
+        {
+          "MutagenObjectType": "ScriptObjectProperty",
+          "Name": "DialogueGoodneighborRufusBuddyArrival",
+          "Object": "183EA7:Fallout4.esm"
+        }
+      ]
+    },
+    "Fragments": [
+      {
+        "Stage": 50,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_DialogueGoodneighborStanl_0017D18C",
+        "FragmentName": "Fragment_Stage_0050_Item_00"
+      },
+      {
+        "Stage": 110,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_DialogueGoodneighborStanl_0017D18C",
+        "FragmentName": "Fragment_Stage_0110_Item_00"
+      },
+      {
+        "Stage": 300,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_DialogueGoodneighborStanl_0017D18C",
+        "FragmentName": "Fragment_Stage_0300_Item_00"
+      },
+      {
+        "Stage": 500,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_DialogueGoodneighborStanl_0017D18C",
+        "FragmentName": "Fragment_Stage_0500_Item_00"
+      },
+      {
+        "Stage": 505,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_DialogueGoodneighborStanl_0017D18C",
+        "FragmentName": "Fragment_Stage_0505_Item_00"
+      },
+      {
+        "Stage": 506,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_DialogueGoodneighborStanl_0017D18C",
+        "FragmentName": "Fragment_Stage_0506_Item_00"
+      },
+      {
+        "Stage": 507,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_DialogueGoodneighborStanl_0017D18C",
+        "FragmentName": "Fragment_Stage_0507_Item_00"
+      },
+      {
+        "Stage": 515,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_DialogueGoodneighborStanl_0017D18C",
+        "FragmentName": "Fragment_Stage_0515_Item_00"
+      },
+      {
+        "Stage": 520,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_DialogueGoodneighborStanl_0017D18C",
+        "FragmentName": "Fragment_Stage_0520_Item_00"
+      },
+      {
+        "Stage": 700,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_DialogueGoodneighborStanl_0017D18C",
+        "FragmentName": "Fragment_Stage_0700_Item_00"
+      },
+      {
+        "Stage": 710,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_DialogueGoodneighborStanl_0017D18C",
+        "FragmentName": "Fragment_Stage_0710_Item_00"
+      },
+      {
+        "Stage": 800,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_DialogueGoodneighborStanl_0017D18C",
+        "FragmentName": "Fragment_Stage_0800_Item_00"
+      },
+      {
+        "Stage": 1000,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_DialogueGoodneighborStanl_0017D18C",
+        "FragmentName": "Fragment_Stage_1000_Item_00"
+      }
+    ],
+    "Aliases": [
+      {
+        "Property": {
+          "Name": "",
+          "Object": "17D18C:Fallout4.esm",
+          "Alias": 0
+        },
+        "Scripts": [
+          {
+            "Name": "DefaultAliasOnDeath",
+            "Properties": [
+              {
+                "MutagenObjectType": "ScriptIntProperty",
+                "Name": "StageToSet",
+                "Data": 1000
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Trouble Brewin'"
+  },
+  "Data": {
+    "Flags": [
+      "StartGameEnabled",
+      "StartsEnabled",
+      "RunOnce"
+    ],
+    "Priority": 50,
+    "Unused": 92,
+    "Type": "SideQuests"
+  },
+  "Location": "022610:Fallout4.esm",
+  "QuestCompletionXp": "0AEF8B:Fallout4.esm",
+  "Filter": "Dialogue\\Goodneighbor\\",
+  "UnusedConditions": [],
+  "Stages": [
+    {
+      "Flags": [
+        "RunOnStart"
+      ],
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "start up stage"
+        }
+      ]
+    },
+    {
+      "Index": 10,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Stanley intro done"
+        }
+      ]
+    },
+    {
+      "Index": 20,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Heard job pitch"
+        }
+      ]
+    },
+    {
+      "Index": 21,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "SP CH 1 Success"
+        }
+      ]
+    },
+    {
+      "Index": 22,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Sp Ch 2 Success"
+        }
+      ]
+    },
+    {
+      "Index": 23,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Sp CH 3 success"
+        }
+      ]
+    },
+    {
+      "Index": 24,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "SP CH failure"
+        }
+      ]
+    },
+    {
+      "Index": 30,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Told to talk to Rufus"
+        }
+      ]
+    },
+    {
+      "Index": 50,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Rufus knows you have DB"
+        }
+      ]
+    },
+    {
+      "Index": 110,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Sold Drinking Buddy to Rufus"
+        }
+      ]
+    },
+    {
+      "Index": 300,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Got quest from Rufus"
+        }
+      ]
+    },
+    {
+      "Index": 500,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Found Drinking Buddy"
+        }
+      ]
+    },
+    {
+      "Index": 505,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Sent Drinking Buddy to Rexford"
+        }
+      ]
+    },
+    {
+      "Index": 506,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Buddy Outside Rexford"
+        }
+      ]
+    },
+    {
+      "Index": 507,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Delivery objective pop"
+        }
+      ]
+    },
+    {
+      "Index": 508,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Talked to Rufus about Drinking Buddy"
+        }
+      ]
+    },
+    {
+      "Index": 515,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Start Arrival Scene"
+        }
+      ]
+    },
+    {
+      "Index": 520,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Player Decided to keep Drinking buddy"
+        }
+      ]
+    },
+    {
+      "Index": 600,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Brought Drinking Buddy to Rufus"
+        }
+      ]
+    },
+    {
+      "Index": 700,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Arrival Scene has ended"
+        }
+      ]
+    },
+    {
+      "Index": 710,
+      "LogEntries": [
+        {
+          "Flags": [
+            "CompleteQuest"
+          ],
+          "Note": "Player Payout"
+        }
+      ]
+    },
+    {
+      "Index": 800,
+      "LogEntries": [
+        {
+          "Flags": [
+            "FailQuest"
+          ],
+          "Note": "Told that Buddy Destroyed"
+        }
+      ]
+    },
+    {
+      "Index": 1000,
+      "LogEntries": [
+        {
+          "Flags": [
+            "FailQuest"
+          ],
+          "Note": "Rufus has been killed"
+        }
+      ]
+    }
+  ],
+  "Objectives": [
+    {
+      "Index": 10,
+      "Flags": [],
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "Find the Brewing Machine"
+      },
+      "Targets": [
+        {
+          "AliasID": 2
+        }
+      ]
+    },
+    {
+      "Index": 20,
+      "Flags": [],
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "Send the Drinkin' Buddy to the Hotel Rexford"
+      },
+      "Targets": [
+        {
+          "AliasID": 2
+        }
+      ]
+    },
+    {
+      "Index": 21,
+      "Flags": [],
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "(Optional) Keep Drinkin' Buddy for yourself"
+      },
+      "Targets": [
+        {
+          "AliasID": 2
+        }
+      ]
+    },
+    {
+      "Index": 22,
+      "Flags": [],
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "(Optional) Send the Drinkin' Buddy to the Hotel Rexford"
+      },
+      "Targets": [
+        {
+          "AliasID": 2
+        }
+      ]
+    },
+    {
+      "Index": 30,
+      "Flags": [],
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "Follow Drinkin' Buddy to the Hotel Rexford"
+      },
+      "Targets": [
+        {
+          "AliasID": 2
+        }
+      ]
+    },
+    {
+      "Index": 31,
+      "Flags": [],
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "Talk to the staff of the Hotel Rexford"
+      },
+      "Targets": [
+        {},
+        {
+          "AliasID": 6
+        },
+        {
+          "AliasID": 4
+        },
+        {
+          "AliasID": 5
+        }
+      ]
+    },
+    {
+      "Index": 32,
+      "Flags": [],
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "Talk to Rufus"
+      },
+      "Targets": [
+        {}
+      ]
+    },
+    {
+      "Index": 33,
+      "Flags": [],
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "(Optional) Sell Drinkin' Buddy to Rufus"
+      },
+      "Targets": [
+        {}
+      ]
+    },
+    {
+      "Index": 40,
+      "Flags": [],
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "Bring Drinkin' Buddy inside the Hotel Rexford"
+      },
+      "Targets": [
+        {
+          "AliasID": 2
+        }
+      ]
+    },
+    {
+      "Index": 50,
+      "Flags": [],
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "Collect your reward from Rufus"
+      },
+      "Targets": [
+        {}
+      ]
+    }
+  ],
+  "Aliases": [
+    {
+      "MutagenObjectType": "QuestReferenceAlias",
+      "Name": "Rufus",
+      "Flags": [
+        "ReservesLocationOrReference",
+        "Protected"
+      ],
+      "UniqueActor": "01A255:Fallout4.esm",
+      "PackageData": [
+        "187833:Fallout4.esm",
+        "187830:Fallout4.esm"
+      ],
+      "VoiceTypes": "Null"
+    },
+    {
+      "MutagenObjectType": "QuestReferenceAlias",
+      "ID": 1,
+      "Name": "Whitechapel Charlie",
+      "Flags": [
+        "Optional"
+      ],
+      "UniqueActor": "022687:Fallout4.esm",
+      "VoiceTypes": "Null"
+    },
+    {
+      "MutagenObjectType": "QuestReferenceAlias",
+      "ID": 2,
+      "Name": "DrinkingBuddy",
+      "Flags": [],
+      "UniqueActor": "0F12B0:Fallout4.esm",
+      "VoiceTypes": "Null"
+    },
+    {
+      "MutagenObjectType": "QuestReferenceAlias",
+      "ID": 4,
+      "Name": "FredAllen",
+      "Flags": [
+        "Optional"
+      ],
+      "UniqueActor": "0226D9:Fallout4.esm",
+      "VoiceTypes": "Null"
+    },
+    {
+      "MutagenObjectType": "QuestReferenceAlias",
+      "ID": 5,
+      "Name": "Marowski",
+      "Flags": [
+        "Optional"
+      ],
+      "UniqueActor": "0226E2:Fallout4.esm",
+      "VoiceTypes": "Null"
+    },
+    {
+      "MutagenObjectType": "QuestReferenceAlias",
+      "ID": 6,
+      "Name": "Clair",
+      "Flags": [],
+      "UniqueActor": "0226DC:Fallout4.esm",
+      "VoiceTypes": "Null"
+    }
+  ],
+  "Unknown": 424
+}

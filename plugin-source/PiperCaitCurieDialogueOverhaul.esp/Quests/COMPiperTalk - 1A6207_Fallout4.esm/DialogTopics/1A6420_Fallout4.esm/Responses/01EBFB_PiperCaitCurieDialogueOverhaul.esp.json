@@ -1,0 +1,29 @@
+{
+  "FormKey": "01EBFB:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10096,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "01EBFA:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "1A664D:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA847:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "What did I ever do to deserve you?"
+      },
+      "ScriptNotes": "You're talking to the person you love.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x2002B3E3B99CD501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

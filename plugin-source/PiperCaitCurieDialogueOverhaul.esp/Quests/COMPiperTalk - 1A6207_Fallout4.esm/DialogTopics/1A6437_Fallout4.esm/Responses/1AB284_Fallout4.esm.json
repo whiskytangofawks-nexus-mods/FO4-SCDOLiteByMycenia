@@ -1,0 +1,75 @@
+{
+  "FormKey": "1AB284:Fallout4.esm",
+  "VersionControl": 10072,
+  "Version2": 3,
+  "VirtualMachineAdapter": {
+    "ScriptFragments": {
+      "MutagenObjectType": "ScriptFragments",
+      "Script": {
+        "Name": "Fragments:TopicInfos:TIF_COMPiperTalk_001AB284",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "PostMQ201Piper_Institute01",
+            "Object": "072DF9:Fallout4.esm"
+          }
+        ]
+      },
+      "OnEnd": {
+        "ExtraBindDataVersion": 1,
+        "ScriptName": "Fragments:TopicInfos:TIF_COMPiperTalk_001AB284",
+        "FragmentName": "Fragment_End"
+      }
+    }
+  },
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x40"
+    ]
+  },
+  "PreviousDialog": "Null",
+  "SharedDialog": "1AADEA:Fallout4.esm",
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetQuestRunning",
+        "ParameterOneRecord": "06D41F:Fallout4.esm",
+        "ParameterOneNumber": 447519
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStageDone",
+        "ParameterOneRecord": "06D41F:Fallout4.esm",
+        "ParameterOneNumber": 447519,
+        "ParameterTwoRecord": "0001F4:Fallout4.esm",
+        "ParameterTwoNumber": 500
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStageDone",
+        "ParameterOneRecord": "0456E8:Fallout4.esm",
+        "ParameterOneNumber": 284392,
+        "ParameterTwoRecord": "000064:Fallout4.esm",
+        "ParameterTwoNumber": 100
+      }
+    }
+  ],
+  "Prompt": {
+    "TargetLanguage": "English",
+    "Value": "Thoughts?"
+  },
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

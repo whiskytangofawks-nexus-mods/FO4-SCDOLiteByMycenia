@@ -1,0 +1,30 @@
+{
+  "FormKey": "1A2E9D:Fallout4.esm",
+  "VersionControl": 10096,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "1A2E9C:Fallout4.esm",
+  "DialogGroup": "1A2E98:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0C866F:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I'm glad you've adapted to the ideals I've been trying to teach. Keep up the good work, soldier."
+      },
+      "ScriptNotes": "Talking to a good friend.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x70093FDA6751D001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

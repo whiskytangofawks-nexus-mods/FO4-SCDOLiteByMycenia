@@ -1,0 +1,32 @@
+{
+  "FormKey": "15775E:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "15775D:Fallout4.esm",
+  "DialogGroup": "15775C:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "There any machines you can't charm?"
+      },
+      "ScriptNotes": "Player just successfully hacked a computer terminal.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xB05DDFC533BBCF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

@@ -1,0 +1,46 @@
+{
+  "FormKey": "0886E8:Fallout4.esm",
+  "VersionControl": 7538,
+  "EditorID": "DialogueGoodneighborGuards",
+  "Version2": 3,
+  "Data": {
+    "Flags": [
+      "StartGameEnabled",
+      "StartsEnabled",
+      "RunOnce"
+    ],
+    "Priority": 30,
+    "Unused": 92
+  },
+  "Location": "022610:Fallout4.esm",
+  "Filter": "Dialogue\\Goodneighbor\\",
+  "DialogConditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInFaction",
+        "ParameterOneRecord": "0E1ACC:Fallout4.esm",
+        "ParameterOneNumber": 924364
+      }
+    }
+  ],
+  "UnusedConditions": [],
+  "Aliases": [
+    {
+      "MutagenObjectType": "QuestReferenceAlias",
+      "Name": "Companion",
+      "Flags": [
+        "Optional",
+        "ExternalAliasLinked"
+      ],
+      "External": {
+        "Quest": "0289E4:Fallout4.esm",
+        "AliasID": 0
+      },
+      "VoiceTypes": "Null"
+    }
+  ],
+  "Unknown": 424
+}

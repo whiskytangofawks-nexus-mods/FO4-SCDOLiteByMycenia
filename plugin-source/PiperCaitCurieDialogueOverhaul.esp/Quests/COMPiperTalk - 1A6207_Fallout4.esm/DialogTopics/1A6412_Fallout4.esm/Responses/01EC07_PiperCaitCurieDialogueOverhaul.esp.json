@@ -1,0 +1,29 @@
+{
+  "FormKey": "01EC07:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10096,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "01EC06:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "1A6655:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0C8670:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Thought folks from your time were better behaved than this. Or at least more polite."
+      },
+      "ScriptNotes": "You're talking to someone you're not pleased with.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x907B67DABB9CD501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

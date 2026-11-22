@@ -1,0 +1,30 @@
+{
+  "FormKey": "1A64FB:Fallout4.esm",
+  "VersionControl": 10096,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "1A64FA:Fallout4.esm",
+  "DialogGroup": "1A64F6:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA847:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Being here with you, best damn thing that's ever happened to me."
+      },
+      "ScriptNotes": "You're speaking to someone you're desperately in love with.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x80101B929947D001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

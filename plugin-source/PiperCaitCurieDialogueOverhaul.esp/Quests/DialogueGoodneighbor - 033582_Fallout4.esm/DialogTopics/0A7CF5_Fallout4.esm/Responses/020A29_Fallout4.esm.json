@@ -1,0 +1,33 @@
+{
+  "FormKey": "020A29:Fallout4.esm",
+  "VersionControl": 10284,
+  "Version2": 8,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "ForceAllChildrenPlayerActivateOnly"
+    ]
+  },
+  "PreviousDialog": "020A28:Fallout4.esm",
+  "DialogGroup": "10C90D:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA847:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You... I love you. If all my customers were... you... that would be super swell. Now I got all kinds of chems lookin' for a home."
+      },
+      "ScriptNotes": "always smiling, jovial, stoned",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x00E058A6EFF9D501"
+    }
+  ],
+  "StartScene": "075EC1:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

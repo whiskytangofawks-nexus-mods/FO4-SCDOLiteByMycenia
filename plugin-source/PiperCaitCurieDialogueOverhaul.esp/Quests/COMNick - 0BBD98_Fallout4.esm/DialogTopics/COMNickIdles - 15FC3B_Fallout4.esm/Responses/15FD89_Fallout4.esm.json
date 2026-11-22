@@ -1,0 +1,55 @@
+{
+  "FormKey": "15FD89:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "15FD88:Fallout4.esm",
+  "DialogGroup": "15FD84:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Always another case to close."
+      },
+      "ScriptNotes": "Engaged as opposed to exhausted.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x30E967C23EBBCF01"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "IsInDialogueWithPlayer",
+        "Unknown2": 25001
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionGlobal",
+      "CompareOperator": "GreaterThanOrEqualTo",
+      "ComparisonValue": "04B1C6:Fallout4.esm",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetValue",
+        "Unknown2": 25001,
+        "ParameterOneRecord": "0A1B81:Fallout4.esm",
+        "ParameterOneNumber": 662401
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

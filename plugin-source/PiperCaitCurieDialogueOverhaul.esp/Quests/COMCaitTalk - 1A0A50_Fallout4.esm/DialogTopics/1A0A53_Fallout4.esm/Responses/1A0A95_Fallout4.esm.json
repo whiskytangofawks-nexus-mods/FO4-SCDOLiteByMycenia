@@ -1,0 +1,30 @@
+{
+  "FormKey": "1A0A95:Fallout4.esm",
+  "VersionControl": 10096,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "1A0A94:Fallout4.esm",
+  "DialogGroup": "1A0A90:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84A:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Why the fuck do you care how I feel? I was out of me mind to follow the likes of you."
+      },
+      "ScriptNotes": "Talking to someone you loathe.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x908269A8A450D001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

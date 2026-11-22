@@ -1,0 +1,32 @@
+{
+  "FormKey": "0EA359:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "0EA358:Fallout4.esm",
+  "DialogGroup": "0EB4B7:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Oh, would you look at that?"
+      },
+      "ScriptNotes": "player loots an epic weapon",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x6050993E6A92D301"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

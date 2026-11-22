@@ -1,0 +1,30 @@
+{
+  "FormKey": "1A971A:Fallout4.esm",
+  "VersionControl": 10096,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "1A9719:Fallout4.esm",
+  "DialogGroup": "1A9716:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0C8670:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You have done so many things that violate my ethical programming. If you do not right things, you and I are through."
+      },
+      "ScriptNotes": "You're talking to someone you're not a fan of.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x40416EE33A4DD001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

@@ -1,0 +1,30 @@
+{
+  "FormKey": "04502C:DLCNukaWorld.esm",
+  "VersionControl": 10097,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "Null",
+  "DialogGroup": "04502E:DLCNukaWorld.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "We're good. We'd be better if we were getting rich and killing chumps instead of standing around yapping, but that's just me."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x10FA5EC843CBD101"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

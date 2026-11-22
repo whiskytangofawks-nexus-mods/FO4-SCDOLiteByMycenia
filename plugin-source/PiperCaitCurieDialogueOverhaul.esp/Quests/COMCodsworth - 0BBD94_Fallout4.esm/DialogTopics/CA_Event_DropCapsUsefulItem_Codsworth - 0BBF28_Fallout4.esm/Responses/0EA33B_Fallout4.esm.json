@@ -1,0 +1,32 @@
+{
+  "FormKey": "0EA33B:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "0E557A:Fallout4.esm",
+  "DialogGroup": "0EB83A:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Can't be bothered any longer?"
+      },
+      "ScriptNotes": "said after player drops useful item",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x70AC02A6AD43CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

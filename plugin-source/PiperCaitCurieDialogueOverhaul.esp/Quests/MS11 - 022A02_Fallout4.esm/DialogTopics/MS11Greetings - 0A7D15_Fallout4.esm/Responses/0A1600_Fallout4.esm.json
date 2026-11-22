@@ -1,0 +1,72 @@
+{
+  "FormKey": "0A1600:Fallout4.esm",
+  "VersionControl": 10284,
+  "Version2": 8,
+  "Flags": {
+    "Flags": [
+      "ForceAllChildrenPlayerActivateOnly"
+    ]
+  },
+  "PreviousDialog": "1D5002:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Scanning. Scanning. Accessing pre-war records."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xA021C09AD62CCF01"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "CompareOperator": "NotEqualTo",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStageDone",
+        "Unknown2": 24042,
+        "ParameterOneRecord": "022A02:Fallout4.esm",
+        "ParameterOneNumber": 141826,
+        "ParameterTwoRecord": "000037:Fallout4.esm",
+        "ParameterTwoNumber": 55
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "CompareOperator": "NotEqualTo",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStageDone",
+        "Unknown2": 24042,
+        "ParameterOneRecord": "022A02:Fallout4.esm",
+        "ParameterOneNumber": 141826,
+        "ParameterTwoRecord": "000064:Fallout4.esm",
+        "ParameterTwoNumber": 100
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsAliasRef",
+        "Unknown2": 24042,
+        "ParameterOneRecord": "00001B:Fallout4.esm",
+        "ParameterOneNumber": 27
+      }
+    }
+  ],
+  "StartScene": "091392:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

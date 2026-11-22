@@ -1,0 +1,46 @@
+{
+  "FormKey": "10E2D9:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "10E2D8:Fallout4.esm",
+  "DialogGroup": "10E2CD:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Long live the Brotherhood."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xC07787082F5BCF01"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStageDone",
+        "Unknown2": 24976,
+        "ParameterOneRecord": "0B9F9D:Fallout4.esm",
+        "ParameterOneNumber": 761757,
+        "ParameterTwoRecord": "00000A:Fallout4.esm",
+        "ParameterTwoNumber": 10
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

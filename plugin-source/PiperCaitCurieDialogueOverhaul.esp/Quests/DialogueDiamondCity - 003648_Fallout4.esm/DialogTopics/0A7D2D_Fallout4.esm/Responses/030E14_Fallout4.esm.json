@@ -1,0 +1,33 @@
+{
+  "FormKey": "030E14:Fallout4.esm",
+  "VersionControl": 10284,
+  "Version2": 12,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "ForceAllChildrenPlayerActivateOnly"
+    ]
+  },
+  "PreviousDialog": "030E13:Fallout4.esm",
+  "DialogGroup": "0ECA53:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "InterruptPercentage": 40,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You need this paper. Everything on the Institute the public needs to know."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": ""
+    }
+  ],
+  "StartScene": "017B27:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

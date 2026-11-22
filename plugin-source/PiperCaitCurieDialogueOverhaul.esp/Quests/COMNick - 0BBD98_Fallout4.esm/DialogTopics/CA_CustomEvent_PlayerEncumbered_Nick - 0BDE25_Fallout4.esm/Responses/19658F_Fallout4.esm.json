@@ -1,0 +1,40 @@
+{
+  "FormKey": "19658F:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "19658E:Fallout4.esm",
+  "DialogGroup": "19658D:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "154F0E:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "There still someone alive under all that gear?"
+      },
+      "ScriptNotes": "Player is carrying too much stuff.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xD05AE84ED74ED001"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "IsOverEncumbered",
+        "Unknown2": 24991
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

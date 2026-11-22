@@ -1,0 +1,16 @@
+{
+  "FormKey": "1A301D:Fallout4.esm",
+  "VersionControl": 10090,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "ForceAllChildrenPlayerActivateOnly"
+    ]
+  },
+  "PreviousDialog": "1A301C:Fallout4.esm",
+  "SharedDialog": "0F61CE:Fallout4.esm",
+  "DialogGroup": "1A301A:Fallout4.esm",
+  "StartScene": "1A0D77:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

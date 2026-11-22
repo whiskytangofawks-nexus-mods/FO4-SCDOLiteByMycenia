@@ -1,0 +1,30 @@
+{
+  "FormKey": "04502B:DLCNukaWorld.esm",
+  "VersionControl": 10097,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "04502A:DLCNukaWorld.esm",
+  "DialogGroup": "045027:DLCNukaWorld.esm",
+  "Responses": [
+    {
+      "Emotion": "0C8674:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I seen some guys go soft, but you... It's embarrassing. Get your shit together."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x5027C92C44CBD101"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

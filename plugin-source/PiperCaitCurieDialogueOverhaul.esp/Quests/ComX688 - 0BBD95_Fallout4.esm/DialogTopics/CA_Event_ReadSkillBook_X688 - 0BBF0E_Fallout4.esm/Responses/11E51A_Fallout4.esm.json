@@ -1,0 +1,32 @@
+{
+  "FormKey": "11E51A:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "19B2D6:Fallout4.esm",
+  "DialogGroup": "11E517:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Interesting hobby you've got there."
+      },
+      "ScriptNotes": "Condescending",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x502F9B40E26ECF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

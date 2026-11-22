@@ -1,0 +1,74 @@
+{
+  "FormKey": "15FD8B:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 8,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "15FD86:Fallout4.esm",
+  "DialogGroup": "23D32E:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "17B499:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You see a lot of folks at their worst in my line of work. Hard to not let it get to ya sometimes."
+      },
+      "ScriptNotes": "A bit somber. It's one of the things you hate the most about the job.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xD0D8F20EADC8D301"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 25004,
+        "ParameterOneRecord": "002CEF:Fallout4.esm",
+        "ParameterOneNumber": 11503
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 25004,
+        "ParameterOneRecord": "0397DC:Fallout4.esm",
+        "ParameterOneNumber": 235484
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 25004,
+        "ParameterOneRecord": "0456FA:Fallout4.esm",
+        "ParameterOneNumber": 284410
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 25004,
+        "ParameterOneRecord": "0482C2:Fallout4.esm",
+        "ParameterOneNumber": 295618
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

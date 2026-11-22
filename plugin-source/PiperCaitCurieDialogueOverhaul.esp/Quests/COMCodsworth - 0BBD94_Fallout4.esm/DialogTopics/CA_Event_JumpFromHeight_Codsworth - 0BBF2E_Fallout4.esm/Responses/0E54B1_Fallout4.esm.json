@@ -1,0 +1,32 @@
+{
+  "FormKey": "0E54B1:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "0E54B0:Fallout4.esm",
+  "DialogGroup": "0EB91D:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You did that on purpose?"
+      },
+      "ScriptNotes": "said after player jump down from large height",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x50C33231E842CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

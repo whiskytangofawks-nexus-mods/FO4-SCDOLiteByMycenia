@@ -1,0 +1,32 @@
+{
+  "FormKey": "0E5548:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "0EB4BC:Fallout4.esm",
+  "DialogGroup": "0EB4BC:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Well done. Well done, indeed."
+      },
+      "ScriptNotes": "said after player hacks a computer",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x80EBA4F9E642CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

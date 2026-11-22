@@ -1,0 +1,32 @@
+{
+  "FormKey": "1577CD:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 5,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "1577CC:Fallout4.esm",
+  "DialogGroup": "1577CB:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Not doin' them much good at this point."
+      },
+      "ScriptNotes": "Player is looting a dead body.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x50BDD4AECEC0D301"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

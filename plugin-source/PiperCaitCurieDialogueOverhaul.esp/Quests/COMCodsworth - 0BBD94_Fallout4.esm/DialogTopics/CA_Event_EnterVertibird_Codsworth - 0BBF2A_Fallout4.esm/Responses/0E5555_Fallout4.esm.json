@@ -1,0 +1,32 @@
+{
+  "FormKey": "0E5555:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 5,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "0EBC82:Fallout4.esm",
+  "DialogGroup": "0EBC82:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "We taking this bird for a spin then?"
+      },
+      "ScriptNotes": "player gets into a vertibird",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xB032EBBEE642CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

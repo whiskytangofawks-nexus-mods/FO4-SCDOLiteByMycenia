@@ -1,0 +1,29 @@
+{
+  "FormKey": "01F496:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10096,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "1A2EB5:Fallout4.esm",
+  "DialogGroup": "1A2EB0:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0C8670:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "This is the last time I make the mistake of recruiting a common wastelander."
+      },
+      "ScriptNotes": "Talking to someone you loathe.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xC0679E43EB9CD501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

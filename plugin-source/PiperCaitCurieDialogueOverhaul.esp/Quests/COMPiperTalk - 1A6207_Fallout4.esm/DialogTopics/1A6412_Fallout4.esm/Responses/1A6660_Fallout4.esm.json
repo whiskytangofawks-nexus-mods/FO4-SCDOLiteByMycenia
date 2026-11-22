@@ -1,0 +1,44 @@
+{
+  "FormKey": "1A6660:Fallout4.esm",
+  "VersionControl": 10096,
+  "Version2": 5,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "1A665A:Fallout4.esm",
+  "DialogGroup": "1A6655:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0C8670:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Why? Are you thinking of actually listening for a change? Because I'd love a reason to not just head back home."
+      },
+      "ScriptNotes": "You're talking to someone you're not pleased with.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x3072A2A13E4AD001"
+    },
+    {
+      "Emotion": "0C8670:Fallout4.esm",
+      "ResponseNumber": 2,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You sure haven't been givin' me any."
+      },
+      "ScriptNotes": "You're talking to someone you're not pleased with.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xA0FE5E18D594D301"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

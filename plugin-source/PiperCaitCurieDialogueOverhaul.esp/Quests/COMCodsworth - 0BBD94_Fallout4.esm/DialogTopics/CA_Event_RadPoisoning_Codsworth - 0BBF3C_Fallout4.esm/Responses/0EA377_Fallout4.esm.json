@@ -1,0 +1,30 @@
+{
+  "FormKey": "0EA377:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "084488:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Little worse for wear there."
+      },
+      "ScriptNotes": "said after player is exhibiting signs of radiation poisoning",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x50E0E436B343CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

@@ -1,0 +1,33 @@
+{
+  "FormKey": "02BFD0:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10312,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4",
+      "0x2000"
+    ]
+  },
+  "PreviousDialog": "02BFCE:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "11B6AF:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Well, that solves that problem. At least we didn't let him walk."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xA0ED230FD9DED501"
+    }
+  ],
+  "AudioOutputOverride": "10F216:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

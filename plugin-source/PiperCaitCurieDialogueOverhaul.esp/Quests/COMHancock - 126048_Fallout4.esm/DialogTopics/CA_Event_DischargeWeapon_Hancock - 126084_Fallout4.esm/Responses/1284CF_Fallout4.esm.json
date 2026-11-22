@@ -1,0 +1,32 @@
+{
+  "FormKey": "1284CF:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "1284CE:Fallout4.esm",
+  "DialogGroup": "1284CD:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Careful now. Folks might not take kindly to that around here."
+      },
+      "ScriptNotes": "The player is firing off rounds in a town.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xC06EC43440EECF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

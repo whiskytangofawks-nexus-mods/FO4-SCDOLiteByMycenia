@@ -1,0 +1,46 @@
+{
+  "FormKey": "12CD56:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "12CD55:Fallout4.esm",
+  "DialogGroup": "12CD4D:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Better make your peace."
+      },
+      "ScriptNotes": "Cocky, taunting",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x606E2BD1C980CF01"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "CombatTarget",
+        "Function": "HasKeyword",
+        "Unknown2": 24945,
+        "ParameterOneRecord": "013794:Fallout4.esm",
+        "ParameterOneNumber": 79764
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

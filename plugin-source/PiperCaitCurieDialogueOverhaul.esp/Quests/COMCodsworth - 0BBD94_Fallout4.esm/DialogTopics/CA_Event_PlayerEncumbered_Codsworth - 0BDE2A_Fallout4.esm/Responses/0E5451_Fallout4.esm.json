@@ -1,0 +1,32 @@
+{
+  "FormKey": "0E5451:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 6,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "0E5450:Fallout4.esm",
+  "DialogGroup": "0EB789:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Surely you can put some of that down?"
+      },
+      "ScriptNotes": "said after player takes too much loot and is over encumbered",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x10903664F242CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

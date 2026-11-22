@@ -1,0 +1,32 @@
+{
+  "FormKey": "0EA379:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "0E5565:Fallout4.esm",
+  "DialogGroup": "0EB4BD:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Rubbish."
+      },
+      "ScriptNotes": "said after player loots junk",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x5030E35AAF43CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

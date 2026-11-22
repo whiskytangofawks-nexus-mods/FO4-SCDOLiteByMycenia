@@ -1,0 +1,30 @@
+{
+  "FormKey": "1464BC:Fallout4.esm",
+  "VersionControl": 10073,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "1464BB:Fallout4.esm",
+  "DialogGroup": "1464B2:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0C8670:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You got shite in your ears? I said we're done. Now go away."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xD042C4748D40D001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

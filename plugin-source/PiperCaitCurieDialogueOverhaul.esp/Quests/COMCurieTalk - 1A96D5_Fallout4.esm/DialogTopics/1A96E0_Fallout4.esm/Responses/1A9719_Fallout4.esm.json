@@ -1,0 +1,43 @@
+{
+  "FormKey": "1A9719:Fallout4.esm",
+  "VersionControl": 10096,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "1A9718:Fallout4.esm",
+  "DialogGroup": "1A9716:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0C8670:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Until you start treating the people of the Commonwealth better, you and I are not good."
+      },
+      "ScriptNotes": "You're talking to someone you're not a fan of.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x70AEA8A23A4DD001"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 25570,
+        "ParameterOneRecord": "002CF0:Fallout4.esm",
+        "ParameterOneNumber": 11504
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

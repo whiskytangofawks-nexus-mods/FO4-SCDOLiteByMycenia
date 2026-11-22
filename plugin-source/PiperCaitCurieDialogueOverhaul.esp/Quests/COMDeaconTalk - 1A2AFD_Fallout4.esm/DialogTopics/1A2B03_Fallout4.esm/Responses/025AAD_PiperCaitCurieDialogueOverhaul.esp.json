@@ -1,0 +1,29 @@
+{
+  "FormKey": "025AAD:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10281,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "1A2B12:Fallout4.esm",
+  "DialogGroup": "1A2B0D:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "What do friends do together these days, anyway? Poker? Camp fires? Mani petis?"
+      },
+      "ScriptNotes": "Banter with Deacon's best friend",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x906A25A12CC7D501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

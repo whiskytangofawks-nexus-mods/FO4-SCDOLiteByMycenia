@@ -1,0 +1,33 @@
+{
+  "FormKey": "0D2AE8:Fallout4.esm",
+  "VersionControl": 10090,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ],
+    "ResetHours": 0.9997711
+  },
+  "PreviousDialog": "0D2AE7:Fallout4.esm",
+  "DialogGroup": "0D2AE6:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0C8672:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You don't see those every day."
+      },
+      "ScriptNotes": "impressed",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x9027F663533DCF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

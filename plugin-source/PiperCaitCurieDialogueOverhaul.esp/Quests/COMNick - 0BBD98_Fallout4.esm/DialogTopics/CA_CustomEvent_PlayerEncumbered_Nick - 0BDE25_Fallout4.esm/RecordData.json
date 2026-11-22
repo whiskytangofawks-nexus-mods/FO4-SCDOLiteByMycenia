@@ -1,0 +1,15 @@
+{
+  "FormKey": "0BDE25:Fallout4.esm",
+  "VersionControl": 9925,
+  "EditorID": "CA_CustomEvent_PlayerEncumbered_Nick",
+  "Version2": 2,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "CA_CustomEvent_PlayerEncumbered_Nick"
+  },
+  "Branch": "0BBE59:Fallout4.esm",
+  "Quest": "0BBD98:Fallout4.esm",
+  "Keyword": "0BDE2E:Fallout4.esm",
+  "SubtypeName": "CUST",
+  "Unknown": 424
+}

@@ -1,0 +1,30 @@
+{
+  "FormKey": "1A2E97:Fallout4.esm",
+  "VersionControl": 10096,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "1A2E96:Fallout4.esm",
+  "DialogGroup": "1A2E92:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA847:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You've taught me what being close to someone really means. I'll cherish that forever."
+      },
+      "ScriptNotes": "You're speaking to someone you're desperately in love with.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xB07730D46451D001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

@@ -1,0 +1,15 @@
+{
+  "FormKey": "0E2B0A:Fallout4.esm",
+  "VersionControl": 9925,
+  "EditorID": "COMCodsworthIdles",
+  "Version2": 2,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "COMCodsworthIdles"
+  },
+  "Quest": "0BBD94:Fallout4.esm",
+  "Category": "Misc",
+  "Subtype": "Idle",
+  "SubtypeName": "IDLE",
+  "Unknown": 424
+}

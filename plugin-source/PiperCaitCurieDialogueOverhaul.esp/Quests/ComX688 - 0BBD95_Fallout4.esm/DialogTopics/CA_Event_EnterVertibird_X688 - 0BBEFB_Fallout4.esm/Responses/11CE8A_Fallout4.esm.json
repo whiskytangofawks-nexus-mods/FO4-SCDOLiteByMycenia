@@ -1,0 +1,32 @@
+{
+  "FormKey": "11CE8A:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "11CE8F:Fallout4.esm",
+  "DialogGroup": "11CE8C:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I'm not sure this is a good idea, sir. One raider with an RPG could end us."
+      },
+      "ScriptNotes": "Nervous",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x3018418E306ECF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

@@ -1,0 +1,33 @@
+{
+  "FormKey": "02BFCE:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10312,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4",
+      "0x2000"
+    ]
+  },
+  "PreviousDialog": "02BFCB:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "11B6AF:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Nice work. So, are done here?"
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x203AF7A6D8DED501"
+    }
+  ],
+  "AudioOutputOverride": "10F216:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

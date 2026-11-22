@@ -1,0 +1,32 @@
+{
+  "FormKey": "128498:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "128497:Fallout4.esm",
+  "DialogGroup": "128495:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84C:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Damn. You alright? Anything broken?"
+      },
+      "ScriptNotes": "Player just jumped from a high location.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xA076623A0ABCCF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

@@ -1,0 +1,55 @@
+{
+  "FormKey": "071549:Fallout4.esm",
+  "VersionControl": 10286,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "ForceAllChildrenPlayerActivateOnly"
+    ]
+  },
+  "PreviousDialog": "071548:Fallout4.esm",
+  "DialogGroup": "0ECE65:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "It couldn't wait? *sigh* Fine. What do you need?"
+      },
+      "ScriptNotes": "someone just entered your house looking for you",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xD04314BF4213D001"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInCell",
+        "Unknown2": 24066,
+        "ParameterOneRecord": "001E5F:Fallout4.esm",
+        "ParameterOneNumber": 7775
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "IsTimeSpanAnyNight",
+        "Unknown2": 24066
+      }
+    }
+  ],
+  "StartScene": "05FD39:Fallout4.esm",
+  "ForcedAlias": 0,
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

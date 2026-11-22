@@ -1,0 +1,31 @@
+{
+  "FormKey": "1D5012:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "1D5011:Fallout4.esm",
+  "DialogGroup": "1D500F:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Is this sort of... dining... common now?"
+      },
+      "ScriptNotes": "Mild curiosity - no distaste",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xC00CF4600273D001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

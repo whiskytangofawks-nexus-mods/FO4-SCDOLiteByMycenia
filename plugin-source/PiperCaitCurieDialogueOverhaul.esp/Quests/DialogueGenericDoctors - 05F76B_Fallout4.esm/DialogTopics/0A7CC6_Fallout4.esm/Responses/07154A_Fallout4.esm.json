@@ -1,0 +1,45 @@
+{
+  "FormKey": "07154A:Fallout4.esm",
+  "VersionControl": 10286,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "ForceAllChildrenPlayerActivateOnly"
+    ],
+    "ResetHours": 8.0
+  },
+  "PreviousDialog": "17D11E:Fallout4.esm",
+  "DialogGroup": "0ECE65:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "This better be an emergency."
+      },
+      "ScriptNotes": "someone is bothering you while you aren't at work",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xF0DC20724213D001"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "IsTimeSpanAnyNight",
+        "Unknown2": 24066
+      }
+    }
+  ],
+  "StartScene": "05FD39:Fallout4.esm",
+  "ForcedAlias": 0,
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

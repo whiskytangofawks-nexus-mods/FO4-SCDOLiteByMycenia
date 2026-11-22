@@ -1,0 +1,14 @@
+{
+  "FormKey": "0BDE26:Fallout4.esm",
+  "VersionControl": 10278,
+  "EditorID": "CA_CustomEvent_PlayerEncumbered_MacCready",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "CA_CustomEvent_PlayerEncumbered_MacCready"
+  },
+  "Branch": "0BBD9D:Fallout4.esm",
+  "Quest": "0BBD9C:Fallout4.esm",
+  "Keyword": "0BDE2E:Fallout4.esm",
+  "SubtypeName": "CUST",
+  "Unknown": 424
+}

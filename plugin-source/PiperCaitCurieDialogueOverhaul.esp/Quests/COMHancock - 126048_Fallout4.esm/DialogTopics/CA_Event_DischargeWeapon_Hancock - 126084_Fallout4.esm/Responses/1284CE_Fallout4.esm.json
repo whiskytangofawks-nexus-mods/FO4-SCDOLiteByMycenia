@@ -1,0 +1,32 @@
+{
+  "FormKey": "1284CE:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 5,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "1284CD:Fallout4.esm",
+  "DialogGroup": "1284CD:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Hey. How about you save it for the folks that deserve it?"
+      },
+      "ScriptNotes": "The player is firing off rounds in a town.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x6043722B40EECF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

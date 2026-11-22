@@ -1,0 +1,51 @@
+{
+  "FormKey": "10D6D6:Fallout4.esm",
+  "MajorRecordFlagsRaw": 64,
+  "VersionControl": 10076,
+  "EditorID": "COMDanseCommonwealthIdles",
+  "Version2": 4,
+  "Fallout4MajorRecordFlags": [
+    "0x40"
+  ],
+  "Flags": {
+    "Flags": [
+      "Random",
+      "ChildInfosDontInheritResetData"
+    ],
+    "ResetHours": 11.999817
+  },
+  "PreviousDialog": "10D6D5:Fallout4.esm",
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInFaction",
+        "ParameterOneRecord": "0A1B85:Fallout4.esm",
+        "ParameterOneNumber": 662405
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "IsInInterior"
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetQuestRunning",
+        "ParameterOneRecord": "0B9F9D:Fallout4.esm",
+        "ParameterOneNumber": 761757
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "0",
+  "MajorFlags": [
+    "InfoGroup"
+  ]
+}

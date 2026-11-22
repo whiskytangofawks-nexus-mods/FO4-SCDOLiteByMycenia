@@ -1,0 +1,29 @@
+{
+  "FormKey": "025AAE:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10281,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "025AAD:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "1A2B0D:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Did I have you going about being a synth? You'd be amazed at how many people fall for that."
+      },
+      "ScriptNotes": "Banter with Deacon's best friend",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xE0F9F5E12CC7D501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

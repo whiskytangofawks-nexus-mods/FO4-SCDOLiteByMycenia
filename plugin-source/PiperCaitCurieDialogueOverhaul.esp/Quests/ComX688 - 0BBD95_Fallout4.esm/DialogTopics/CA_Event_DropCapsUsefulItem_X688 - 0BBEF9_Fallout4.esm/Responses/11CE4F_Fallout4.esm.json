@@ -1,0 +1,32 @@
+{
+  "FormKey": "11CE4F:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "11CE4E:Fallout4.esm",
+  "DialogGroup": "11CE4D:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Well that's a waste."
+      },
+      "ScriptNotes": "Surprise, disapproval",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x4081506C2E6ECF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

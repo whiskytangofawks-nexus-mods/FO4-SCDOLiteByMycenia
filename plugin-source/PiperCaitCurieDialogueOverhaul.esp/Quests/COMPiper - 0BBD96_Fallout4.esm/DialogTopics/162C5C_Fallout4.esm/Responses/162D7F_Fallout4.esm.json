@@ -1,0 +1,34 @@
+{
+  "FormKey": "162D7F:Fallout4.esm",
+  "VersionControl": 10074,
+  "Version2": 6,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x2000"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "162D7E:Fallout4.esm",
+  "DialogGroup": "162D78:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA849:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "And good riddance."
+      },
+      "ScriptNotes": "Just wrapped up combat.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x70E72E88B1E1CF01"
+    }
+  ],
+  "AudioOutputOverride": "10F216:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

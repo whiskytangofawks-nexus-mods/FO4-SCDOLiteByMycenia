@@ -1,0 +1,29 @@
+{
+  "FormKey": "01EBFE:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10096,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "01EBFD:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "1A664D:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA847:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Sure don't make 'em like they used to. Talking about you, Blue."
+      },
+      "ScriptNotes": "You're talking to the person you love.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xE097044BBA9CD501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

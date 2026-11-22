@@ -1,0 +1,32 @@
+{
+  "FormKey": "128435:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "128434:Fallout4.esm",
+  "DialogGroup": "128433:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "154F0E:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Hey, does that play \"Red Menace?\" Love that damn game."
+      },
+      "ScriptNotes": "Honestly enthused. Player just hacked a computer terminal.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x600955EB09BCCF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

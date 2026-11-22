@@ -1,0 +1,29 @@
+{
+  "FormKey": "020E7B:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10097,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "020E7A:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "045027:DLCNukaWorld.esm",
+  "Responses": [
+    {
+      "Emotion": "0C8674:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You're a friggin' disgrace, you know that?"
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x8099E8C8A19DD501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

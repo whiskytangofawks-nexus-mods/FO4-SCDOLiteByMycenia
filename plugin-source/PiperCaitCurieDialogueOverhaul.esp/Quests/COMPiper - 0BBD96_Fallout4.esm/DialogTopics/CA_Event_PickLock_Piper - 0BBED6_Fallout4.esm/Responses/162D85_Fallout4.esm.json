@@ -1,0 +1,32 @@
+{
+  "FormKey": "162D85:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "162D84:Fallout4.esm",
+  "DialogGroup": "162D83:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You sure know your way around a bobby pin."
+      },
+      "ScriptNotes": "Impressed. Player just picked a lock.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x9011411E29C3CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

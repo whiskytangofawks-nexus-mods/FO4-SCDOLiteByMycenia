@@ -1,0 +1,32 @@
+{
+  "FormKey": "157730:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "15772F:Fallout4.esm",
+  "DialogGroup": "15772E:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0C8670:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Can't keep the engine running if you give it the wrong fuels."
+      },
+      "ScriptNotes": "Player is taking drugs.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x10C9368632BBCF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

@@ -1,0 +1,32 @@
+{
+  "FormKey": "11CE43:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "11CE42:Fallout4.esm",
+  "DialogGroup": "11CE41:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I do not want to know what you pulled out of there."
+      },
+      "ScriptNotes": "Disapproving",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xA0B09457386ECF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

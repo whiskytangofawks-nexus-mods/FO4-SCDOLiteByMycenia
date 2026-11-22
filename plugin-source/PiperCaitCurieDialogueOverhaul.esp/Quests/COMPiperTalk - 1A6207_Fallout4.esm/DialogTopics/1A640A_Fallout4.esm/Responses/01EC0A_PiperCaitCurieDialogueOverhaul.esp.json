@@ -1,0 +1,29 @@
+{
+  "FormKey": "01EC0A:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10096,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "01EC09:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "1A6471:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84A:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I always wondered how people could let things get so bad in your time. Well, now I know."
+      },
+      "ScriptNotes": "You're talking to someone you can't stand.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xA0830542BC9CD501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

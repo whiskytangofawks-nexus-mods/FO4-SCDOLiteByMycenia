@@ -1,0 +1,32 @@
+{
+  "FormKey": "157821:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "157820:Fallout4.esm",
+  "DialogGroup": "157817:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "They won't underestimate us again."
+      },
+      "ScriptNotes": "Player and Nick just survived combat.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xF0E0E89E682CD401"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

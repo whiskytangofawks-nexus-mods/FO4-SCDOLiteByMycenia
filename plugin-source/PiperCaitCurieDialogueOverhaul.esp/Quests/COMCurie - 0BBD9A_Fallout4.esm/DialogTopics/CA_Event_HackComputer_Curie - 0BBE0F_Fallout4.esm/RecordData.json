@@ -1,0 +1,15 @@
+{
+  "FormKey": "0BBE0F:Fallout4.esm",
+  "VersionControl": 9925,
+  "EditorID": "CA_Event_HackComputer_Curie",
+  "Version2": 2,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "CA_Event_HackComputer_Curie"
+  },
+  "Branch": "0BBDFB:Fallout4.esm",
+  "Quest": "0BBD9A:Fallout4.esm",
+  "Keyword": "0A1B56:Fallout4.esm",
+  "SubtypeName": "CUST",
+  "Unknown": 424
+}

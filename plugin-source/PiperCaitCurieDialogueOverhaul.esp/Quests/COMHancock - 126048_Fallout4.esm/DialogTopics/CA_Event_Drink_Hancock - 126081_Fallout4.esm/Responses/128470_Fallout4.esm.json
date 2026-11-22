@@ -1,0 +1,32 @@
+{
+  "FormKey": "128470:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "12846F:Fallout4.esm",
+  "DialogGroup": "12846D:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Could scrub the skin off a synth with that stuff."
+      },
+      "ScriptNotes": "Player just had a drink of alcohol.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xE043549109BCCF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

@@ -1,0 +1,32 @@
+{
+  "FormKey": "162CCD:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "162CCC:Fallout4.esm",
+  "DialogGroup": "162CCB:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Oh, what I wouldn't give for a camera right now."
+      },
+      "ScriptNotes": "Player is walking around without clothes.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xE00A59E32AC3CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

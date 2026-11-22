@@ -1,0 +1,32 @@
+{
+  "FormKey": "11CE3F:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "11CE3E:Fallout4.esm",
+  "DialogGroup": "11CE3C:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Must be hard to keep you out of anywhere."
+      },
+      "ScriptNotes": "Impressed",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x303B3EFCB06ECF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

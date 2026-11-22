@@ -1,0 +1,29 @@
+{
+  "FormKey": "025AAA:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10281,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "1A2B1D:Fallout4.esm",
+  "DialogGroup": "1A2B18:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "The open road isn't as bad with a buddy."
+      },
+      "ScriptNotes": "You're talking to a good friend.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x7015CF352CC7D501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

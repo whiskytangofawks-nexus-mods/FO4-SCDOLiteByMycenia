@@ -1,0 +1,15 @@
+{
+  "FormKey": "0BBED3:Fallout4.esm",
+  "VersionControl": 9925,
+  "EditorID": "CA_Event_ModArmor_Piper",
+  "Version2": 2,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "CA_Event_ModArmor_Piper"
+  },
+  "Branch": "0BBEB7:Fallout4.esm",
+  "Quest": "0BBD96:Fallout4.esm",
+  "Keyword": "0A1B5B:Fallout4.esm",
+  "SubtypeName": "CUST",
+  "Unknown": 424
+}

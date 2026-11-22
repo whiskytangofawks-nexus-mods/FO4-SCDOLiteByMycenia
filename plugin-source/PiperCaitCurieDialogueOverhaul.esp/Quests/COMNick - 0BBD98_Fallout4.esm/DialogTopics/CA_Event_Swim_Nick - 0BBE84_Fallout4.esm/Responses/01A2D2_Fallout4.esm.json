@@ -1,0 +1,32 @@
+{
+  "FormKey": "01A2D2:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "15779D:Fallout4.esm",
+  "DialogGroup": "15779A:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Huh. Seems I forgot my trunks."
+      },
+      "ScriptNotes": "Nick goes swimming.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xD07AE5D6F233D001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

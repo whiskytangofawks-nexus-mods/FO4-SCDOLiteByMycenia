@@ -1,0 +1,14 @@
+{
+  "FormKey": "1214FE:Fallout4.esm",
+  "VersionControl": 10079,
+  "Flags": {
+    "Flags": [
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "11F767:Fallout4.esm",
+  "SharedDialog": "11F7AE:Fallout4.esm",
+  "DialogGroup": "1214FD:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

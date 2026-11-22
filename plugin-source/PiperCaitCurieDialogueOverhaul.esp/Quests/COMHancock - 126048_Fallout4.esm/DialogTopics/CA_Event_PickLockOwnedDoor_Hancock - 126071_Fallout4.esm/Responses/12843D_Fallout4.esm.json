@@ -1,0 +1,32 @@
+{
+  "FormKey": "12843D:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 5,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "12843C:Fallout4.esm",
+  "DialogGroup": "12843B:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I'm gonna guess there was a reason that was locked."
+      },
+      "ScriptNotes": "Player just picked a lock.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x1066AD22154BD001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

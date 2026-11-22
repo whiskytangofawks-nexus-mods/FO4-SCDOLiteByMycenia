@@ -1,0 +1,29 @@
+{
+  "FormKey": "020E73:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10097,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "020E6F:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "04501D:DLCNukaWorld.esm",
+  "Responses": [
+    {
+      "Emotion": "18E865:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You make one hell of an Overboss."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xE0D636EDA09DD501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

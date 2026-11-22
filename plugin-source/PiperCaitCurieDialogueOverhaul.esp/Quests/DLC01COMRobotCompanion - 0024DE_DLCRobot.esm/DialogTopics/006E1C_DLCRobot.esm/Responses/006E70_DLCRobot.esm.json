@@ -1,0 +1,31 @@
+{
+  "FormKey": "006E70:DLCRobot.esm",
+  "VersionControl": 10278,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "006E6F:DLCRobot.esm",
+  "DialogGroup": "006E6B:DLCRobot.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Hostility mode activated!"
+      },
+      "ScriptNotes": "Robot voice",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x609E7858F2A3D401"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

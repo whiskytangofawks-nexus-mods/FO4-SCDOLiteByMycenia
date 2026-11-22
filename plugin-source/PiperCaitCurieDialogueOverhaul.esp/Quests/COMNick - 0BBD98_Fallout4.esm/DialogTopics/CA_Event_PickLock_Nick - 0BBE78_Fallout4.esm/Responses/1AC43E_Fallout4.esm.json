@@ -1,0 +1,32 @@
+{
+  "FormKey": "1AC43E:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "1577B4:Fallout4.esm",
+  "DialogGroup": "1577B1:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "18E865:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "There we are."
+      },
+      "ScriptNotes": "Watching the player pick a lock.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xB011BCC4B553D001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

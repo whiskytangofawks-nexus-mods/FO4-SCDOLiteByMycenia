@@ -1,0 +1,30 @@
+{
+  "FormKey": "1A64D3:Fallout4.esm",
+  "VersionControl": 10096,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "1A64D2:Fallout4.esm",
+  "DialogGroup": "1A64AD:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA847:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Well, unless you've got some objections you're not raising, I'd say we're about as good as good can be."
+      },
+      "ScriptNotes": "You're talking to your best friend. ",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x7051C39EA947D001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

@@ -1,0 +1,32 @@
+{
+  "FormKey": "1AC42C:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "162D87:Fallout4.esm",
+  "DialogGroup": "162D83:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Can't keep you out."
+      },
+      "ScriptNotes": "Impressed. Player just picked a lock.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x40A0CCACB253D001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

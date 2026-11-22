@@ -1,0 +1,63 @@
+{
+  "FormKey": "0F5C89:Fallout4.esm",
+  "MajorRecordFlagsRaw": 64,
+  "VersionControl": 10090,
+  "EditorID": "COMPrestonCARomanceIdles",
+  "Version2": 8,
+  "Fallout4MajorRecordFlags": [
+    "0x40"
+  ],
+  "Flags": {
+    "Flags": [
+      "Random",
+      "ChildInfosDontInheritResetData",
+      "DoNotDoAllBeforeRepeating"
+    ]
+  },
+  "PreviousDialog": "0F8D2A:Fallout4.esm",
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "IsInDialogueWithPlayer"
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionGlobal",
+      "ComparisonValue": "04B1C4:Fallout4.esm",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetValue",
+        "ParameterOneRecord": "0A1B81:Fallout4.esm",
+        "ParameterOneNumber": 662401
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInFaction",
+        "ParameterOneRecord": "023C01:Fallout4.esm",
+        "ParameterOneNumber": 146433
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetValue",
+        "ParameterOneRecord": "148DF6:Fallout4.esm",
+        "ParameterOneNumber": 1347062
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "0",
+  "MajorFlags": [
+    "InfoGroup"
+  ]
+}

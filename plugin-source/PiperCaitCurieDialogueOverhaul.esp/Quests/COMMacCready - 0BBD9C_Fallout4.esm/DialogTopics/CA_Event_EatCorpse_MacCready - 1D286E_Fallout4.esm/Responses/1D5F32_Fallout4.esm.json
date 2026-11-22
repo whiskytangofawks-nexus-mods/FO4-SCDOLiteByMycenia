@@ -1,0 +1,30 @@
+{
+  "FormKey": "1D5F32:Fallout4.esm",
+  "VersionControl": 10078,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "1D5F31:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0C8674:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Yeah, sure... go ahead, tuck in. Don't mind me."
+      },
+      "ScriptNotes": "player is eating a corpse, you think that's gross... no matter how many times you've seen him do that - sarcastic (play with this line)",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x7047EA09C373D001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

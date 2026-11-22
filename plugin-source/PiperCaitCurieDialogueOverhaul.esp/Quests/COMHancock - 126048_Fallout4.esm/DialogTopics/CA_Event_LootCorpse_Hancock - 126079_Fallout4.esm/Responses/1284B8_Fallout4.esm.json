@@ -1,0 +1,32 @@
+{
+  "FormKey": "1284B8:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "1284B7:Fallout4.esm",
+  "DialogGroup": "1284B4:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Ripe for the taking."
+      },
+      "ScriptNotes": "Player just looted a corpse.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xA0B62F80182DD001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

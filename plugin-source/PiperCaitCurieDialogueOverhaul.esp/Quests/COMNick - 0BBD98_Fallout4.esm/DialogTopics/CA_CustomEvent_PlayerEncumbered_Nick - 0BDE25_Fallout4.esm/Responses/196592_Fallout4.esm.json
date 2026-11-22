@@ -1,0 +1,40 @@
+{
+  "FormKey": "196592:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "196591:Fallout4.esm",
+  "DialogGroup": "19658D:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Should probably leave something behind."
+      },
+      "ScriptNotes": "Player is carrying too much stuff.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xC0A3E746D94ED001"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "IsOverEncumbered",
+        "Unknown2": 24991
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

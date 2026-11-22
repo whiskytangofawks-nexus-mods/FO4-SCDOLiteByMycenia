@@ -1,0 +1,65 @@
+{
+  "FormKey": "162EEF:Fallout4.esm",
+  "VersionControl": 10074,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "162EEE:Fallout4.esm",
+  "DialogGroup": "162EE9:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84C:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Oh no! This rain is gonna ruin my notes."
+      },
+      "ScriptNotes": "Upset and in the rain.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x901131446DA1D301"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInFaction",
+        "Unknown2": 24955,
+        "ParameterOneRecord": "0A1B85:Fallout4.esm",
+        "ParameterOneNumber": 662405
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInWorldspace",
+        "Unknown2": 24955,
+        "ParameterOneRecord": "00003C:Fallout4.esm",
+        "ParameterOneNumber": 60
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "IsRaining",
+        "Unknown2": 24955
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

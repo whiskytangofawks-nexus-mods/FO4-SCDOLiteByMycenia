@@ -1,0 +1,32 @@
+{
+  "FormKey": "15789B:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "15789A:Fallout4.esm",
+  "DialogGroup": "157898:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "154F0E:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Hey, you, uh... uh, forget something?"
+      },
+      "ScriptNotes": "Player is walking around without clothing.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x60F8E9CCDCC0D301"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

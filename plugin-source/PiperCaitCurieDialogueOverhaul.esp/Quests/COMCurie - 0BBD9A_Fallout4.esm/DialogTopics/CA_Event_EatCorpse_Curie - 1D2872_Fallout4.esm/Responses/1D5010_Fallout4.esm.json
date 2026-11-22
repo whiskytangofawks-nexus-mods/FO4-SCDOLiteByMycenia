@@ -1,0 +1,31 @@
+{
+  "FormKey": "1D5010:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "1D500F:Fallout4.esm",
+  "DialogGroup": "1D500F:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Eating like this. Most unsanitary."
+      },
+      "ScriptNotes": "Tsk tsk in tone",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x20E472500273D001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

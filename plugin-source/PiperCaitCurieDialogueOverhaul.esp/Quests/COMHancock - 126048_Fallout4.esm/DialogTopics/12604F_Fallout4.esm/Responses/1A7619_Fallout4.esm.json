@@ -1,0 +1,32 @@
+{
+  "FormKey": "1A7619:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "1A7618:Fallout4.esm",
+  "DialogGroup": "1A7615:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Shame. There were some lookers in that group."
+      },
+      "ScriptNotes": "Defeated an enemy in combat. Not happy about having to kill another Ghoul.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x00B66A3D9BE9CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

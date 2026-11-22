@@ -1,0 +1,15 @@
+{
+  "FormKey": "0C31B5:Fallout4.esm",
+  "VersionControl": 9925,
+  "EditorID": "CA_Event_ReadSkillBook_Preston",
+  "Version2": 2,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "CA_Event_ReadSkillBook_Preston"
+  },
+  "Branch": "0792C9:Fallout4.esm",
+  "Quest": "07925B:Fallout4.esm",
+  "Keyword": "0A1B6E:Fallout4.esm",
+  "SubtypeName": "CUST",
+  "Unknown": 424
+}

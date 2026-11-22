@@ -1,0 +1,32 @@
+{
+  "FormKey": "12842E:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "12842D:Fallout4.esm",
+  "DialogGroup": "12842B:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Woah. How much did you take? "
+      },
+      "ScriptNotes": "Genuinely concerned. Player has gotten addicted to chems.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x5099AAFD08BCCF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

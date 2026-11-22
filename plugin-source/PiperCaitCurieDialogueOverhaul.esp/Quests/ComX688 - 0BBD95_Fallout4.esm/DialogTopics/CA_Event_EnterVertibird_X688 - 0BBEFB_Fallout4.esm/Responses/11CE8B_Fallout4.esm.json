@@ -1,0 +1,32 @@
+{
+  "FormKey": "11CE8B:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "11CE8C:Fallout4.esm",
+  "DialogGroup": "11CE8C:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I'd feel better about getting on board if the Institute had made this thing."
+      },
+      "ScriptNotes": "Nervous",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x2083B9EC306ECF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

@@ -1,0 +1,857 @@
+{
+  "FormKey": "007482:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10074,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x2000"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "007457:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "0064C0:PiperCaitCurieDialogueOverhaul.esp",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "What a fascinating place."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xD0C48CD9198CD501"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "CompareOperator": "GreaterThanOrEqualTo",
+      "ComparisonValue": 500.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStage",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "16454E:Fallout4.esm",
+        "ParameterOneNumber": 1459534
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "IsInInterior",
+        "Unknown2": 4360
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "1B3495:Fallout4.esm",
+        "ParameterOneNumber": 1782933
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "0475FB:Fallout4.esm",
+        "ParameterOneNumber": 292347
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "0807EA:Fallout4.esm",
+        "ParameterOneNumber": 526314
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "0252EC:Fallout4.esm",
+        "ParameterOneNumber": 152300
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "0254B8:Fallout4.esm",
+        "ParameterOneNumber": 152760
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "04E4D7:Fallout4.esm",
+        "ParameterOneNumber": 320727
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "0317EA:Fallout4.esm",
+        "ParameterOneNumber": 202730
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "1ED782:Fallout4.esm",
+        "ParameterOneNumber": 2021250
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "1ED784:Fallout4.esm",
+        "ParameterOneNumber": 2021252
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "1ED785:Fallout4.esm",
+        "ParameterOneNumber": 2021253
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "03A508:Fallout4.esm",
+        "ParameterOneNumber": 238856
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "024F8D:Fallout4.esm",
+        "ParameterOneNumber": 151437
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "048DE6:Fallout4.esm",
+        "ParameterOneNumber": 298470
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "090848:Fallout4.esm",
+        "ParameterOneNumber": 591944
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "227B13:Fallout4.esm",
+        "ParameterOneNumber": 2259731
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "2263B9:Fallout4.esm",
+        "ParameterOneNumber": 2253753
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "19D3FA:Fallout4.esm",
+        "ParameterOneNumber": 1692666
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "0233C3:Fallout4.esm",
+        "ParameterOneNumber": 144323
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "024FA5:Fallout4.esm",
+        "ParameterOneNumber": 151461
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "03AC8A:Fallout4.esm",
+        "ParameterOneNumber": 240778
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "042B33:Fallout4.esm",
+        "ParameterOneNumber": 273203
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "03D7E4:Fallout4.esm",
+        "ParameterOneNumber": 251876
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "05885F:Fallout4.esm",
+        "ParameterOneNumber": 362591
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "036010:Fallout4.esm",
+        "ParameterOneNumber": 221200
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "1B8C56:Fallout4.esm",
+        "ParameterOneNumber": 1805398
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "039D8F:Fallout4.esm",
+        "ParameterOneNumber": 236943
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "048D92:Fallout4.esm",
+        "ParameterOneNumber": 298386
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "03E0CC:Fallout4.esm",
+        "ParameterOneNumber": 254156
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "1B3F3B:Fallout4.esm",
+        "ParameterOneNumber": 1785659
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "024FA7:Fallout4.esm",
+        "ParameterOneNumber": 151463
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "045610:Fallout4.esm",
+        "ParameterOneNumber": 284176
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "053D9B:Fallout4.esm",
+        "ParameterOneNumber": 343451
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "07D930:Fallout4.esm",
+        "ParameterOneNumber": 514352
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "04AE47:Fallout4.esm",
+        "ParameterOneNumber": 306759
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "0461A8:Fallout4.esm",
+        "ParameterOneNumber": 287144
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "0533A8:Fallout4.esm",
+        "ParameterOneNumber": 340904
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "042B44:Fallout4.esm",
+        "ParameterOneNumber": 273220
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "04B2C2:Fallout4.esm",
+        "ParameterOneNumber": 307906
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "062507:Fallout4.esm",
+        "ParameterOneNumber": 402695
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "042193:Fallout4.esm",
+        "ParameterOneNumber": 270739
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "0453CF:Fallout4.esm",
+        "ParameterOneNumber": 283599
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "141982:Fallout4.esm",
+        "ParameterOneNumber": 1317250
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "03C0FC:Fallout4.esm",
+        "ParameterOneNumber": 246012
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "225DD5:Fallout4.esm",
+        "ParameterOneNumber": 2252245
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "032192:Fallout4.esm",
+        "ParameterOneNumber": 205202
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "03F2BC:Fallout4.esm",
+        "ParameterOneNumber": 258748
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "05C523:Fallout4.esm",
+        "ParameterOneNumber": 378147
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "05FF5E:Fallout4.esm",
+        "ParameterOneNumber": 393054
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "0482CB:Fallout4.esm",
+        "ParameterOneNumber": 295627
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 4360,
+        "ParameterOneRecord": "05A118:Fallout4.esm",
+        "ParameterOneNumber": 368920
+      }
+    }
+  ],
+  "AudioOutputOverride": "10F216:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

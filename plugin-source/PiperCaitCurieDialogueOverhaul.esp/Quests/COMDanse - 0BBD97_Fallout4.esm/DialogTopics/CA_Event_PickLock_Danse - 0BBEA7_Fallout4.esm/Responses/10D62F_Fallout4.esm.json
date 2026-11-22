@@ -1,0 +1,32 @@
+{
+  "FormKey": "10D62F:Fallout4.esm",
+  "VersionControl": 10076,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "245C84:Fallout4.esm",
+  "DialogGroup": "245C84:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Well, that's a skill they don't teach in boot camp."
+      },
+      "ScriptNotes": "a bit tongue-in-cheek",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x506834C98C5ACF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

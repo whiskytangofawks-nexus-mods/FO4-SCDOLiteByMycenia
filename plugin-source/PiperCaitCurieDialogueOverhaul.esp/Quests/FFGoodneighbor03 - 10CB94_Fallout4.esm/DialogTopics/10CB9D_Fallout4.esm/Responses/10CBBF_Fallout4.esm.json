@@ -1,0 +1,83 @@
+{
+  "FormKey": "10CBBF:Fallout4.esm",
+  "VersionControl": 10284,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "ForceAllChildrenPlayerActivateOnly"
+    ]
+  },
+  "PreviousDialog": "10CBBE:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0C866F:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Hey, did you ever make it to HalluciGen? Find anything for me?"
+      },
+      "ScriptNotes": "you hired the player to find chemicals from HalluciGen",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x30DF052ADD89D001"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStageDone",
+        "Unknown2": 25238,
+        "ParameterOneRecord": "10CB94:Fallout4.esm",
+        "ParameterOneNumber": 1100692,
+        "ParameterTwoRecord": "000064:Fallout4.esm",
+        "ParameterTwoNumber": 100
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "CompareOperator": "GreaterThanOrEqualTo",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetItemCount",
+        "Unknown2": 25238,
+        "ParameterOneRecord": "0E69AF:Fallout4.esm",
+        "ParameterOneNumber": 944559
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStageDone",
+        "Unknown2": 25238,
+        "ParameterOneRecord": "10CB94:Fallout4.esm",
+        "ParameterOneNumber": 1100692,
+        "ParameterTwoRecord": "00000A:Fallout4.esm",
+        "ParameterTwoNumber": 10
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsID",
+        "Unknown2": 25238,
+        "ParameterOneRecord": "0226D9:Fallout4.esm",
+        "ParameterOneNumber": 141017
+      }
+    }
+  ],
+  "StartScene": "10CBDA:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

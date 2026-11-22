@@ -1,0 +1,15 @@
+{
+  "FormKey": "000BF1:DLCRobot.esm",
+  "VersionControl": 8290,
+  "EditorID": "DLC01COMRIdles",
+  "Version2": 2,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "DLC01COMRIdles"
+  },
+  "Quest": "0024DE:DLCRobot.esm",
+  "Category": "Misc",
+  "Subtype": "Idle",
+  "SubtypeName": "IDLE",
+  "Unknown": 424
+}

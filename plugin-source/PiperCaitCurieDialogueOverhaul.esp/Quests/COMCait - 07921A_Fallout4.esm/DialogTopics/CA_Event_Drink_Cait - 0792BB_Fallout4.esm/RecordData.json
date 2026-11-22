@@ -1,0 +1,15 @@
+{
+  "FormKey": "0792BB:Fallout4.esm",
+  "VersionControl": 9925,
+  "EditorID": "CA_Event_Drink_Cait",
+  "Version2": 4,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "CA_Drink_Topic"
+  },
+  "Branch": "0792C8:Fallout4.esm",
+  "Quest": "07921A:Fallout4.esm",
+  "Keyword": "0A1B51:Fallout4.esm",
+  "SubtypeName": "CUST",
+  "Unknown": 424
+}

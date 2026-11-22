@@ -1,0 +1,32 @@
+{
+  "FormKey": "162CE3:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "162CE2:Fallout4.esm",
+  "DialogGroup": "162CE2:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Not a bad look for you."
+      },
+      "ScriptNotes": "Player just modified armor.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xC020BB5128C3CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

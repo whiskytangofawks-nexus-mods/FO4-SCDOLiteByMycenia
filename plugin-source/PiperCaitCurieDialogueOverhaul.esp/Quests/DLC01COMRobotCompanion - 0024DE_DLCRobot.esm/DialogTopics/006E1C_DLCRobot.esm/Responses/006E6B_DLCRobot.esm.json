@@ -1,0 +1,33 @@
+{
+  "FormKey": "006E6B:DLCRobot.esm",
+  "MajorRecordFlagsRaw": 64,
+  "VersionControl": 10278,
+  "Version2": 1,
+  "Fallout4MajorRecordFlags": [
+    "0x40"
+  ],
+  "Flags": {
+    "Flags": [
+      "ChildInfosDontInheritResetData",
+      "ForceAllChildrenRandom"
+    ],
+    "ResetHours": 0.9997711
+  },
+  "PreviousDialog": "Null",
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetValue",
+        "ParameterOneRecord": "0077DB:DLCRobot.esm",
+        "ParameterOneNumber": 16807899
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "0",
+  "MajorFlags": [
+    "InfoGroup"
+  ]
+}

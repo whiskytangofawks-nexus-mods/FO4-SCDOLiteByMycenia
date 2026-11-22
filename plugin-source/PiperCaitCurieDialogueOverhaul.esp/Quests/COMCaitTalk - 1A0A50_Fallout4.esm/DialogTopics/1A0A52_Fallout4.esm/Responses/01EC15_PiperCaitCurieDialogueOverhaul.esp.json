@@ -1,0 +1,29 @@
+{
+  "FormKey": "01EC15:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10096,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "01EC12:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "1A0A6D:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84F:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Never bein' lonely again is all I've ever wished for. Thank you."
+      },
+      "ScriptNotes": "You're speaking to someone you're desperately in love with.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xE01A3E4DBF9CD501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

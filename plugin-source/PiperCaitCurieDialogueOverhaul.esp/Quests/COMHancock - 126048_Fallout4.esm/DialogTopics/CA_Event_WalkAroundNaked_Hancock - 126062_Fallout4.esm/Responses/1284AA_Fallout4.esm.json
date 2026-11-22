@@ -1,0 +1,32 @@
+{
+  "FormKey": "1284AA:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "1284A9:Fallout4.esm",
+  "DialogGroup": "1284A8:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "That's a good look for you."
+      },
+      "ScriptNotes": "Player is walking around without clothes on. Jokingly curious.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xC0CFBD2F5EE9CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

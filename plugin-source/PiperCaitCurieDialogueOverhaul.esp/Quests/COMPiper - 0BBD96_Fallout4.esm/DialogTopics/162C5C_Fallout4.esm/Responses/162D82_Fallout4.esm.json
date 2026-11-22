@@ -1,0 +1,32 @@
+{
+  "FormKey": "162D82:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "162D81:Fallout4.esm",
+  "DialogGroup": "162D78:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "154F0E:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Wish it hadn't come to that."
+      },
+      "ScriptNotes": "Just defeated a group of enemies with the player.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xA092911E15C3CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

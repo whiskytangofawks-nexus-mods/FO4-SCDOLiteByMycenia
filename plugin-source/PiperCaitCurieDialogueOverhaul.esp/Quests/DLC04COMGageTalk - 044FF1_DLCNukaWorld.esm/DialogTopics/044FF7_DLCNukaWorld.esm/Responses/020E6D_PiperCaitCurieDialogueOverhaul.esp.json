@@ -1,0 +1,29 @@
+{
+  "FormKey": "020E6D:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10097,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "045014:DLCNukaWorld.esm",
+  "DialogGroup": "045013:DLCNukaWorld.esm",
+  "Responses": [
+    {
+      "Emotion": "112004:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Anyone ever tell you your ass looks great in that Vault Suit?"
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x70B02040A09DD501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

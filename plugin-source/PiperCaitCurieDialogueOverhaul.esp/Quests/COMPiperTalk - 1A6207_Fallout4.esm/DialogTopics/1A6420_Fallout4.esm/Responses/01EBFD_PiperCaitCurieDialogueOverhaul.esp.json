@@ -1,0 +1,29 @@
+{
+  "FormKey": "01EBFD:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10096,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "01EBFC:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "1A664D:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA847:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Finally have someone to call my own."
+      },
+      "ScriptNotes": "You're talking to the person you love.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x40B0F928BA9CD501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

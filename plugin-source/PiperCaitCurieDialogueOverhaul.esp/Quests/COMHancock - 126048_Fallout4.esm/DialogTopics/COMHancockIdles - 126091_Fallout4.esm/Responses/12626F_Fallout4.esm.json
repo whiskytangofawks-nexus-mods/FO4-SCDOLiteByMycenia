@@ -1,0 +1,32 @@
+{
+  "FormKey": "12626F:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 11,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "12626B:Fallout4.esm",
+  "DialogGroup": "23D32F:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0C866F:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "So, you got a ride of choice? I'm usually a Mentats ghoul, myself. Makes me feel intellectual."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x809833E409E5D401"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

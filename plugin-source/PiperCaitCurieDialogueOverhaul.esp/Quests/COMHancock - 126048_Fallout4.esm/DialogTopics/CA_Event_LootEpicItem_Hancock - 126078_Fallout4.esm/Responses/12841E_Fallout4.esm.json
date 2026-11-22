@@ -1,0 +1,32 @@
+{
+  "FormKey": "12841E:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "12841D:Fallout4.esm",
+  "DialogGroup": "12841B:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Didn't think there were any of those left..."
+      },
+      "ScriptNotes": "Stunned.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xD03D544A9E7ACF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

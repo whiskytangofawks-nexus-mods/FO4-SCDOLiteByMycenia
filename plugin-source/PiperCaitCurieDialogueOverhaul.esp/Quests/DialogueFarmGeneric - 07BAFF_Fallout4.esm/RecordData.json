@@ -1,0 +1,82 @@
+{
+  "FormKey": "07BAFF:Fallout4.esm",
+  "VersionControl": 8393,
+  "EditorID": "DialogueFarmGeneric",
+  "Version2": 6,
+  "Data": {
+    "Flags": [
+      "StartGameEnabled",
+      "StartsEnabled",
+      "RunOnce"
+    ],
+    "Priority": 20,
+    "Unused": 92
+  },
+  "DialogConditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInFaction",
+        "ParameterOneRecord": "155251:Fallout4.esm",
+        "ParameterOneNumber": 1397329
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "IsInInterior"
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInFaction",
+        "ParameterOneRecord": "06B4D4:Fallout4.esm",
+        "ParameterOneNumber": 439508
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInFaction",
+        "ParameterOneRecord": "03F229:Fallout4.esm",
+        "ParameterOneNumber": 258601
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInFaction",
+        "ParameterOneRecord": "03F228:Fallout4.esm",
+        "ParameterOneNumber": 258600
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInFaction",
+        "ParameterOneRecord": "03F227:Fallout4.esm",
+        "ParameterOneNumber": 258599
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInFaction",
+        "ParameterOneRecord": "03F22A:Fallout4.esm",
+        "ParameterOneNumber": 258602
+      }
+    }
+  ],
+  "UnusedConditions": [],
+  "Aliases": [],
+  "Unknown": 424
+}

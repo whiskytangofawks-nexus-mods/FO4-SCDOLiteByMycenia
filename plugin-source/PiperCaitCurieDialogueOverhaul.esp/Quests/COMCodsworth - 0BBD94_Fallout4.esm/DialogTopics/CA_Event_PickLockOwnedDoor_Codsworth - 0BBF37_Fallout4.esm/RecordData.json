@@ -1,0 +1,15 @@
+{
+  "FormKey": "0BBF37:Fallout4.esm",
+  "VersionControl": 9925,
+  "EditorID": "CA_Event_PickLockOwnedDoor_Codsworth",
+  "Version2": 2,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "CA_Event_PickLockOwnedDoor_Codsworth"
+  },
+  "Branch": "0BBF17:Fallout4.esm",
+  "Quest": "0BBD94:Fallout4.esm",
+  "Keyword": "0A1B58:Fallout4.esm",
+  "SubtypeName": "CUST",
+  "Unknown": 424
+}

@@ -1,0 +1,32 @@
+{
+  "FormKey": "11B9A1:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "11B9A0:Fallout4.esm",
+  "DialogGroup": "11B99D:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Should get in some more target practice."
+      },
+      "ScriptNotes": "Rhetorical",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x1029A57BC36BCF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

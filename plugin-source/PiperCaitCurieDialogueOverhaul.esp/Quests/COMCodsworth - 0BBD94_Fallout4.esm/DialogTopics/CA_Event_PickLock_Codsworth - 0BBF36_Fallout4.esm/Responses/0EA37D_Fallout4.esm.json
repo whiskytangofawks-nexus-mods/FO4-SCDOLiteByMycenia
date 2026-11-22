@@ -1,0 +1,32 @@
+{
+  "FormKey": "0EA37D:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "08442D:Fallout4.esm",
+  "DialogGroup": "0EB75A:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Clever."
+      },
+      "ScriptNotes": "(concerned - but it might be locked by enemy combatant, so it's not necessarily a moral issue) said after the player picks a lock",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xF0B6ADA8A743CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

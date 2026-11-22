@@ -1,0 +1,32 @@
+{
+  "FormKey": "1AC42A:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "1577E4:Fallout4.esm",
+  "DialogGroup": "1577E1:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Your Pip-Boy doesn't sound pleased. What say we get out of here?"
+      },
+      "ScriptNotes": "Player and Nick are moving through a radiated location.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x90D91893D6C0D301"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

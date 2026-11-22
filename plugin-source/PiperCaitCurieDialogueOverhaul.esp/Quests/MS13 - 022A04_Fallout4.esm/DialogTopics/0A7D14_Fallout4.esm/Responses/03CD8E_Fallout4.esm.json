@@ -1,0 +1,106 @@
+{
+  "FormKey": "03CD8E:Fallout4.esm",
+  "VersionControl": 10284,
+  "Version2": 9,
+  "Flags": {
+    "Flags": [
+      "ForceAllChildrenPlayerActivateOnly"
+    ]
+  },
+  "PreviousDialog": "03CD8D:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "111073:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I still need to ask you somethin'."
+      },
+      "ScriptNotes": "tentatively",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xB02FE3F7DABCD301"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsID",
+        "Unknown2": 24059,
+        "ParameterOneRecord": "002F14:Fallout4.esm",
+        "ParameterOneNumber": 12052
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStageDone",
+        "Unknown2": 24059,
+        "ParameterOneRecord": "022A04:Fallout4.esm",
+        "ParameterOneNumber": 141828,
+        "ParameterTwoRecord": "000014:Fallout4.esm",
+        "ParameterTwoNumber": 20
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStageDone",
+        "Unknown2": 24059,
+        "ParameterOneRecord": "022A04:Fallout4.esm",
+        "ParameterOneNumber": 141828,
+        "ParameterTwoRecord": "000064:Fallout4.esm",
+        "ParameterTwoNumber": 100
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStageDone",
+        "Unknown2": 24059,
+        "ParameterOneRecord": "022A04:Fallout4.esm",
+        "ParameterOneNumber": 141828,
+        "ParameterTwoRecord": "000096:Fallout4.esm",
+        "ParameterTwoNumber": 150
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStageDone",
+        "Unknown2": 24059,
+        "ParameterOneRecord": "022A04:Fallout4.esm",
+        "ParameterOneNumber": 141828,
+        "ParameterTwoRecord": "0000C8:Fallout4.esm",
+        "ParameterTwoNumber": 200
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStageDone",
+        "Unknown2": 24059,
+        "ParameterOneRecord": "022A04:Fallout4.esm",
+        "ParameterOneNumber": 141828,
+        "ParameterTwoRecord": "0000FA:Fallout4.esm",
+        "ParameterTwoNumber": 250
+      }
+    }
+  ],
+  "StartScene": "03CDA5:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

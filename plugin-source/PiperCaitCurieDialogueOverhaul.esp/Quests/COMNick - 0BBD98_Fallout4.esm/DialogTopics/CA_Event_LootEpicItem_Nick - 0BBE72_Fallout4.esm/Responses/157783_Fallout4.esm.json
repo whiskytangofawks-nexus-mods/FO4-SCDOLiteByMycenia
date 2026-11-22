@@ -1,0 +1,32 @@
+{
+  "FormKey": "157783:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "157782:Fallout4.esm",
+  "DialogGroup": "157782:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Could spend a lifetime tryin' to track one of those down..."
+      },
+      "ScriptNotes": "Looking at something of exceeding rarity.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xF09C018ECFC0D301"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

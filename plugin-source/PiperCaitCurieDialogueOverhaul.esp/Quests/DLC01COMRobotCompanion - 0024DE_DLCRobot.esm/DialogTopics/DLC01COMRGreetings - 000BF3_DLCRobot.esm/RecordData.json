@@ -1,0 +1,15 @@
+{
+  "FormKey": "000BF3:DLCRobot.esm",
+  "VersionControl": 8290,
+  "EditorID": "DLC01COMRGreetings",
+  "Version2": 4,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "DLC01COMRGreetings"
+  },
+  "Quest": "0024DE:DLCRobot.esm",
+  "Category": "Misc",
+  "Subtype": "Greeting",
+  "SubtypeName": "GREE",
+  "Unknown": 424
+}

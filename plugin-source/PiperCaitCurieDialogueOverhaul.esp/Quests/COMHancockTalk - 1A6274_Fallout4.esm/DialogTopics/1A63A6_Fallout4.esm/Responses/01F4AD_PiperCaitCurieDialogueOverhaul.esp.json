@@ -1,0 +1,29 @@
+{
+  "FormKey": "01F4AD:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10096,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "01F4AC:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "1A650E:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "18E865:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You scrap like you were born for it."
+      },
+      "ScriptNotes": "You're talking to your best friend.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x500148BCEF9CD501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

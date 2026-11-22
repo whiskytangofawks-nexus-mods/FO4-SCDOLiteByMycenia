@@ -1,0 +1,15 @@
+{
+  "FormKey": "0BBE49:Fallout4.esm",
+  "VersionControl": 9925,
+  "EditorID": "CA_Event_PickLock_Strong",
+  "Version2": 2,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "CA_Event_PickLock_Strong"
+  },
+  "Branch": "0BBE2A:Fallout4.esm",
+  "Quest": "0BBD99:Fallout4.esm",
+  "Keyword": "0A1B57:Fallout4.esm",
+  "SubtypeName": "CUST",
+  "Unknown": 424
+}

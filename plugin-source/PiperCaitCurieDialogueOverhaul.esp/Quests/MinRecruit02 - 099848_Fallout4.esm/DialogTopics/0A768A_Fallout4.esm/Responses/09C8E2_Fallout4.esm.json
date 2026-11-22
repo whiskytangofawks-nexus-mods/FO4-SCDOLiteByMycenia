@@ -1,0 +1,55 @@
+{
+  "FormKey": "09C8E2:Fallout4.esm",
+  "VersionControl": 10284,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "ForceAllChildrenPlayerActivateOnly"
+    ]
+  },
+  "PreviousDialog": "09C8E1:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "111073:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You're going to help me now, right?"
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": ""
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsAliasRef",
+        "Unknown2": 24699,
+        "ParameterOneRecord": "000026:Fallout4.esm",
+        "ParameterOneNumber": 38
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStageDone",
+        "Unknown2": 24699,
+        "ParameterOneRecord": "099848:Fallout4.esm",
+        "ParameterOneNumber": 628808,
+        "ParameterTwoRecord": "0000C8:Fallout4.esm",
+        "ParameterTwoNumber": 200
+      }
+    }
+  ],
+  "StartScene": "09C8E9:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

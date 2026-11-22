@@ -1,0 +1,32 @@
+{
+  "FormKey": "157731:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "157730:Fallout4.esm",
+  "DialogGroup": "15772E:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0C8670:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Using that garbage is a quick way to end up in the hospital. Or the morgue."
+      },
+      "ScriptNotes": "Player is taking drugs.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xF0C995830609D001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

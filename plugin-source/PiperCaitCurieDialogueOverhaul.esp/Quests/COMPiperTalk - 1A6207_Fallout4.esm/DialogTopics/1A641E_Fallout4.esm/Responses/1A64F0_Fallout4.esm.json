@@ -1,0 +1,30 @@
+{
+  "FormKey": "1A64F0:Fallout4.esm",
+  "VersionControl": 10096,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "1A64EF:Fallout4.esm",
+  "DialogGroup": "1A64EB:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0C866F:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Not a lot of complaints at the moment. And you can ask around, that is a rare occurrence."
+      },
+      "ScriptNotes": "Talking to a good friend.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xE00C86B03D4AD001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

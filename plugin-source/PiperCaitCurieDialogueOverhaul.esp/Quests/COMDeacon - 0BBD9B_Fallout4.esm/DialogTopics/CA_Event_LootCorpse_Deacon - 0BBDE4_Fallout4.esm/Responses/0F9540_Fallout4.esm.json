@@ -1,0 +1,66 @@
+{
+  "FormKey": "0F9540:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "0F953F:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You might want to wipe off the blood on anything you find there."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x3051527DEC37CF01"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Target",
+        "Function": "HasKeyword",
+        "Unknown2": 44349,
+        "ParameterOneRecord": "02CB73:Fallout4.esm",
+        "ParameterOneNumber": 183155
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Target",
+        "Function": "HasKeyword",
+        "Unknown2": 44349,
+        "ParameterOneRecord": "10C3CE:Fallout4.esm",
+        "ParameterOneNumber": 1098702
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Target",
+        "Function": "HasKeyword",
+        "Unknown2": 44349,
+        "ParameterOneRecord": "0B2BF3:Fallout4.esm",
+        "ParameterOneNumber": 732147
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

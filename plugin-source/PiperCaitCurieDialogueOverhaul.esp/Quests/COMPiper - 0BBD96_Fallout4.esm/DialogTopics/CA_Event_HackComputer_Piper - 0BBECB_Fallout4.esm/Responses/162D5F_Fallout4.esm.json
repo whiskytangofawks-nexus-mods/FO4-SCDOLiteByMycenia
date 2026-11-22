@@ -1,0 +1,32 @@
+{
+  "FormKey": "162D5F:Fallout4.esm",
+  "VersionControl": 10094,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "162D5E:Fallout4.esm",
+  "DialogGroup": "162D5E:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Made quick work of that."
+      },
+      "ScriptNotes": "Impressed.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xE0E09F1A27C3CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

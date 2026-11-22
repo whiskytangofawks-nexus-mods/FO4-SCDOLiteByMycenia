@@ -1,0 +1,32 @@
+{
+  "FormKey": "1284B6:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "1284B5:Fallout4.esm",
+  "DialogGroup": "1284B4:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Take whatever you can. I'll keep watch."
+      },
+      "ScriptNotes": "Player just looted a corpse.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x007BDB5B5BE9CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

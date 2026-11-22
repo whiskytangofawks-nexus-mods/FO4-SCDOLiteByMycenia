@@ -1,0 +1,32 @@
+{
+  "FormKey": "0EA340:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "0E5344:Fallout4.esm",
+  "DialogGroup": "0EB8F7:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "We certain that's a good idea?"
+      },
+      "ScriptNotes": "player is shooting his gun in public",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x20E2F504AD43CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

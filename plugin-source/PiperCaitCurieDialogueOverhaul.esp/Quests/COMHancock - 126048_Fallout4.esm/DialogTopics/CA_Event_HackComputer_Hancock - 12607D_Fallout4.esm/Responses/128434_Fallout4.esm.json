@@ -1,0 +1,32 @@
+{
+  "FormKey": "128434:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 6,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "128433:Fallout4.esm",
+  "DialogGroup": "128433:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Guess they should've picked a better password."
+      },
+      "ScriptNotes": "Player just hacked a computer terminal.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x90A84C554649D001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

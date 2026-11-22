@@ -1,0 +1,58 @@
+{
+  "FormKey": "020A27:Fallout4.esm",
+  "VersionControl": 10284,
+  "Version2": 11,
+  "Flags": {
+    "Flags": [
+      "0x4",
+      "ForceAllChildrenPlayerActivateOnly"
+    ]
+  },
+  "PreviousDialog": "10C90D:Fallout4.esm",
+  "DialogGroup": "10C90D:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0C866F:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Ah, man, someone new! You need some Jet, man. Homebrewed. Reasonable prices."
+      },
+      "ScriptNotes": "Player walks into the hotel where you brew and sell chems",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x102744D7DD89D001"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStageDone",
+        "Unknown2": 24232,
+        "ParameterOneRecord": "10CB94:Fallout4.esm",
+        "ParameterOneNumber": 1100692,
+        "ParameterTwoRecord": "00000A:Fallout4.esm",
+        "ParameterTwoNumber": 10
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsID",
+        "Unknown2": 24232,
+        "ParameterOneRecord": "0226D9:Fallout4.esm",
+        "ParameterOneNumber": 141017
+      }
+    }
+  ],
+  "StartScene": "075EC1:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

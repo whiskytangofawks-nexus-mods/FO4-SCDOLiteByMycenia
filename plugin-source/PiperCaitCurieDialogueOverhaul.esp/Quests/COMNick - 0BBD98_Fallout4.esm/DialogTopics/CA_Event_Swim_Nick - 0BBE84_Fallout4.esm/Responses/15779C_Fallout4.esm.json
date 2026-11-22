@@ -1,0 +1,32 @@
+{
+  "FormKey": "15779C:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 5,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "15779A:Fallout4.esm",
+  "DialogGroup": "15779A:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "154F0E:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Not another way around, huh?"
+      },
+      "ScriptNotes": "Nick goes swimming.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x3028A56D48EECF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

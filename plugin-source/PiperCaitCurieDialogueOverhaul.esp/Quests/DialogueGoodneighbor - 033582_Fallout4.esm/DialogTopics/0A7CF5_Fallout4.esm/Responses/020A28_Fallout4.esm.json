@@ -1,0 +1,33 @@
+{
+  "FormKey": "020A28:Fallout4.esm",
+  "VersionControl": 10284,
+  "Version2": 8,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "ForceAllChildrenPlayerActivateOnly"
+    ]
+  },
+  "PreviousDialog": "10CBD8:Fallout4.esm",
+  "DialogGroup": "10C90D:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA847:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I am... so... happy to see you again. I got all kinds of candy, if you're interested."
+      },
+      "ScriptNotes": "player walks up to you",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x90E47EF0DD89D001"
+    }
+  ],
+  "StartScene": "075EC1:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

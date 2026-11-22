@@ -1,0 +1,31 @@
+{
+  "FormKey": "0A73E6:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "1D5F35:Fallout4.esm",
+  "DialogGroup": "1D5F35:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I think you're overdoin' it with the chems. May wanna take it easy."
+      },
+      "ScriptNotes": "a little pissed at Player - he got you off drugs, now he's taking them",
+      "Edits": "",
+      "AlternateLipText": ""
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

@@ -1,0 +1,15 @@
+{
+  "FormKey": "0BBDEC:Fallout4.esm",
+  "VersionControl": 9925,
+  "EditorID": "CA_Event_PickLockOwnedDoor_Deacon",
+  "Version2": 2,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "CA_Event_PickLockOwnedDoor_Deacon"
+  },
+  "Branch": "0BBDCC:Fallout4.esm",
+  "Quest": "0BBD9B:Fallout4.esm",
+  "Keyword": "0A1B58:Fallout4.esm",
+  "SubtypeName": "CUST",
+  "Unknown": 424
+}

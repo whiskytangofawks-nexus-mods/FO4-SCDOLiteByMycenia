@@ -1,0 +1,32 @@
+{
+  "FormKey": "128463:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "128462:Fallout4.esm",
+  "DialogGroup": "128461:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Guns and Bullets. Only mag for me."
+      },
+      "ScriptNotes": "Player is reading a book.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x208167115DE9CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

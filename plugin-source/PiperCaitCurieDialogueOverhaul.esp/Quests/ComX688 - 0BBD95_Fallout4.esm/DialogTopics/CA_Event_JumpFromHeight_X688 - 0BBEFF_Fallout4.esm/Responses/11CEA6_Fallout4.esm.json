@@ -1,0 +1,32 @@
+{
+  "FormKey": "11CEA6:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "11CEA5:Fallout4.esm",
+  "DialogGroup": "11CEA3:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Why the hell would you do a thing like that?"
+      },
+      "ScriptNotes": "Surprised, alarmed",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x0065A80E366ECF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

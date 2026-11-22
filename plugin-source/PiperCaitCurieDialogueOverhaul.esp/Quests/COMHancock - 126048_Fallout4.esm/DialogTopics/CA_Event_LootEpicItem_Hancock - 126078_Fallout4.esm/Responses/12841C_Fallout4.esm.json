@@ -1,0 +1,32 @@
+{
+  "FormKey": "12841C:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 5,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "12841B:Fallout4.esm",
+  "DialogGroup": "12841B:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "18E865:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Hello. You know if you don't want that, I'll sure as hell take it."
+      },
+      "ScriptNotes": "The player just collected an extremely valuable item.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x10FDBD55AF2BD001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

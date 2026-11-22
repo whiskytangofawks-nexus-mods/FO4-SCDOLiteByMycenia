@@ -1,0 +1,33 @@
+{
+  "FormKey": "001743:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10079,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x2000"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "001734:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "162D78:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You can't stop the press. Oh, but they try. "
+      },
+      "ScriptNotes": "Just defeated a group of enemies with the player.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x4056DFFBC889D501"
+    }
+  ],
+  "AudioOutputOverride": "10F216:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

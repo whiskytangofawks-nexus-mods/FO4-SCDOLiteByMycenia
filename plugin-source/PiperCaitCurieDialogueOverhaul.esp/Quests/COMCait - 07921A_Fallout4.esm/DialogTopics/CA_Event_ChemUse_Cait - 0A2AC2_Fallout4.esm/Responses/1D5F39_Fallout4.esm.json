@@ -1,0 +1,31 @@
+{
+  "FormKey": "1D5F39:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "1D5F38:Fallout4.esm",
+  "DialogGroup": "1D5F3B:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84A:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I can't believe you're usin' that junk right in me face, you hypocrite."
+      },
+      "ScriptNotes": "a little pissed at Player - he got you off drugs, now he's taking them",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xC0BBA4DFBE73D001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

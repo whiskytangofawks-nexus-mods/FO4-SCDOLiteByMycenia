@@ -1,0 +1,33 @@
+{
+  "FormKey": "0EA369:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4",
+      "ChildInfosDontInheritResetData"
+    ]
+  },
+  "PreviousDialog": "0844D3:Fallout4.esm",
+  "DialogGroup": "0EB758:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I dare say, you're leaving little to the imagination."
+      },
+      "ScriptNotes": "said while player is walking around naked",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x50ED0D09AB43CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

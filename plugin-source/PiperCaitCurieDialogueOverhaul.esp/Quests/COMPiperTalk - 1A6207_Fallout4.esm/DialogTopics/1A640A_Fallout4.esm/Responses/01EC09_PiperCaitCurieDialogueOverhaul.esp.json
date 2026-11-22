@@ -1,0 +1,29 @@
+{
+  "FormKey": "01EC09:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10096,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "01EC08:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "1A6471:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84A:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Blue, please. I'm trying real hard to not yell at you right now."
+      },
+      "ScriptNotes": "You're talking to someone you can't stand.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xE030D223BC9CD501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

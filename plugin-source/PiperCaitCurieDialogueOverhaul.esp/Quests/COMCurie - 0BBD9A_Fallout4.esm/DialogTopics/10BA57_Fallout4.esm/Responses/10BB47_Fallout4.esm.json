@@ -1,0 +1,33 @@
+{
+  "FormKey": "10BB47:Fallout4.esm",
+  "VersionControl": 10074,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "0x2000"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "10BB46:Fallout4.esm",
+  "DialogGroup": "10BB42:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "A violent tendencies greatly decreases your life expectancy."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x60D648C6F557CF01"
+    }
+  ],
+  "AudioOutputOverride": "10F216:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

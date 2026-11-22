@@ -1,0 +1,44 @@
+{
+  "FormKey": "1A6654:Fallout4.esm",
+  "VersionControl": 10096,
+  "Version2": 5,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "1A6653:Fallout4.esm",
+  "DialogGroup": "1A664D:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA847:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Someone sounds a little nervous. Well, you've got nothing to worry about. This is the happiest I've been in a long time. I'm out here with you."
+      },
+      "ScriptNotes": "You're talking to the person you love.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x50F768B4D194D301"
+    },
+    {
+      "Emotion": "0FA847:Fallout4.esm",
+      "ResponseNumber": 2,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "What else could I need?"
+      },
+      "ScriptNotes": "You're talking to the person you love.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x50D5BDC6A547D001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

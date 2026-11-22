@@ -1,0 +1,31 @@
+{
+  "FormKey": "11F7CE:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "11F7CD:Fallout4.esm",
+  "DialogGroup": "11F7C9:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Bah! Power armor."
+      },
+      "ScriptNotes": "Disdain",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xD0C4AB276570CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

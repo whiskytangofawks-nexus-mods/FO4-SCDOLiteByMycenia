@@ -1,0 +1,29 @@
+{
+  "FormKey": "020E71:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10097,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "020E70:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "045013:DLCNukaWorld.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA847:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You know, you'll always be the Overboss of my hear.... ha ha ha! Oh man, I couldn't do it. Couldn't keep a straight face."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x70ECF3ADA09DD501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

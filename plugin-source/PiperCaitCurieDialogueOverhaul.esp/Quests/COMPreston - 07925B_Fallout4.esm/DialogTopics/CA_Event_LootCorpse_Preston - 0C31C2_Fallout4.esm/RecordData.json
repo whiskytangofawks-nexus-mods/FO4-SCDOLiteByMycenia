@@ -1,0 +1,15 @@
+{
+  "FormKey": "0C31C2:Fallout4.esm",
+  "VersionControl": 9925,
+  "EditorID": "CA_Event_LootCorpse_Preston",
+  "Version2": 2,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "CA_Event_LootCorpse_Preston"
+  },
+  "Branch": "0792C9:Fallout4.esm",
+  "Quest": "07925B:Fallout4.esm",
+  "Keyword": "0A1B64:Fallout4.esm",
+  "SubtypeName": "CUST",
+  "Unknown": 424
+}

@@ -1,0 +1,33 @@
+{
+  "FormKey": "10BB48:Fallout4.esm",
+  "VersionControl": 10074,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "0x2000"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "10BB47:Fallout4.esm",
+  "DialogGroup": "10BB42:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Caution. I am equipped with defensive capabilities."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xD07156D5F557CF01"
+    }
+  ],
+  "AudioOutputOverride": "10F216:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

@@ -1,0 +1,41 @@
+{
+  "FormKey": "17E767:Fallout4.esm",
+  "MajorRecordFlagsRaw": 64,
+  "VersionControl": 10094,
+  "Fallout4MajorRecordFlags": [
+    "0x40"
+  ],
+  "Flags": {
+    "Flags": [
+      "ChildInfosDontInheritResetData"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "Null",
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStageDone",
+        "ParameterOneRecord": "0456E8:Fallout4.esm",
+        "ParameterOneNumber": 284392,
+        "ParameterTwoRecord": "000064:Fallout4.esm",
+        "ParameterTwoNumber": 100
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "IsOverEncumbered"
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "0",
+  "MajorFlags": [
+    "InfoGroup"
+  ]
+}

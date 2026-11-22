@@ -1,0 +1,32 @@
+{
+  "FormKey": "162CBC:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "162CBB:Fallout4.esm",
+  "DialogGroup": "162CB9:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You sure know how to take self-defense to the next level."
+      },
+      "ScriptNotes": "Player just modified a weapon.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x907BD6A128C3CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

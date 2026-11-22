@@ -1,0 +1,21 @@
+{
+  "FormKey": "162D43:Fallout4.esm",
+  "MajorRecordFlagsRaw": 64,
+  "VersionControl": 10071,
+  "Fallout4MajorRecordFlags": [
+    "0x40"
+  ],
+  "Flags": {
+    "Flags": [
+      "ChildInfosDontInheritResetData",
+      "ForceAllChildrenRandom"
+    ],
+    "ResetHours": 0.9997711
+  },
+  "PreviousDialog": "Null",
+  "StartScenePhase": "",
+  "SubtitlePriority": "0",
+  "MajorFlags": [
+    "InfoGroup"
+  ]
+}

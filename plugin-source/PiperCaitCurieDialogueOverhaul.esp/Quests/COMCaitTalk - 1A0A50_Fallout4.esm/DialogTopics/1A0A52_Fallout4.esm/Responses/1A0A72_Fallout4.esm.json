@@ -1,0 +1,30 @@
+{
+  "FormKey": "1A0A72:Fallout4.esm",
+  "VersionControl": 10096,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "1A0A71:Fallout4.esm",
+  "DialogGroup": "1A0A6D:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "112004:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I'm havin' some pretty naughty thoughts about you right now, so I'd say we're doin' pretty damn good."
+      },
+      "ScriptNotes": "You're speaking to someone you're desperately in love with.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x901C51479D50D001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

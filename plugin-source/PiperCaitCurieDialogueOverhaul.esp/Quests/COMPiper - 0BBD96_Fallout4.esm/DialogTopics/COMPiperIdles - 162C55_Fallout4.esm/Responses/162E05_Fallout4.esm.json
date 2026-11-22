@@ -1,0 +1,52 @@
+{
+  "FormKey": "162E05:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 10,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "165A2F:Fallout4.esm",
+  "DialogGroup": "162E04:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "What's the angle here..."
+      },
+      "ScriptNotes": "To herself. Thinking about trying to make a story out of the current situation.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x502B62AA74E1CF01"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 24952,
+        "ParameterOneRecord": "002CEF:Fallout4.esm",
+        "ParameterOneNumber": 11503
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "IsInDialogueWithPlayer",
+        "Unknown2": 24952
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

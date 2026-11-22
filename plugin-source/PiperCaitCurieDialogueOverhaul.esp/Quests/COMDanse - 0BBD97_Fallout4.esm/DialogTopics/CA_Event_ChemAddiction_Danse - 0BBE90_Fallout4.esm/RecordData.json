@@ -1,0 +1,15 @@
+{
+  "FormKey": "0BBE90:Fallout4.esm",
+  "VersionControl": 9925,
+  "EditorID": "CA_Event_ChemAddiction_Danse",
+  "Version2": 2,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "CA_Event_ChemAddiction_Danse"
+  },
+  "Branch": "0BBE88:Fallout4.esm",
+  "Quest": "0BBD97:Fallout4.esm",
+  "Keyword": "0A1B53:Fallout4.esm",
+  "SubtypeName": "CUST",
+  "Unknown": 424
+}

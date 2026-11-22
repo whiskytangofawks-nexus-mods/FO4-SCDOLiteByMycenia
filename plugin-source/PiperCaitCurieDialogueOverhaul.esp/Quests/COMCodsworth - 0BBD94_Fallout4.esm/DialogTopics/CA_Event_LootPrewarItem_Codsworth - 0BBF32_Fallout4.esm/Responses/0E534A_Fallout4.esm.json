@@ -1,0 +1,33 @@
+{
+  "FormKey": "0E534A:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 5,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4",
+      "ChildInfosDontInheritResetData"
+    ]
+  },
+  "PreviousDialog": "0E5349:Fallout4.esm",
+  "DialogGroup": "0EB842:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Taking a trip down memory lane with that?"
+      },
+      "ScriptNotes": "said after player loots a pre-war object",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x501F8394EC42CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

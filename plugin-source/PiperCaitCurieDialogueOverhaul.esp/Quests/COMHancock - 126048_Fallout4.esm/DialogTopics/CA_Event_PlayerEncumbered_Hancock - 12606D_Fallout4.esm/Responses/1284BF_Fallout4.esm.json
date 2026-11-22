@@ -1,0 +1,32 @@
+{
+  "FormKey": "1284BF:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "1284BE:Fallout4.esm",
+  "DialogGroup": "1284BE:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "There are faster ways to cripple yourself than trying to lug all that."
+      },
+      "ScriptNotes": "Player is carrying too much weight.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x30BA14CB5CE9CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

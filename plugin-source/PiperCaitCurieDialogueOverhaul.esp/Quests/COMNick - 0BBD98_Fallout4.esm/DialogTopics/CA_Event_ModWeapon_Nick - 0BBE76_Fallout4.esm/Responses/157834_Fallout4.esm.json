@@ -1,0 +1,32 @@
+{
+  "FormKey": "157834:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "157833:Fallout4.esm",
+  "DialogGroup": "157831:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Hey, remind me to stay on your good side."
+      },
+      "ScriptNotes": "Player just made a weapon.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x30BDB9C8D1C0D301"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

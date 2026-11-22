@@ -1,0 +1,15 @@
+{
+  "FormKey": "12606D:Fallout4.esm",
+  "VersionControl": 9925,
+  "EditorID": "CA_Event_PlayerEncumbered_Hancock",
+  "Version2": 2,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "CA_Event_PlayerEncumbered_Hancock"
+  },
+  "Branch": "12627F:Fallout4.esm",
+  "Quest": "126048:Fallout4.esm",
+  "Keyword": "0BDE2E:Fallout4.esm",
+  "SubtypeName": "CUST",
+  "Unknown": 424
+}

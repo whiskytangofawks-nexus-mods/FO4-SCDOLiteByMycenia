@@ -1,0 +1,44 @@
+{
+  "FormKey": "1A9715:Fallout4.esm",
+  "VersionControl": 10096,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "1A9714:Fallout4.esm",
+  "DialogGroup": "1A9710:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA847:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I thought the greatest challenge to advancing science would be the limitations of the human brain."
+      },
+      "ScriptNotes": "You're speaking to someone you're desperately in love with.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xE086A8CF384DD001"
+    },
+    {
+      "Emotion": "None",
+      "ResponseNumber": 2,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "But it is instead you. So deliciously distracting."
+      },
+      "ScriptNotes": "Flirty",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xF05D1ADB384DD001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

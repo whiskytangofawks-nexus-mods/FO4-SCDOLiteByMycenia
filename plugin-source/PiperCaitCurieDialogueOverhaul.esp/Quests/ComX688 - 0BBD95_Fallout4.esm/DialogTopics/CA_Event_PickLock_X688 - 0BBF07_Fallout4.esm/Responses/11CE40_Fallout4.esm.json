@@ -1,0 +1,32 @@
+{
+  "FormKey": "11CE40:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "11CE3F:Fallout4.esm",
+  "DialogGroup": "11CE3C:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "is there anything you can't do?"
+      },
+      "ScriptNotes": "Impressed",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xE073A722B16ECF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

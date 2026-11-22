@@ -1,0 +1,32 @@
+{
+  "FormKey": "12B8DC:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "12B8DB:Fallout4.esm",
+  "DialogGroup": "12B8DB:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You should have given up."
+      },
+      "ScriptNotes": "Taunting",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xE02E31A4947ECF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

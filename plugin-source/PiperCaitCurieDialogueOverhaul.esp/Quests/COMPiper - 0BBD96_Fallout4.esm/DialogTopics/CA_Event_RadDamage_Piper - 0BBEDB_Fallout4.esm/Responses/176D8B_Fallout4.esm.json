@@ -1,0 +1,32 @@
+{
+  "FormKey": "176D8B:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "162C86:Fallout4.esm",
+  "DialogGroup": "162C83:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Sooner we get out of this radiation, the better."
+      },
+      "ScriptNotes": "Taking radiation damage.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x003C61456149D001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

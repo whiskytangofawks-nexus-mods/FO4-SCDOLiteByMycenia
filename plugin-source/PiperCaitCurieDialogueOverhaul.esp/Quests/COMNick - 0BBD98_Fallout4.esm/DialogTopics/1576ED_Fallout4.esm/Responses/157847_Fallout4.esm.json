@@ -1,0 +1,23 @@
+{
+  "FormKey": "157847:Fallout4.esm",
+  "MajorRecordFlagsRaw": 64,
+  "VersionControl": 10077,
+  "Version2": 1,
+  "Fallout4MajorRecordFlags": [
+    "0x40"
+  ],
+  "Flags": {
+    "Flags": [
+      "Random",
+      "ChildInfosDontInheritResetData",
+      "ForceAllChildrenRandom"
+    ],
+    "ResetHours": 0.9997711
+  },
+  "PreviousDialog": "013454:PiperCaitCurieDialogueOverhaul.esp",
+  "StartScenePhase": "",
+  "SubtitlePriority": "0",
+  "MajorFlags": [
+    "InfoGroup"
+  ]
+}

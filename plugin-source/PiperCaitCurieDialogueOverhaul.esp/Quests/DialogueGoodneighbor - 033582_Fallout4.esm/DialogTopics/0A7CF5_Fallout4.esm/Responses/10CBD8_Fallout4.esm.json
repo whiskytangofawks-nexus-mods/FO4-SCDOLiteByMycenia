@@ -1,0 +1,48 @@
+{
+  "FormKey": "10CBD8:Fallout4.esm",
+  "VersionControl": 10284,
+  "Version2": 6,
+  "Flags": {
+    "Flags": [
+      "ForceAllChildrenPlayerActivateOnly"
+    ],
+    "ResetHours": 24.0
+  },
+  "PreviousDialog": "020A27:Fallout4.esm",
+  "DialogGroup": "10C90D:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA847:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Thanks again for pulling that job at HalluciGen. Those compounds are a little beyond me, but I'll figure it out. Anyway, you need some chems?"
+      },
+      "ScriptNotes": "Player did a previous job you hired him for",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x90A25AE3DD89D001"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStageDone",
+        "Unknown2": 24238,
+        "ParameterOneRecord": "10CB94:Fallout4.esm",
+        "ParameterOneNumber": 1100692,
+        "ParameterTwoRecord": "000064:Fallout4.esm",
+        "ParameterTwoNumber": 100
+      }
+    }
+  ],
+  "StartScene": "075EC1:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

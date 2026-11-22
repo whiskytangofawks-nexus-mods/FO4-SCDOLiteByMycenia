@@ -1,0 +1,31 @@
+{
+  "FormKey": "006E75:DLCRobot.esm",
+  "VersionControl": 10278,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "006E74:DLCRobot.esm",
+  "DialogGroup": "006E6B:DLCRobot.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Danger! Danger!"
+      },
+      "ScriptNotes": "Robot voice",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xA0282FAD8E12D101"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

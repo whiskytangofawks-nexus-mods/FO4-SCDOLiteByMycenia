@@ -1,0 +1,32 @@
+{
+  "FormKey": "15781D:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "15781C:Fallout4.esm",
+  "DialogGroup": "157817:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "They won't be bothering anybody now."
+      },
+      "ScriptNotes": "Player and Nick just survived combat.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x10CE6FB23BBBCF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

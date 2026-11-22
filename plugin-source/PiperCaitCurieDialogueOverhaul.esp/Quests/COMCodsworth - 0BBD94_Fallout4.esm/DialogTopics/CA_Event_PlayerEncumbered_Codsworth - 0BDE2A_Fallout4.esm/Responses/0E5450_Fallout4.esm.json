@@ -1,0 +1,33 @@
+{
+  "FormKey": "0E5450:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4",
+      "ChildInfosDontInheritResetData"
+    ]
+  },
+  "PreviousDialog": "08443C:Fallout4.esm",
+  "DialogGroup": "0EB789:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Pockets able to carry more than you, eh?"
+      },
+      "ScriptNotes": "said after player takes too much loot and is over encumbered",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x80229D5AF242CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

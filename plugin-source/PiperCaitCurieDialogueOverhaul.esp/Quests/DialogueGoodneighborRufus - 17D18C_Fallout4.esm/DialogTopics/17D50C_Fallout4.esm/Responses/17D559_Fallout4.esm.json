@@ -1,0 +1,33 @@
+{
+  "FormKey": "17D559:Fallout4.esm",
+  "VersionControl": 10284,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "0x1",
+      "Random",
+      "ForceAllChildrenPlayerActivateOnly"
+    ]
+  },
+  "PreviousDialog": "17D558:Fallout4.esm",
+  "DialogGroup": "17D557:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "How's it goin?"
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xB0F86CE2DB4AD001"
+    }
+  ],
+  "StartScene": "17D576:Fallout4.esm",
+  "StartScenePhase": "Main Phase",
+  "SubtitlePriority": "Low"
+}

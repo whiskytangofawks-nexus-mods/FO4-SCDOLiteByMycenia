@@ -1,0 +1,32 @@
+{
+  "FormKey": "0EA349:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "084430:Fallout4.esm",
+  "DialogGroup": "0EB760:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Steady on there."
+      },
+      "ScriptNotes": "\"go easy\" commenting on player taking chems",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x9067634BAE43CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

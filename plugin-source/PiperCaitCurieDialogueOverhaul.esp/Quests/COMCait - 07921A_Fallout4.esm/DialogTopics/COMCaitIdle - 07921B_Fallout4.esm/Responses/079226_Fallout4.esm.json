@@ -1,0 +1,31 @@
+{
+  "FormKey": "079226:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 12,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "079225:Fallout4.esm",
+  "DialogGroup": "0C325A:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I don't mind hoofin' it as long as there's some excitement at the end of the road."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": ""
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

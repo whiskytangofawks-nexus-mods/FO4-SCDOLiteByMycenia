@@ -1,0 +1,15 @@
+{
+  "FormKey": "126091:Fallout4.esm",
+  "VersionControl": 9925,
+  "EditorID": "COMHancockIdles",
+  "Version2": 2,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "COMHancockIdles"
+  },
+  "Quest": "126048:Fallout4.esm",
+  "Category": "Misc",
+  "Subtype": "Idle",
+  "SubtypeName": "IDLE",
+  "Unknown": 424
+}

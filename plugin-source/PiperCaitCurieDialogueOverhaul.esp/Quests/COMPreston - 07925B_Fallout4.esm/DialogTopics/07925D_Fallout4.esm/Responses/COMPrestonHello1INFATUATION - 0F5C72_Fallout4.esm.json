@@ -1,0 +1,45 @@
+{
+  "FormKey": "0F5C72:Fallout4.esm",
+  "MajorRecordFlagsRaw": 64,
+  "VersionControl": 10090,
+  "EditorID": "COMPrestonHello1INFATUATION",
+  "Version2": 5,
+  "Fallout4MajorRecordFlags": [
+    "0x40"
+  ],
+  "Flags": {
+    "Flags": [
+      "Random",
+      "ChildInfosDontInheritResetData",
+      "DoNotDoAllBeforeRepeating"
+    ]
+  },
+  "PreviousDialog": "1A2FF5:Fallout4.esm",
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionGlobal",
+      "ComparisonValue": "04B1C4:Fallout4.esm",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetValue",
+        "ParameterOneRecord": "0A1B81:Fallout4.esm",
+        "ParameterOneNumber": 662401
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetValue",
+        "ParameterOneRecord": "148DF6:Fallout4.esm",
+        "ParameterOneNumber": 1347062
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "0",
+  "MajorFlags": [
+    "InfoGroup"
+  ]
+}

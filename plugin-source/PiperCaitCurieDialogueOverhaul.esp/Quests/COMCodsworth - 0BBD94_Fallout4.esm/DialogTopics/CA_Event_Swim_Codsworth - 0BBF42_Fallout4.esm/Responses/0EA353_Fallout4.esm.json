@@ -1,0 +1,32 @@
+{
+  "FormKey": "0EA353:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 5,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "084513:Fallout4.esm",
+  "DialogGroup": "0EB8F6:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Dare I say, I've made it 200 years without a speck of rust by strict and careful routine. And swimming was not part of it."
+      },
+      "ScriptNotes": "said after player starts swimming",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xD0D6C84FA943CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

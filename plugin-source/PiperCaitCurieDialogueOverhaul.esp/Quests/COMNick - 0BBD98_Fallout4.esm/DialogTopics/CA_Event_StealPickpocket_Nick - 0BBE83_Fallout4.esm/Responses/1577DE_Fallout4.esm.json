@@ -1,0 +1,32 @@
+{
+  "FormKey": "1577DE:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "1577DD:Fallout4.esm",
+  "DialogGroup": "1577DD:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA851:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Oh, is that your game now? Picking pockets?"
+      },
+      "ScriptNotes": "Nick observed player picking pockets. Quietly chastises player.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xF0D7B007DAC0D301"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

@@ -1,0 +1,32 @@
+{
+  "FormKey": "12CD51:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "12CD50:Fallout4.esm",
+  "DialogGroup": "12CD4D:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Good, I was starting to get bored."
+      },
+      "ScriptNotes": "Cocky",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xF09F3791C880CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

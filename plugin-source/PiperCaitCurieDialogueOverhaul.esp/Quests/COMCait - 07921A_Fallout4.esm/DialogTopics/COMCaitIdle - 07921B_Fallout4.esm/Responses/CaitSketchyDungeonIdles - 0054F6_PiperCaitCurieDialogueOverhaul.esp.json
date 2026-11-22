@@ -1,0 +1,22 @@
+{
+  "FormKey": "0054F6:PiperCaitCurieDialogueOverhaul.esp",
+  "MajorRecordFlagsRaw": 64,
+  "VersionControl": 10073,
+  "EditorID": "CaitSketchyDungeonIdles",
+  "Fallout4MajorRecordFlags": [
+    "0x40"
+  ],
+  "Flags": {
+    "Flags": [
+      "Random",
+      "ChildInfosDontInheritResetData"
+    ],
+    "ResetHours": 0.9997711
+  },
+  "PreviousDialog": "23A167:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "0",
+  "MajorFlags": [
+    "InfoGroup"
+  ]
+}

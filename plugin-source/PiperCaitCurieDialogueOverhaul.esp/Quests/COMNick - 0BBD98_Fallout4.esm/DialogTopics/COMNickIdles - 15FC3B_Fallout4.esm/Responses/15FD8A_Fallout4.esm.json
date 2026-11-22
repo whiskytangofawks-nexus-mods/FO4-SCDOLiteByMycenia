@@ -1,0 +1,84 @@
+{
+  "FormKey": "15FD8A:Fallout4.esm",
+  "VersionControl": 10077,
+  "Version2": 9,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "15FD89:Fallout4.esm",
+  "DialogGroup": "15FD84:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Too many folks these days count on violence to solve their problems. You only have to look around to see where that got us."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x30D3534192EFCF01"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 25001,
+        "ParameterOneRecord": "002CEF:Fallout4.esm",
+        "ParameterOneNumber": 11503
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 25001,
+        "ParameterOneRecord": "0397DC:Fallout4.esm",
+        "ParameterOneNumber": 235484
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 25001,
+        "ParameterOneRecord": "0482C2:Fallout4.esm",
+        "ParameterOneNumber": 295618
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 25001,
+        "ParameterOneRecord": "03A50C:Fallout4.esm",
+        "ParameterOneNumber": 238860
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 25001,
+        "ParameterOneRecord": "0195B6:Fallout4.esm",
+        "ParameterOneNumber": 103862
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

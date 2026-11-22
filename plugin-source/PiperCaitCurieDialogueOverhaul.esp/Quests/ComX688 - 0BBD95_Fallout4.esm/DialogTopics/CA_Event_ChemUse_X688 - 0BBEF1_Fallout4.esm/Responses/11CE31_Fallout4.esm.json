@@ -1,0 +1,32 @@
+{
+  "FormKey": "11CE31:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "19B296:Fallout4.esm",
+  "DialogGroup": "11CE2F:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Never trusted chems, myself. At least not the ones you find up here."
+      },
+      "ScriptNotes": "Concern",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x5042F52A276ECF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

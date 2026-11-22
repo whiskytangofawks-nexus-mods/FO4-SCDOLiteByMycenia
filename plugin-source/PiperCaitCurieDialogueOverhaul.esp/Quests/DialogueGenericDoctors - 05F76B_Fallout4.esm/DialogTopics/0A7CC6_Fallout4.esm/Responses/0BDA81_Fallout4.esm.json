@@ -1,0 +1,57 @@
+{
+  "FormKey": "0BDA81:Fallout4.esm",
+  "VersionControl": 10286,
+  "Version2": 6,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "ForceAllChildrenPlayerActivateOnly"
+    ],
+    "ResetHours": 0.09997711
+  },
+  "PreviousDialog": "13A050:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I suppose you're here for my medical services. Let's see what's wrong with you today."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": ""
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "Unknown2": 24467,
+        "ParameterOneRecord": "098134:Fallout4.esm",
+        "ParameterOneNumber": 622900
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsID",
+        "Unknown2": 24467,
+        "ParameterOneRecord": "045ACD:Fallout4.esm",
+        "ParameterOneNumber": 285389
+      }
+    }
+  ],
+  "StartScene": "05FD39:Fallout4.esm",
+  "ForcedAlias": 0,
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

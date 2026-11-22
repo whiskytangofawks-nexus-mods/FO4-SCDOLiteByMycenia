@@ -1,0 +1,32 @@
+{
+  "FormKey": "12CD55:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "12CD54:Fallout4.esm",
+  "DialogGroup": "12CD4D:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You're already dead."
+      },
+      "ScriptNotes": "Cocky, taunting",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xB0256107CA80CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

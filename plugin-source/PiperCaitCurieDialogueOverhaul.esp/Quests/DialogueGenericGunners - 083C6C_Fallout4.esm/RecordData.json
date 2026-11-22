@@ -1,0 +1,42 @@
+{
+  "FormKey": "083C6C:Fallout4.esm",
+  "VersionControl": 9925,
+  "EditorID": "DialogueGenericGunners",
+  "Version2": 5,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Gunner Combat Lines, Reactions, Dialogue"
+  },
+  "Data": {
+    "Flags": [
+      "StartGameEnabled",
+      "StartsEnabled"
+    ],
+    "Priority": 10,
+    "Unused": 92
+  },
+  "DialogConditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsVoiceType",
+        "ParameterOneRecord": "083C7D:Fallout4.esm",
+        "ParameterOneNumber": 539773
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInFaction",
+        "ParameterOneRecord": "0AF8D9:Fallout4.esm",
+        "ParameterOneNumber": 719065
+      }
+    }
+  ],
+  "UnusedConditions": [],
+  "Aliases": [],
+  "Unknown": 424
+}

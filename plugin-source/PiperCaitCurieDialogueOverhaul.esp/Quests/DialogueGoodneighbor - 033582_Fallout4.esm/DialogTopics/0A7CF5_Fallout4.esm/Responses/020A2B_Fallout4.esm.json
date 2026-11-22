@@ -1,0 +1,32 @@
+{
+  "FormKey": "020A2B:Fallout4.esm",
+  "VersionControl": 10284,
+  "Version2": 8,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "ForceAllChildrenPlayerActivateOnly"
+    ]
+  },
+  "PreviousDialog": "020A2A:Fallout4.esm",
+  "DialogGroup": "10C90D:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA847:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "It's my favorite person. Got some premium shit here."
+      },
+      "ScriptNotes": "always smiling, jovial, stoned",
+      "Edits": "",
+      "AlternateLipText": ""
+    }
+  ],
+  "StartScene": "075EC1:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

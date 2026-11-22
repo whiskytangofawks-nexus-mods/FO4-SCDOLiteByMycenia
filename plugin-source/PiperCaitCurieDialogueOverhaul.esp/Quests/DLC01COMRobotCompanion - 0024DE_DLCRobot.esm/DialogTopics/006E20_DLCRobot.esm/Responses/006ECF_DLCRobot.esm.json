@@ -1,0 +1,31 @@
+{
+  "FormKey": "006ECF:DLCRobot.esm",
+  "VersionControl": 10278,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "006ECE:DLCRobot.esm",
+  "DialogGroup": "006ECE:DLCRobot.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Target eliminated."
+      },
+      "ScriptNotes": "Robot voice",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xC0B265F68712D101"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

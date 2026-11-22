@@ -1,0 +1,32 @@
+{
+  "FormKey": "0E5344:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 6,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "0844F2:Fallout4.esm",
+  "DialogGroup": "0EB8F7:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Shooting at ghosts?"
+      },
+      "ScriptNotes": "player is shooting his gun in public",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x80E063E9E342CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

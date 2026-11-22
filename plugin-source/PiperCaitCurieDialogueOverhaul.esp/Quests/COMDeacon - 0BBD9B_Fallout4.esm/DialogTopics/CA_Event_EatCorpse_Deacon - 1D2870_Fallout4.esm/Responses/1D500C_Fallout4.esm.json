@@ -1,0 +1,31 @@
+{
+  "FormKey": "1D500C:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "1D500B:Fallout4.esm",
+  "DialogGroup": "1D500A:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Yeah, sure, dig in, pal."
+      },
+      "ScriptNotes": "Joking, but queasy",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xF051E28E0273D001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

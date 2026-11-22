@@ -1,0 +1,32 @@
+{
+  "FormKey": "1284C0:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 5,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "1284BF:Fallout4.esm",
+  "DialogGroup": "1284BE:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "154F0E:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "There anything you can toss?"
+      },
+      "ScriptNotes": "Player is carrying too much weight. Honest question, not judging?",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x306932A95CE9CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

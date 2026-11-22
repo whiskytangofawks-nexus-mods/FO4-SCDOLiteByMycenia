@@ -1,0 +1,45 @@
+{
+  "FormKey": "11CE2C:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "11CE2B:Fallout4.esm",
+  "DialogGroup": "11CE2A:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "That's right, let these dirt-scratching scum know who's in charge."
+      },
+      "ScriptNotes": "Bullying, harsh",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xC0E76EF3296ECF01"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInCurrentLocation",
+        "Unknown2": 24931,
+        "ParameterOneRecord": "002CF0:Fallout4.esm",
+        "ParameterOneNumber": 11504
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

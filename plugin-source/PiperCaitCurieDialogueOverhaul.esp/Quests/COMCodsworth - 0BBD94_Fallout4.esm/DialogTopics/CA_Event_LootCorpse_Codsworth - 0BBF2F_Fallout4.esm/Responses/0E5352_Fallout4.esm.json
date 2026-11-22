@@ -1,0 +1,33 @@
+{
+  "FormKey": "0E5352:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4",
+      "ChildInfosDontInheritResetData"
+    ]
+  },
+  "PreviousDialog": "0EB90A:Fallout4.esm",
+  "DialogGroup": "0EB90A:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Nick anything good?"
+      },
+      "ScriptNotes": "said after player loots corpse",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x706FFF3DE842CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

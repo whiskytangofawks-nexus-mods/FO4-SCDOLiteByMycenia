@@ -1,0 +1,47 @@
+{
+  "FormKey": "162D81:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 8,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "162D80:Fallout4.esm",
+  "DialogGroup": "162D78:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Really held your own there, Blue."
+      },
+      "ScriptNotes": "Just wrapped up combat.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xF001888FB1E1CF01"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStageDone",
+        "Unknown2": 24957,
+        "ParameterOneRecord": "0456E8:Fallout4.esm",
+        "ParameterOneNumber": 284392,
+        "ParameterTwoRecord": "000064:Fallout4.esm",
+        "ParameterTwoNumber": 100
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

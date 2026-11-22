@@ -1,0 +1,29 @@
+{
+  "FormKey": "025AAF:PiperCaitCurieDialogueOverhaul.esp",
+  "VersionControl": 10281,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "025AAE:PiperCaitCurieDialogueOverhaul.esp",
+  "DialogGroup": "1A2B0D:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Since we're a team, you think we could use a code name? Red Orchard? Or... Code Violet? Or... the Death Bunnies. That'll confuse them."
+      },
+      "ScriptNotes": "Banter with Deacon's best friend",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xB0D240FD2CC7D501"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

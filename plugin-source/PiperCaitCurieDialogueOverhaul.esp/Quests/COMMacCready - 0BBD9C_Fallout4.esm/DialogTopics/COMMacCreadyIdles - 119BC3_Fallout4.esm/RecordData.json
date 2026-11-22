@@ -1,0 +1,15 @@
+{
+  "FormKey": "119BC3:Fallout4.esm",
+  "VersionControl": 9925,
+  "EditorID": "COMMacCreadyIdles",
+  "Version2": 3,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "COMMacCreadyIdles"
+  },
+  "Quest": "0BBD9C:Fallout4.esm",
+  "Category": "Misc",
+  "Subtype": "Idle",
+  "SubtypeName": "IDLE",
+  "Unknown": 424
+}

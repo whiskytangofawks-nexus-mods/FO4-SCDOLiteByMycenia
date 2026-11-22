@@ -1,0 +1,34 @@
+{
+  "FormKey": "030E13:Fallout4.esm",
+  "VersionControl": 10284,
+  "Version2": 12,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "ForceAllChildrenPlayerActivateOnly"
+    ]
+  },
+  "PreviousDialog": "0057E4:Fallout4.esm",
+  "DialogGroup": "0ECA53:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "InterruptPercentage": 40,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Hey, newcomer. Free paper on the latest threat from the Institute."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x30E1422D6963D301"
+    }
+  ],
+  "StartScene": "017B27:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

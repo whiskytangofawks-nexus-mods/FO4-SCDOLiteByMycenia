@@ -1,0 +1,32 @@
+{
+  "FormKey": "11B9A5:Fallout4.esm",
+  "VersionControl": 10312,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "11B9A4:Fallout4.esm",
+  "DialogGroup": "11B99D:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "I'm trained for any combat situation. No matter what we get into, I'll be ready."
+      },
+      "ScriptNotes": "Confident",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x40D0AB36C66BCF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

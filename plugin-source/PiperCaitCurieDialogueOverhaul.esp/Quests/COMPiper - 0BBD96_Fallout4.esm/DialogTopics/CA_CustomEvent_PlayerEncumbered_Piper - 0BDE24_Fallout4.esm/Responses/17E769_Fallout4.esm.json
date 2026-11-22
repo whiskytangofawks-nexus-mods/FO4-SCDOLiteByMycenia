@@ -1,0 +1,30 @@
+{
+  "FormKey": "17E769:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "17E768:Fallout4.esm",
+  "DialogGroup": "17E767:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You look like you're about ready to topple over."
+      },
+      "ScriptNotes": "Player is carrying way too much stuff.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xE0E6143D2696D301"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

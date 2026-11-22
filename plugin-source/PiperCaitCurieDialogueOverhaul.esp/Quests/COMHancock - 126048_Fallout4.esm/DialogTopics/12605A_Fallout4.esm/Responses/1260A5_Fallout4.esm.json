@@ -1,0 +1,32 @@
+{
+  "FormKey": "1260A5:Fallout4.esm",
+  "VersionControl": 10079,
+  "Version2": 5,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "1260A4:Fallout4.esm",
+  "DialogGroup": "12609F:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0FA84D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Done in by the best. Lucky you."
+      },
+      "ScriptNotes": "Taunting an opponent during combat.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x30BAD0AF93E9CF01"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

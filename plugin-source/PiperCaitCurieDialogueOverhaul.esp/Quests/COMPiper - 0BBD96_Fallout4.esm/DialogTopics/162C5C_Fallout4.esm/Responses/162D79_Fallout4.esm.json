@@ -1,0 +1,66 @@
+{
+  "FormKey": "162D79:Fallout4.esm",
+  "VersionControl": 10074,
+  "Version2": 6,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x2000"
+    ],
+    "ResetHours": 22.999863
+  },
+  "PreviousDialog": "162D78:Fallout4.esm",
+  "DialogGroup": "162D78:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "That went better than expected..."
+      },
+      "ScriptNotes": "Just wrapped up combat.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x10DB7576B1E1CF01"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionGlobal",
+      "CompareOperator": "NotEqualTo",
+      "ComparisonValue": "0581F9:Fallout4.esm",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetVMQuestVariable",
+        "Unknown2": 24957,
+        "ParameterOneRecord": "0289E4:Fallout4.esm",
+        "ParameterOneNumber": 166372,
+        "ParameterTwoRecord": "7D7460:PiperCaitCurieDialogueOverhaul.esp",
+        "ParameterTwoNumber": 1635611744,
+        "ParameterTwoString": "SAECombatant"
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionGlobal",
+      "CompareOperator": "NotEqualTo",
+      "ComparisonValue": "0A2B25:Fallout4.esm",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetVMQuestVariable",
+        "Unknown2": 24957,
+        "ParameterOneRecord": "0289E4:Fallout4.esm",
+        "ParameterOneNumber": 166372,
+        "ParameterTwoRecord": "7D7690:PiperCaitCurieDialogueOverhaul.esp",
+        "ParameterTwoNumber": 1635612304,
+        "ParameterTwoString": "SAECombatant"
+      }
+    }
+  ],
+  "AudioOutputOverride": "10F216:Fallout4.esm",
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

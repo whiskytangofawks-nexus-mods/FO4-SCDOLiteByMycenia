@@ -1,0 +1,43 @@
+{
+  "FormKey": "116014:Fallout4.esm",
+  "VersionControl": 10626,
+  "Version2": 3,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "088715:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Might stop by the Memory Den later. There was this girl, few months ago? Man, oh man, wouldn't mind seein' those curves again."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x90EFB00D0B27D401"
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetDeadCount",
+        "Unknown2": 24666,
+        "ParameterOneRecord": "0228A5:Fallout4.esm",
+        "ParameterOneNumber": 141477
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

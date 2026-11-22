@@ -1,0 +1,32 @@
+{
+  "FormKey": "1AC441:Fallout4.esm",
+  "VersionControl": 10094,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "162D61:Fallout4.esm",
+  "DialogGroup": "162D5E:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "18E865:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "There it is."
+      },
+      "ScriptNotes": "Player just hacked a computer terminal.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x60F5DF37B353D001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

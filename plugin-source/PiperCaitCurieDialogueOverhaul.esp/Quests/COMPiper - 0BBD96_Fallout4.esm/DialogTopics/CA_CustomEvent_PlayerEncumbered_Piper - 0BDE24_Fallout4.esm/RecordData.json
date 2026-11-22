@@ -1,0 +1,15 @@
+{
+  "FormKey": "0BDE24:Fallout4.esm",
+  "VersionControl": 9925,
+  "EditorID": "CA_CustomEvent_PlayerEncumbered_Piper",
+  "Version2": 2,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "CA_CustomEvent_PlayerEncumbered_Piper"
+  },
+  "Branch": "0BBEB7:Fallout4.esm",
+  "Quest": "0BBD96:Fallout4.esm",
+  "Keyword": "0BDE2E:Fallout4.esm",
+  "SubtypeName": "CUST",
+  "Unknown": 424
+}

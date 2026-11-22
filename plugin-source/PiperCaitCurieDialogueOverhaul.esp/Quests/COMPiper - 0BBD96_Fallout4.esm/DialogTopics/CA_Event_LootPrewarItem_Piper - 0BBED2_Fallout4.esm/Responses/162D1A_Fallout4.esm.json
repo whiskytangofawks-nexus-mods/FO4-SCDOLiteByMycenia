@@ -1,0 +1,32 @@
+{
+  "FormKey": "162D1A:Fallout4.esm",
+  "VersionControl": 10071,
+  "Version2": 6,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "162D19:Fallout4.esm",
+  "DialogGroup": "162D17:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0D755D:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "That's in better shape than I expected."
+      },
+      "ScriptNotes": "Looking at a prewar item.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xD01B5EF22096D301"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

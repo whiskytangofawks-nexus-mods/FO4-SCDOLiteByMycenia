@@ -1,0 +1,48 @@
+{
+  "FormKey": "07926A:Fallout4.esm",
+  "VersionControl": 10090,
+  "Version2": 12,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ]
+  },
+  "PreviousDialog": "079269:Fallout4.esm",
+  "DialogGroup": "0F5C9F:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "None",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "If everyone was willing to pick up a rifle and protect his neighbor, the raiders wouldn't stand a chance."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": ""
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "CompareOperator": "LessThan",
+      "ComparisonValue": 4.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetVMQuestVariable",
+        "Unknown2": 24610,
+        "ParameterOneRecord": "067FF9:Fallout4.esm",
+        "ParameterOneNumber": 425977,
+        "ParameterTwoRecord": "22AE30:PiperCaitCurieDialogueOverhaul.esp",
+        "ParameterTwoNumber": 1612885552,
+        "ParameterTwoString": "::MinutemenProgress_var"
+      }
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

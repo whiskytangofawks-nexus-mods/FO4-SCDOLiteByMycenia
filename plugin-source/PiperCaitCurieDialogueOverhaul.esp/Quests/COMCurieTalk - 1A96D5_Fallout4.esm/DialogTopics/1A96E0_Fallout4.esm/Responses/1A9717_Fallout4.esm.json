@@ -1,0 +1,44 @@
+{
+  "FormKey": "1A9717:Fallout4.esm",
+  "VersionControl": 10096,
+  "Version2": 4,
+  "Flags": {
+    "Flags": [
+      "Random"
+    ]
+  },
+  "PreviousDialog": "1A9716:Fallout4.esm",
+  "DialogGroup": "1A9716:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0C8670:Fallout4.esm",
+      "ResponseNumber": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "You keep squandering precious opportunities to affect positive change."
+      },
+      "ScriptNotes": "You're talking to someone you're not a fan of.",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x20C7E1C33A4DD001"
+    },
+    {
+      "Emotion": "None",
+      "ResponseNumber": 2,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Considering the sad state of the world, this is most distressing."
+      },
+      "ScriptNotes": "",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0xB08F62633A4DD001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

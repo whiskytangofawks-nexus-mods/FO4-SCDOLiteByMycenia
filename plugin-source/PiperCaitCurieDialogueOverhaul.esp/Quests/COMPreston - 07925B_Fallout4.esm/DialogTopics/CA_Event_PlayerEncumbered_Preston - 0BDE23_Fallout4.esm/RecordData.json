@@ -1,0 +1,15 @@
+{
+  "FormKey": "0BDE23:Fallout4.esm",
+  "VersionControl": 9925,
+  "EditorID": "CA_Event_PlayerEncumbered_Preston",
+  "Version2": 3,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "CA_Event_PlayerEncumbered_Preston"
+  },
+  "Branch": "0792C9:Fallout4.esm",
+  "Quest": "07925B:Fallout4.esm",
+  "Keyword": "0BDE2E:Fallout4.esm",
+  "SubtypeName": "CUST",
+  "Unknown": 424
+}

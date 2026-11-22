@@ -1,0 +1,33 @@
+{
+  "FormKey": "1D33E0:Fallout4.esm",
+  "VersionControl": 10090,
+  "Version2": 2,
+  "Flags": {
+    "Flags": [
+      "Random",
+      "0x4"
+    ],
+    "ResetHours": 0.9997711
+  },
+  "PreviousDialog": "1D33DF:Fallout4.esm",
+  "DialogGroup": "1D33DC:Fallout4.esm",
+  "Responses": [
+    {
+      "Emotion": "0C8674:Fallout4.esm",
+      "ResponseNumber": 1,
+      "Unknown": 1,
+      "CameraTargetAlias": -1,
+      "CameraLocationAlias": -1,
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "That's just wrong."
+      },
+      "ScriptNotes": "shock and disgust as the player is eating a corpse",
+      "Edits": "",
+      "AlternateLipText": "",
+      "TextHash": "0x408DBA4B3372D001"
+    }
+  ],
+  "StartScenePhase": "",
+  "SubtitlePriority": "Low"
+}

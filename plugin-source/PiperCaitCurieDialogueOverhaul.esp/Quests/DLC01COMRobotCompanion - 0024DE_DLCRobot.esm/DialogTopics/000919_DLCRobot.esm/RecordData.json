@@ -1,0 +1,14 @@
+{
+  "FormKey": "000919:DLCRobot.esm",
+  "VersionControl": 8290,
+  "Version2": 2,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "CAT_Event_WalkAroundNaked_DLC01Robot"
+  },
+  "Branch": "0014ED:DLCRobot.esm",
+  "Quest": "0024DE:DLCRobot.esm",
+  "Keyword": "0A1B5E:Fallout4.esm",
+  "SubtypeName": "CUST",
+  "Unknown": 424
+}
