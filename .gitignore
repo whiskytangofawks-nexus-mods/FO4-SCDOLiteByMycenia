@@ -5,3 +5,5 @@
 !/plugin-source/
 !/plugin-source/**
 !/SCDO\ -\ Lite\ (By\ Mycenia).manifest.json
+!/.github/
+!/.github/**
